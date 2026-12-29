@@ -1,0 +1,104 @@
+{
+ "topicId": "stores",
+ "title": "The life of an item: from store room to auction",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "stores-n-start",
+  "title": "The goods have arrived",
+  "key": "Rule 208",
+  "teach": "Count, measure and inspect them. Then enter them in the stock register. If it is not in the register, it does not exist for the office.",
+  "ref": "GFR 2017, Rule 208",
+  "q": [],
+  "children": [
+   {
+    "id": "stores-n-reg",
+    "title": "Registers",
+    "key": "GFR 22, 23, 18, 24",
+    "teach": "It depends on what the thing is. Does it last, does it get used up, is it a book, or is it a work of art?",
+    "ref": "GFR 2017, Rule 211",
+    "q": [
+     "stores-forms"
+    ],
+    "children": [
+     {
+      "id": "stores-n-check",
+      "title": "Physical verification",
+      "key": "Once a year",
+      "teach": "So somebody counts the items every year and writes the result.",
+      "ref": "GFR 2017, Rule 213",
+      "q": [
+       "stores-verify"
+      ],
+      "children": [
+       {
+        "id": "stores-n-lib",
+        "title": "Library books",
+        "key": "20,000 and 50,000",
+        "teach": "Small libraries are checked every year, bigger ones in three years. A small loss is accepted.",
+        "ref": "GFR 2017, Rule 215",
+        "q": [
+         "stores-lib",
+         "stores-loss"
+        ],
+        "children": [],
+        "why": "Books are many and many hands touch them."
+       },
+       {
+        "id": "stores-n-charge",
+        "title": "Handing over",
+        "key": "Rule 216",
+        "teach": "Both officers sign a statement, so the responsibility passes clearly.",
+        "ref": "GFR 2017, Rule 216",
+        "q": [
+         "stores-charge"
+        ],
+        "children": [],
+        "why": "What if the keeper himself changes?"
+       },
+       {
+        "id": "stores-n-surplus",
+        "title": "Surplus",
+        "key": "Over a year",
+        "teach": "They eat space and money. So they are declared surplus, obsolete or unserviceable.",
+        "ref": "GFR 2017, Rules 214 and 217",
+        "q": [
+         "stores-surplus"
+        ],
+        "children": [
+         {
+          "id": "stores-n-mode",
+          "title": "Disposal",
+          "key": "₹4 lakh",
+          "teach": "Above ₹4 lakh, by advertised tender or public auction. Below it, the competent authority decides.",
+          "ref": "GFR 2017, Rule 218",
+          "q": [
+           "stores-mode"
+          ],
+          "children": [
+           {
+            "id": "stores-n-auction",
+            "title": "Auction",
+            "key": "25% on the spot",
+            "teach": "So the highest bidder pays at least a quarter at once. The goods leave only after full payment.",
+            "ref": "GFR 2017, Rule 220",
+            "q": [
+             "stores-emd"
+            ],
+            "children": [],
+            "why": "An auction needs serious buyers."
+           }
+          ],
+          "why": "How do you sell them fairly?"
+         }
+        ],
+        "why": "While counting, you find things nobody uses."
+       }
+      ],
+      "why": "A register can say one thing and the shelf another."
+     }
+    ],
+    "why": "Which register?"
+   }
+  ]
+ }
+}

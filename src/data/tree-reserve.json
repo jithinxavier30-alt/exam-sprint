@@ -1,0 +1,93 @@
+{
+ "topicId": "reserve",
+ "title": "Fair chance: who gets how much",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "reserve-n-start",
+  "title": "A post is advertised",
+  "key": "Some groups need a fair chance",
+  "teach": "The Constitution allows the Government to keep some posts for groups that were left behind.",
+  "ref": "Constitution, Article 16(4)",
+  "q": [],
+  "children": [
+   {
+    "id": "reserve-n-vert",
+    "title": "Vertical reservation",
+    "key": "SC 15, ST 7.5, OBC 27, EWS 10",
+    "teach": "A person can belong to only one of these. What remains is unreserved, open to everyone.",
+    "ref": "DoPT master circular dated 11.08.2026",
+    "q": [
+     "reserve-pct",
+     "reserve-ews"
+    ],
+    "children": [
+     {
+      "id": "reserve-n-limit",
+      "title": "Income limits",
+      "key": "₹8 lakh",
+      "teach": "For OBC, the better-off are called the creamy layer and are left out. EWS also uses an ₹8 lakh limit, and property is checked.",
+      "ref": "Creamy layer orders, OM dated 31.01.2019",
+      "q": [
+       "reserve-creamy",
+       "reserve-ewsinc"
+      ],
+      "children": [],
+      "why": "But should a rich family in the group also get it?"
+     }
+    ],
+    "why": "First, divide the posts by class."
+   },
+   {
+    "id": "reserve-n-hor",
+    "title": "Horizontal reservation",
+    "key": "Cuts across",
+    "teach": "A disabled person or an ex-serviceman can be from any class. So this runs across all of them.",
+    "ref": "DoPT master circular dated 11.08.2026",
+    "q": [
+     "reserve-horiz",
+     "reserve-exs"
+    ],
+    "children": [
+     {
+      "id": "reserve-n-pwd",
+      "title": "Benchmark disabilities",
+      "key": "4%, 1% each",
+      "teach": "Each group gets one point in every 100. The points are the first of each block of 25.",
+      "ref": "OM dated 15.01.2018",
+      "q": [
+       "reserve-pwd",
+       "reserve-pwdpts"
+      ],
+      "children": [],
+      "why": "How is it shared among different disabilities?"
+     }
+    ],
+    "why": "Some needs are found in every class."
+   },
+   {
+    "id": "reserve-n-help",
+    "title": "Relaxations",
+    "key": "Age and fee",
+    "teach": "So the upper age is raised, and SC and ST candidates do not pay the examination fee.",
+    "ref": "DoPT orders on age",
+    "q": [
+     "reserve-age"
+    ],
+    "children": [],
+    "why": "A reserved post is no use if the person cannot apply."
+   },
+   {
+    "id": "reserve-n-temp",
+    "title": "Temporary appointments",
+    "key": "45 days",
+    "teach": "Yes, if the job is for 45 days or more.",
+    "ref": "DoPT master circular dated 11.08.2026",
+    "q": [
+     "reserve-days45"
+    ],
+    "children": [],
+    "why": "Does it apply even to short jobs?"
+   }
+  ]
+ }
+}

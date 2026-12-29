@@ -1,0 +1,621 @@
+{
+ "questions": [
+  {
+   "id": "finance-a112",
+   "topicId": "finance",
+   "pattern": "rule-number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under which Article is the Annual Financial Statement (Budget) laid before Parliament?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Article 110",
+     "correct": false,
+     "belongsTo": "Money Bill",
+     "lesson": "Article 110 says what a Money Bill is.",
+     "ref": "Constitution, Article 110"
+    },
+    {
+     "id": "b",
+     "text": "Article 116",
+     "correct": false,
+     "belongsTo": "Vote on account",
+     "lesson": "Article 116 allows money for part of the year until the Budget is passed.",
+     "ref": "Constitution, Article 116"
+    },
+    {
+     "id": "c",
+     "text": "Article 148",
+     "correct": false,
+     "belongsTo": "CAG",
+     "lesson": "Article 148 is about the auditor, not the Budget.",
+     "ref": "Constitution, Article 148"
+    },
+    {
+     "id": "d",
+     "text": "Article 112",
+     "correct": true,
+     "belongsTo": "Budget",
+     "lesson": "It shows the estimated receipts and spending of the year.",
+     "ref": "Constitution, Article 112"
+    }
+   ],
+   "memoryTip": "110 Money Bill, 112 Budget, 116 advance.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 112",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Parliament and public finance, GKToday",
+      "url": "https://www.gktoday.in/parliamentary-control-over-public-finance-in-india/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Constitutional provisions on finance, StudyCaller",
+      "url": "https://studycaller.com/spom-mcq/set-c-public-finance-and-government-accounting/constitutional-provisions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-voa",
+   "topicId": "finance",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is a vote on account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Permission to spend more than the Budget during the year",
+     "correct": false,
+     "belongsTo": "Supplementary grant",
+     "lesson": "Extra money during the year comes through a supplementary grant.",
+     "ref": "Constitution, Article 115"
+    },
+    {
+     "id": "b",
+     "text": "Money for a sudden need, given by the President",
+     "correct": false,
+     "belongsTo": "Contingency Fund",
+     "lesson": "A sudden, unseen need is met from the Contingency Fund.",
+     "ref": "Constitution, Article 267"
+    },
+    {
+     "id": "c",
+     "text": "Permission to spend for part of the year until the Budget is passed",
+     "correct": true,
+     "belongsTo": "Article 116",
+     "lesson": "It keeps salaries and running work going. It cannot be used for a new service.",
+     "ref": "Constitution, Article 116"
+    },
+    {
+     "id": "d",
+     "text": "Voting by the auditor on the yearly accounts",
+     "correct": false,
+     "belongsTo": "No such thing",
+     "lesson": "The auditor reports. The auditor does not vote.",
+     "ref": "Constitution, Article 151"
+    }
+   ],
+   "memoryTip": "Account now, Budget later.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 116",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Parliament and public finance, GKToday",
+      "url": "https://www.gktoday.in/parliamentary-control-over-public-finance-in-india/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Constitutional provisions on finance, StudyCaller",
+      "url": "https://studycaller.com/spom-mcq/set-c-public-finance-and-government-accounting/constitutional-provisions"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-cf",
+   "topicId": "finance",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "All tax revenue of the Government of India goes into the:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contingency Fund of India",
+     "correct": false,
+     "belongsTo": "Article 267",
+     "lesson": "It is a small fund for sudden needs, kept at the disposal of the President.",
+     "ref": "Constitution, Article 267"
+    },
+    {
+     "id": "b",
+     "text": "Consolidated Fund of India",
+     "correct": true,
+     "belongsTo": "Article 266(1)",
+     "lesson": "Loans raised also go here. Money can be taken out only under a law made by Parliament.",
+     "ref": "Constitution, Article 266"
+    },
+    {
+     "id": "c",
+     "text": "Public Account of India",
+     "correct": false,
+     "belongsTo": "Article 266(2)",
+     "lesson": "It holds money that the Government keeps for others, like provident fund.",
+     "ref": "Constitution, Article 266"
+    },
+    {
+     "id": "d",
+     "text": "Prime Minister's National Relief Fund",
+     "correct": false,
+     "belongsTo": "Donations",
+     "lesson": "It is made of donations from the public. It is not one of the three government funds.",
+     "ref": "General knowledge"
+    }
+   ],
+   "memoryTip": "Own money, urgent money, others' money.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 266",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Parliament and public finance, GKToday",
+      "url": "https://www.gktoday.in/parliamentary-control-over-public-finance-in-india/"
+     },
+     {
+      "role": "original",
+      "ref": "CAG report, funds of the Union",
+      "url": "https://cag.gov.in/uploads/download_audit_report/2010/Union_Compliance_Civil_Accounts_1_2010_chap1.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-cont",
+   "topicId": "finance",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which fund is used for an urgent need that nobody could foresee?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contingency Fund",
+     "correct": true,
+     "belongsTo": "Article 267",
+     "lesson": "Later, Parliament approves the spending and the fund is filled again.",
+     "ref": "Constitution, Article 267"
+    },
+    {
+     "id": "b",
+     "text": "Consolidated Fund",
+     "correct": false,
+     "belongsTo": "Main fund",
+     "lesson": "Taking money from it needs Parliament's approval first.",
+     "ref": "Constitution, Article 266"
+    },
+    {
+     "id": "c",
+     "text": "Public Account",
+     "correct": false,
+     "belongsTo": "Money held for others",
+     "lesson": "Provident fund and deposits lie here. It is not for new needs.",
+     "ref": "Constitution, Article 266"
+    },
+    {
+     "id": "d",
+     "text": "Corpus fund",
+     "correct": false,
+     "belongsTo": "Fund of an institute",
+     "lesson": "An institute may keep a corpus, but it is not a fund of the Union.",
+     "ref": "General finance term"
+    }
+   ],
+   "memoryTip": "Contingency = \"just in case\".",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 267",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Parliament and public finance, GKToday",
+      "url": "https://www.gktoday.in/parliamentary-control-over-public-finance-in-india/"
+     },
+     {
+      "role": "original",
+      "ref": "CAG report, funds of the Union",
+      "url": "https://cag.gov.in/uploads/download_audit_report/2010/Union_Compliance_Civil_Accounts_1_2010_chap1.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-fy",
+   "topicId": "finance",
+   "pattern": "date",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "The financial year of the Government of India runs from:",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 January to 31 December",
+     "correct": false,
+     "belongsTo": "Calendar year",
+     "lesson": "Leave credits and LTC blocks go by the calendar year.",
+     "ref": "Leave and LTC rules"
+    },
+    {
+     "id": "b",
+     "text": "1 July to 30 June",
+     "correct": false,
+     "belongsTo": "Not in India",
+     "lesson": "India does not use this for government accounts.",
+     "ref": "GFR 2017, Rule 42"
+    },
+    {
+     "id": "c",
+     "text": "1 March to 28 February",
+     "correct": false,
+     "belongsTo": "Not a financial year",
+     "lesson": "Till 2016 the Budget was presented at the end of February, but the year was still April to March.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "d",
+     "text": "1 April to 31 March",
+     "correct": true,
+     "belongsTo": "Financial year",
+     "lesson": "The Budget must be laid before Parliament before the year begins.",
+     "ref": "GFR 2017, Rule 42"
+    }
+   ],
+   "memoryTip": "April opens, March closes.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 42",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "original",
+      "ref": "GFR 2017 (NITI Aayog copy)",
+      "url": "https://www.niti.gov.in/sites/default/files/2021-08/GFR2017_06082021.pdf",
+      "date": "2021-08-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-reapp",
+   "topicId": "finance",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Moving saved money from one head of the budget to another head that needs it is called:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Surrender",
+     "correct": false,
+     "belongsTo": "Rule 62",
+     "lesson": "Savings that are not needed are given back before the year closes.",
+     "ref": "Rule 62"
+    },
+    {
+     "id": "b",
+     "text": "Supplementary grant",
+     "correct": false,
+     "belongsTo": "Rule 66",
+     "lesson": "It is new money from Parliament, when savings are not enough.",
+     "ref": "Rule 66"
+    },
+    {
+     "id": "c",
+     "text": "Re-appropriation",
+     "correct": true,
+     "belongsTo": "Rule 65",
+     "lesson": "It can be done until the year ends, by an authority that has the power.",
+     "ref": "Rule 65"
+    },
+    {
+     "id": "d",
+     "text": "Reconciliation",
+     "correct": false,
+     "belongsTo": "Matching two records",
+     "lesson": "Reconciliation compares two sets of figures. No money moves.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Same pocket, different side.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 65",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "original",
+      "ref": "GFR 2017 (NITI Aayog copy)",
+      "url": "https://www.niti.gov.in/sites/default/files/2021-08/GFR2017_06082021.pdf",
+      "date": "2021-08-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-sanction",
+   "topicId": "finance",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A sanction for expenditure ordinarily lapses if no payment is made within:",
+   "options": [
+    {
+     "id": "a",
+     "text": "6 months",
+     "correct": false,
+     "belongsTo": "Performance report of a grantee",
+     "lesson": "Six months after the year is the time for the performance report of a body that got a grant.",
+     "ref": "Rule 242"
+    },
+    {
+     "id": "b",
+     "text": "12 months",
+     "correct": true,
+     "belongsTo": "Lapse of sanction",
+     "lesson": "It can be renewed. There are exceptions, as when a tender was accepted within the year.",
+     "ref": "Rule 30"
+    },
+    {
+     "id": "c",
+     "text": "3 months",
+     "correct": false,
+     "belongsTo": "Notice under FR 56(j)",
+     "lesson": "Three months is a notice period in service rules.",
+     "ref": "FR 56(j)"
+    },
+    {
+     "id": "d",
+     "text": "24 months",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "The rule gives only one year.",
+     "ref": "Rule 30"
+    }
+   ],
+   "memoryTip": "Sanction sleeps for a year, then dies.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 30",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "original",
+      "ref": "GFR 2017 (NITI Aayog copy)",
+      "url": "https://www.niti.gov.in/sites/default/files/2021-08/GFR2017_06082021.pdf",
+      "date": "2021-08-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-uc",
+   "topicId": "finance",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within what time after the close of the financial year must the utilization certificate for a grant be given?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12 months",
+     "correct": true,
+     "belongsTo": "Utilization certificate",
+     "lesson": "It certifies that the money was used for the purpose for which it was given.",
+     "ref": "Rule 238"
+    },
+    {
+     "id": "b",
+     "text": "6 months",
+     "correct": false,
+     "belongsTo": "Performance report",
+     "lesson": "The performance and achievement report is due in six months.",
+     "ref": "Rule 242"
+    },
+    {
+     "id": "c",
+     "text": "3 months",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "Three months is too short, because the accounts have to be audited first.",
+     "ref": "Rule 238"
+    },
+    {
+     "id": "d",
+     "text": "24 months",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "Two years is double the time allowed.",
+     "ref": "Rule 238"
+    }
+   ],
+   "memoryTip": "Report in 6, certificate in 12.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 238(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CAG report on utilization certificates",
+      "url": "https://cag.gov.in/uploads/download_audit_report/2019/Chapter_3_Financial_Reporting_of_Report_No_2_of_2019_State_Finances_Government_of_Gujarat.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-ucform",
+   "topicId": "finance",
+   "pattern": "form",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In which form does an autonomous body like IISER give the utilization certificate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "GFR 12-B",
+     "correct": false,
+     "belongsTo": "Loans",
+     "lesson": "12-B is for a loan given by the Government.",
+     "ref": "Rule 256"
+    },
+    {
+     "id": "b",
+     "text": "GFR 12-C",
+     "correct": false,
+     "belongsTo": "State Governments",
+     "lesson": "12-C is used by State Governments.",
+     "ref": "Rule 239"
+    },
+    {
+     "id": "c",
+     "text": "GFR 19-A",
+     "correct": false,
+     "belongsTo": "Old form",
+     "lesson": "19-A was the form under the older GFR 2005.",
+     "ref": "GFR 2005"
+    },
+    {
+     "id": "d",
+     "text": "GFR 12-A",
+     "correct": true,
+     "belongsTo": "Autonomous bodies",
+     "lesson": "It shows the grant received, the amount spent and the balance.",
+     "ref": "Rule 238"
+    }
+   ],
+   "memoryTip": "A for Autonomous.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 238(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Form GFR 12-A",
+      "url": "https://www.nirdpr.org.in/Rseti/documents/GFR12AUtilizationCertificate130718.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Form GFR 12-A, ICAR copy",
+      "url": "https://cbp.icar.gov.in/Data/Announcements/AUC_GFR_12_A_Format_for_ICAR.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finance-capbud",
+   "topicId": "finance",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is capital budgeting?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Planning the daily need of cash",
+     "correct": false,
+     "belongsTo": "Working capital management",
+     "lesson": "Daily needs are met from current assets.",
+     "ref": "Financial management"
+    },
+    {
+     "id": "b",
+     "text": "Starting every budget from zero",
+     "correct": false,
+     "belongsTo": "Zero-based budgeting",
+     "lesson": "In zero-based budgeting, each item must be justified afresh every year.",
+     "ref": "Financial management"
+    },
+    {
+     "id": "c",
+     "text": "Choosing long-term investments like buildings and machines",
+     "correct": true,
+     "belongsTo": "Capital budgeting",
+     "lesson": "Methods like net present value and payback period are used to compare the choices.",
+     "ref": "Financial management"
+    },
+    {
+     "id": "d",
+     "text": "Changing the budget as the level of work changes",
+     "correct": false,
+     "belongsTo": "Flexible budget",
+     "lesson": "A flexible budget moves with the volume of work.",
+     "ref": "Financial management"
+    }
+   ],
+   "memoryTip": "Big money, long time.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Financial management basics",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Capital budgeting, Vedantu",
+      "url": "https://www.vedantu.com/commerce/capital-budgeting"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Capital budgeting, Saylor Academy",
+      "url": "https://learn.saylor.org/mod/book/view.php?id=90191"
+     }
+    ]
+   }
+  }
+ ]
+}

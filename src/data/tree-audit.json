@@ -1,0 +1,105 @@
+{
+ "topicId": "audit",
+ "title": "Checking the money, and where it comes from",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "audit-n-start",
+  "title": "Public money has been spent",
+  "key": "Somebody independent must check",
+  "teach": "The person who spends cannot be the one who certifies. So an outside auditor looks at the accounts.",
+  "ref": "Principle of audit",
+  "q": [],
+  "children": [
+   {
+    "id": "audit-n-cag",
+    "title": "Comptroller and Auditor General",
+    "key": "Article 148",
+    "teach": "The CAG is appointed by the President and has a fixed term.",
+    "ref": "Constitution, Article 148",
+    "q": [
+     "audit-cagart",
+     "audit-cagterm"
+    ],
+    "children": [
+     {
+      "id": "audit-n-inst",
+      "title": "Audit of the institute",
+      "key": "Section 22",
+      "teach": "Yes. IISER runs mostly on Government grants, so the CAG audits it.",
+      "ref": "NITSER Act, section 22",
+      "q": [
+       "audit-instaudit"
+      ],
+      "children": [],
+      "why": "Does it cover an institute like IISER?"
+     },
+     {
+      "id": "audit-n-rep",
+      "title": "Audit report",
+      "key": "Article 151",
+      "teach": "It goes to the President, and then to Parliament, because the money belongs to the people.",
+      "ref": "Constitution, Article 151",
+      "q": [
+       "audit-report"
+      ],
+      "children": [],
+      "why": "The audit is over. Who hears about it?"
+     }
+    ],
+    "why": "Who is independent enough?"
+   },
+   {
+    "id": "audit-n-tax",
+    "title": "Income tax",
+    "key": "New Act from 1 April 2026",
+    "teach": "The old Act of 1961 is replaced. Two confusing years became one \"tax year\".",
+    "ref": "Income-tax Act 2025",
+    "q": [
+     "audit-taxyear",
+     "audit-newact"
+    ],
+    "children": [
+     {
+      "id": "audit-n-slab",
+      "title": "Slabs and rebate",
+      "key": "₹4 lakh and ₹12.75 lakh",
+      "teach": "The first ₹4 lakh is at nil rate. With the rebate and standard deduction, salary up to ₹12.75 lakh has no tax in the new regime.",
+      "ref": "Income-tax Act 2025",
+      "q": [
+       "audit-slab",
+       "audit-rebate"
+      ],
+      "children": [
+       {
+        "id": "audit-n-tds",
+        "title": "TDS on salary",
+        "key": "Section 392, Form 130",
+        "teach": "The office cuts it from the salary every month. At the end it gives Form 130 as proof.",
+        "ref": "Income-tax Act 2025, section 392",
+        "q": [
+         "audit-form130"
+        ],
+        "children": [],
+        "why": "Nobody pays it all at the year end."
+       }
+      ],
+      "why": "How much does a salaried person pay?"
+     },
+     {
+      "id": "audit-n-gst",
+      "title": "GST",
+      "key": "5%, 18%, 40%",
+      "teach": "It is an indirect tax. Since September 2025 there are two main rates and one special rate.",
+      "ref": "GST Council, 56th meeting",
+      "q": [
+       "audit-gst"
+      ],
+      "children": [],
+      "why": "You also pay tax when you buy something."
+     }
+    ],
+    "why": "But where does public money come from? From taxes."
+   }
+  ]
+ }
+}

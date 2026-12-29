@@ -1,0 +1,801 @@
+{
+ "questions": [
+  {
+   "id": "egov-find",
+   "topicId": "egov",
+   "pattern": "shortcut",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In MS Word, which shortcut opens Find and Replace?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ctrl + H",
+     "correct": true,
+     "belongsTo": "Replace",
+     "lesson": "It changes one word to another in the whole document.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "b",
+     "text": "Ctrl + F",
+     "correct": false,
+     "belongsTo": "Find",
+     "lesson": "It only searches for a word.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "c",
+     "text": "Ctrl + K",
+     "correct": false,
+     "belongsTo": "Hyperlink",
+     "lesson": "It inserts a link.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "d",
+     "text": "Ctrl + E",
+     "correct": false,
+     "belongsTo": "Centre",
+     "lesson": "It places the paragraph in the centre.",
+     "ref": "Microsoft Word"
+    }
+   ],
+   "memoryTip": "F finds, H replaces.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Word shortcuts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Word shortcuts, CUNY help desk",
+      "url": "https://helpdesk.mec.cuny.edu/support/solutions/articles/5000047312-keyboard-shortcuts-for-microsoft-word"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Word shortcuts list",
+      "url": "https://www.scribd.com/document/522357784/word"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-centre",
+   "topicId": "egov",
+   "pattern": "shortcut",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In MS Word, which shortcut centres a paragraph?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ctrl + C",
+     "correct": false,
+     "belongsTo": "Copy",
+     "lesson": "It copies the selected text.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "b",
+     "text": "Ctrl + L",
+     "correct": false,
+     "belongsTo": "Left",
+     "lesson": "It aligns the paragraph to the left.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "c",
+     "text": "Ctrl + J",
+     "correct": false,
+     "belongsTo": "Justify",
+     "lesson": "It makes both edges straight.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "d",
+     "text": "Ctrl + E",
+     "correct": true,
+     "belongsTo": "Centre",
+     "lesson": "The letter C was already taken by Copy.",
+     "ref": "Microsoft Word"
+    }
+   ],
+   "memoryTip": "L left, E centre, R right, J justify.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Word shortcuts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Office shortcuts, Dummies",
+      "url": "https://www.dummies.com/article/technology/software/microsoft-products/general-microsoft/office-2021-for-seniors-for-dummies-cheat-sheet-289688/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Word shortcuts list",
+      "url": "https://www.scribd.com/document/522357784/word"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-link",
+   "topicId": "egov",
+   "pattern": "shortcut",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Which shortcut inserts a hyperlink in Word and Excel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ctrl + H",
+     "correct": false,
+     "belongsTo": "Replace",
+     "lesson": "It opens Find and Replace.",
+     "ref": "Microsoft Office"
+    },
+    {
+     "id": "b",
+     "text": "Ctrl + Y",
+     "correct": false,
+     "belongsTo": "Redo",
+     "lesson": "It repeats what was undone.",
+     "ref": "Microsoft Office"
+    },
+    {
+     "id": "c",
+     "text": "Ctrl + K",
+     "correct": true,
+     "belongsTo": "Hyperlink",
+     "lesson": "It works the same way in both programs.",
+     "ref": "Microsoft Office"
+    },
+    {
+     "id": "d",
+     "text": "Ctrl + 1",
+     "correct": false,
+     "belongsTo": "Format Cells in Excel",
+     "lesson": "It opens the Format Cells box.",
+     "ref": "Microsoft Excel"
+    }
+   ],
+   "memoryTip": "K for linK.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Office shortcuts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Keyboard shortcuts in Word, Microsoft",
+      "url": "https://support.office.com/en-gb/article/6a7abb9e-0a36-448b-8704-f64a92ee2097"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Office shortcuts, Dummies",
+      "url": "https://www.dummies.com/article/technology/software/microsoft-products/general-microsoft/office-2021-for-seniors-for-dummies-cheat-sheet-289688/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-f2",
+   "topicId": "egov",
+   "pattern": "shortcut",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In MS Excel, which key lets you edit the selected cell?",
+   "options": [
+    {
+     "id": "a",
+     "text": "F4",
+     "correct": false,
+     "belongsTo": "Fix the cell reference",
+     "lesson": "While typing a formula, it adds the $ signs.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "b",
+     "text": "F2",
+     "correct": true,
+     "belongsTo": "Edit the cell",
+     "lesson": "The cursor goes to the end of the cell's contents.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "c",
+     "text": "F5",
+     "correct": false,
+     "belongsTo": "Go To",
+     "lesson": "It opens the Go To box.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "d",
+     "text": "F7",
+     "correct": false,
+     "belongsTo": "Spelling",
+     "lesson": "It starts the spelling check.",
+     "ref": "Microsoft Excel"
+    }
+   ],
+   "memoryTip": "2 edit, 4 fix, 5 go, 7 spell.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Excel shortcuts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Keyboard shortcuts in Excel, Microsoft",
+      "url": "https://support.microsoft.com/Accessibility/excel/keyboard-shortcuts-in-excel"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Function keys in Office, PCWorld",
+      "url": "https://www.pcworld.com/article/430957/the-15-function-key-strokes-everyone-should-know-to-zip-around-microsoft-office.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-abs",
+   "topicId": "egov",
+   "pattern": "concept",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In Excel, what does $A$1 mean in a formula?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The reference stays the same when the formula is copied",
+     "correct": true,
+     "belongsTo": "Absolute reference",
+     "lesson": "F4 adds the $ signs quickly.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "b",
+     "text": "The reference changes with each copy",
+     "correct": false,
+     "belongsTo": "Relative reference",
+     "lesson": "Plain A1 changes when it is copied to another cell.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "c",
+     "text": "The cell holds an amount in dollars",
+     "correct": false,
+     "belongsTo": "Currency format",
+     "lesson": "Currency is a way of showing the number. It is set in Format Cells.",
+     "ref": "Microsoft Excel"
+    },
+    {
+     "id": "d",
+     "text": "Only the column stays the same",
+     "correct": false,
+     "belongsTo": "Mixed reference",
+     "lesson": "$A1 fixes only the column, and A$1 fixes only the row.",
+     "ref": "Microsoft Excel"
+    }
+   ],
+   "memoryTip": "$ is a lock, not a dollar.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Excel cell references",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Function keys in Office, PCWorld",
+      "url": "https://www.pcworld.com/article/430957/the-15-function-key-strokes-everyone-should-know-to-zip-around-microsoft-office.html"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Excel shortcuts, Windows Central",
+      "url": "https://www.windowscentral.com/microsoft-excel-keyboard-shortcuts-you-need-master"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-spell",
+   "topicId": "egov",
+   "pattern": "shortcut",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Which key starts the spelling check in Word and Excel?",
+   "options": [
+    {
+     "id": "a",
+     "text": "F1",
+     "correct": false,
+     "belongsTo": "Help",
+     "lesson": "It opens Help.",
+     "ref": "Microsoft Office"
+    },
+    {
+     "id": "b",
+     "text": "F12",
+     "correct": false,
+     "belongsTo": "Save As in Word",
+     "lesson": "It lets you save the file with a new name.",
+     "ref": "Microsoft Word"
+    },
+    {
+     "id": "c",
+     "text": "F5",
+     "correct": false,
+     "belongsTo": "Go To",
+     "lesson": "It takes you to a page or a cell.",
+     "ref": "Microsoft Office"
+    },
+    {
+     "id": "d",
+     "text": "F7",
+     "correct": true,
+     "belongsTo": "Spelling",
+     "lesson": "It works in most Office programs.",
+     "ref": "Microsoft Office"
+    }
+   ],
+   "memoryTip": "Seven spells.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "MS Office shortcuts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Office shortcuts, Dummies",
+      "url": "https://www.dummies.com/article/technology/software/microsoft-products/general-microsoft/office-2021-for-seniors-for-dummies-cheat-sheet-289688/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Function keys in Office, PCWorld",
+      "url": "https://www.pcworld.com/article/430957/the-15-function-key-strokes-everyone-should-know-to-zip-around-microsoft-office.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-pfms",
+   "topicId": "egov",
+   "pattern": "fact",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Who developed and runs the Public Financial Management System (PFMS)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comptroller and Auditor General",
+     "correct": false,
+     "belongsTo": "Audit",
+     "lesson": "The CAG checks the accounts afterwards.",
+     "ref": "Constitution, Article 148"
+    },
+    {
+     "id": "b",
+     "text": "Reserve Bank of India",
+     "correct": false,
+     "belongsTo": "Central bank",
+     "lesson": "The RBI is the banker to the Government.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "c",
+     "text": "Controller General of Accounts",
+     "correct": true,
+     "belongsTo": "PFMS",
+     "lesson": "It is under the Department of Expenditure. It tracks government money and pays people directly in the bank.",
+     "ref": "PFMS"
+    },
+    {
+     "id": "d",
+     "text": "National Informatics Centre",
+     "correct": false,
+     "belongsTo": "Technical support",
+     "lesson": "NIC gives technical support to many government systems, such as eOffice.",
+     "ref": "NIC"
+    }
+   ],
+   "memoryTip": "CGA pays and tracks, CAG checks.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "PFMS, Department of Expenditure",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "About PFMS, National Informatics Centre",
+      "url": "https://www.nic.in/?p=5663"
+     },
+     {
+      "role": "cross_check",
+      "ref": "About PFMS, Controller General of Accounts",
+      "url": "https://cga.gov.in/Page/Publication.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-eoffice",
+   "topicId": "egov",
+   "pattern": "fact",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What is eOffice used for in government offices?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buying goods online",
+     "correct": false,
+     "belongsTo": "GeM",
+     "lesson": "Government e-Marketplace is for buying.",
+     "ref": "GFR 2017, Rule 149"
+    },
+    {
+     "id": "b",
+     "text": "Moving files and notes electronically",
+     "correct": true,
+     "belongsTo": "eOffice",
+     "lesson": "A file can be created, noted on and approved without paper.",
+     "ref": "NIC"
+    },
+    {
+     "id": "c",
+     "text": "Paying salaries and grants",
+     "correct": false,
+     "belongsTo": "PFMS",
+     "lesson": "Payments go through PFMS.",
+     "ref": "PFMS"
+    },
+    {
+     "id": "d",
+     "text": "Keeping a citizen's certificates",
+     "correct": false,
+     "belongsTo": "DigiLocker",
+     "lesson": "DigiLocker keeps documents in digital form.",
+     "ref": "Digital India"
+    }
+   ],
+   "memoryTip": "eOffice moves files, PFMS moves money, GeM moves goods.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "eOffice, National Informatics Centre",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Digital India initiatives",
+      "url": "https://www.digitalindia.gov.in/initiatives/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NIC digital platforms",
+      "url": "https://amritmahotsav.negd.in/presentation/NIC-Public%20Digital%20Platforms%20Enabling%20Good%20Governance-%20D%20C%20Misra,%20DDG,%20NIC.pdf",
+      "date": "2021-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-phish",
+   "topicId": "egov",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "A fake e-mail that looks like it is from your bank and asks for your password is called:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Phishing",
+     "correct": true,
+     "belongsTo": "Fake message",
+     "lesson": "It tricks a person into giving secrets. A real bank does not ask for a password.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "b",
+     "text": "Ransomware",
+     "correct": false,
+     "belongsTo": "Locks your files",
+     "lesson": "It blocks your files and asks for money to open them.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "c",
+     "text": "Vishing",
+     "correct": false,
+     "belongsTo": "Phone call",
+     "lesson": "The same trick done over a phone call.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "d",
+     "text": "Spyware",
+     "correct": false,
+     "belongsTo": "Hidden watcher",
+     "lesson": "It secretly watches what you do and sends it out.",
+     "ref": "Cyber safety"
+    }
+   ],
+   "memoryTip": "Phishing = fishing for passwords.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Cyber safety awareness",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Network threats, NCERT CIET",
+      "url": "https://ciet.ncert.gov.in/storage/app/public/files/17/Workshop_and_training_files/dnse/Presentation-4.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "User safety handbook, Assam Government site",
+      "url": "https://kokrajhar.assam.gov.in/sites/default/files/public_utility/FINAL_%20FEB11_SII%20User%20Safety%20Handbook_compressed.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-ransom",
+   "topicId": "egov",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Which harmful program blocks your files and asks for money?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Worm",
+     "correct": false,
+     "belongsTo": "Spreads by itself",
+     "lesson": "A worm copies itself from one computer to another.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "b",
+     "text": "Trojan",
+     "correct": false,
+     "belongsTo": "Looks useful",
+     "lesson": "A Trojan hides inside a program that looks useful.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "c",
+     "text": "Adware",
+     "correct": false,
+     "belongsTo": "Shows advertisements",
+     "lesson": "Adware keeps showing unwanted advertisements.",
+     "ref": "Cyber safety"
+    },
+    {
+     "id": "d",
+     "text": "Ransomware",
+     "correct": true,
+     "belongsTo": "Locks your files",
+     "lesson": "Keeping a regular backup is the best protection.",
+     "ref": "Cyber safety"
+    }
+   ],
+   "memoryTip": "Ransom = money to set free.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Cyber safety awareness",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "CERT-In talk hosted by IISc",
+      "url": "https://cs-coe.iisc.ac.in/wp-content/uploads/2020/07/CyberAttackTrends-Countermeasures-NITK-final.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Network threats, NCERT CIET",
+      "url": "https://ciet.ncert.gov.in/storage/app/public/files/17/Workshop_and_training_files/dnse/Presentation-4.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-h1930",
+   "topicId": "egov",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What is the national helpline number for reporting online financial fraud?",
+   "options": [
+    {
+     "id": "a",
+     "text": "112",
+     "correct": false,
+     "belongsTo": "All emergencies",
+     "lesson": "112 is the single emergency number.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "b",
+     "text": "1098",
+     "correct": false,
+     "belongsTo": "Child helpline",
+     "lesson": "1098 is for children in need.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "c",
+     "text": "1930",
+     "correct": true,
+     "belongsTo": "Cyber crime helpline",
+     "lesson": "Call quickly, as the money can sometimes be stopped. Complaints can also be made at cybercrime.gov.in.",
+     "ref": "Indian Cyber Crime Coordination Centre"
+    },
+    {
+     "id": "d",
+     "text": "181",
+     "correct": false,
+     "belongsTo": "Women helpline",
+     "lesson": "181 is for women in need of help.",
+     "ref": "General knowledge"
+    }
+   ],
+   "memoryTip": "1930: money gone, dial at once.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "National cyber crime helpline",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Cyber security talk, Indian Cyber Crime Coordination Centre",
+      "url": "https://mohua.gov.in/upload/events/64783e91014a4CyberSecurityPre.pdf",
+      "date": "2023-05-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "User safety handbook, Assam Government site",
+      "url": "https://kokrajhar.assam.gov.in/sites/default/files/public_utility/FINAL_%20FEB11_SII%20User%20Safety%20Handbook_compressed.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-cert",
+   "topicId": "egov",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Within how many hours must an organisation report a cyber incident to CERT-In?",
+   "options": [
+    {
+     "id": "a",
+     "text": "24 hours",
+     "correct": false,
+     "belongsTo": "Not in the directions",
+     "lesson": "The time given is much shorter.",
+     "ref": "CERT-In directions dated 28.04.2022"
+    },
+    {
+     "id": "b",
+     "text": "6 hours",
+     "correct": true,
+     "belongsTo": "CERT-In directions",
+     "lesson": "It is counted from noticing the incident. Government organisations are also covered.",
+     "ref": "CERT-In directions dated 28.04.2022"
+    },
+    {
+     "id": "c",
+     "text": "48 hours",
+     "correct": false,
+     "belongsTo": "RTI, life or liberty",
+     "lesson": "48 hours belongs to the RTI Act.",
+     "ref": "RTI Act, section 7(1)"
+    },
+    {
+     "id": "d",
+     "text": "72 hours",
+     "correct": false,
+     "belongsTo": "Rule in some other countries",
+     "lesson": "Some foreign laws give 72 hours.",
+     "ref": "General knowledge"
+    }
+   ],
+   "memoryTip": "Six hours to say \"we are hit\".",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CERT-In directions dated 28.04.2022",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "CERT-In six-hour rule, Internet Society",
+      "url": "https://www.internetsociety.org/wp-content/uploads/2022/06/IIB-India-CERT-In-Directions-2022.pdf",
+      "date": "2022-06-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CERT-In directions, Hunton",
+      "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2022/05/02/india-to-require-cybersecurity-incident-reporting-within-six-hours/",
+      "date": "2022-05-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egov-s66",
+   "topicId": "egov",
+   "pattern": "rule-number",
+   "difficulty": 3,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Using another person's password dishonestly is punished under which section of the IT Act?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Section 66C",
+     "correct": true,
+     "belongsTo": "Identity theft",
+     "lesson": "It can mean up to three years in jail and a fine up to ₹1 lakh.",
+     "ref": "IT Act 2000, section 66C"
+    },
+    {
+     "id": "b",
+     "text": "Section 66D",
+     "correct": false,
+     "belongsTo": "Cheating by pretending",
+     "lesson": "66D is for cheating by pretending to be someone else online.",
+     "ref": "IT Act 2000, section 66D"
+    },
+    {
+     "id": "c",
+     "text": "Section 66E",
+     "correct": false,
+     "belongsTo": "Privacy",
+     "lesson": "66E is for taking or sharing private pictures of a person.",
+     "ref": "IT Act 2000, section 66E"
+    },
+    {
+     "id": "d",
+     "text": "Section 66F",
+     "correct": false,
+     "belongsTo": "Cyber terrorism",
+     "lesson": "66F can bring jail for life.",
+     "ref": "IT Act 2000, section 66F"
+    }
+   ],
+   "memoryTip": "C copy identity, D deceive, E expose, F fear.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "IT Act 2000, section 66C",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "IT Act offences, Taxmann",
+      "url": "https://www.taxmann.com/post/blog/section-66-of-it-act"
+     },
+     {
+      "role": "cross_check",
+      "ref": "IT Act offences, TutorialsPoint",
+      "url": "https://www.tutorialspoint.com/information_security_cyber_law/offences_and_penalties.htm"
+     }
+    ]
+   }
+  }
+ ]
+}

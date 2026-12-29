@@ -1,0 +1,502 @@
+{
+ "questions": [
+  {
+   "id": "stores-verify",
+   "topicId": "stores",
+   "pattern": "time-limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How often must fixed assets be physically verified?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Once in three years",
+     "correct": false,
+     "belongsTo": "Bigger libraries",
+     "lesson": "Three years is for a library with more than 20,000 and up to 50,000 books.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "b",
+     "text": "Every six months",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "No six-month cycle is given in Rule 213.",
+     "ref": "Rule 213"
+    },
+    {
+     "id": "c",
+     "text": "At least once a year",
+     "correct": true,
+     "belongsTo": "Physical verification",
+     "lesson": "The result is written in the register. The person who keeps the items must be present.",
+     "ref": "Rule 213"
+    },
+    {
+     "id": "d",
+     "text": "Only when the store-keeper changes",
+     "correct": false,
+     "belongsTo": "Handing over charge",
+     "lesson": "A signed statement is made at that time also, but yearly checking still goes on.",
+     "ref": "Rule 216"
+    }
+   ],
+   "memoryTip": "Assets have a yearly check-up.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 213",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR rules on stores, reprint",
+      "url": "https://allinoneforfree100.blogspot.com/2024/08/indian-railway-codes-and-manuals_95.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-forms",
+   "topicId": "stores",
+   "pattern": "form",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In which form is the register of fixed assets kept?",
+   "options": [
+    {
+     "id": "a",
+     "text": "GFR 23",
+     "correct": false,
+     "belongsTo": "Consumables",
+     "lesson": "Things that get used up, like paper and chemicals, go into GFR 23.",
+     "ref": "Rule 211"
+    },
+    {
+     "id": "b",
+     "text": "GFR 22",
+     "correct": true,
+     "belongsTo": "Fixed assets",
+     "lesson": "Items like computers and furniture that last for years are entered here.",
+     "ref": "Rule 211"
+    },
+    {
+     "id": "c",
+     "text": "GFR 18",
+     "correct": false,
+     "belongsTo": "Library books",
+     "lesson": "Library books have their own register.",
+     "ref": "Rule 211"
+    },
+    {
+     "id": "d",
+     "text": "GFR 24",
+     "correct": false,
+     "belongsTo": "Historical or artistic items",
+     "lesson": "Museum-like items are entered in GFR 24.",
+     "ref": "Rule 211"
+    }
+   ],
+   "memoryTip": "22 stays, 23 gets used up, 18 is read, 24 is admired.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 211",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR chapter 7, summary notes",
+      "url": "https://www.scribd.com/document/985938004/Chapter-7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-lib",
+   "topicId": "stores",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A library has 18,000 books. How often must all of them be verified?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Every year",
+     "correct": true,
+     "belongsTo": "Up to 20,000 volumes",
+     "lesson": "A small library can be checked fully each year.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "b",
+     "text": "Once in three years",
+     "correct": false,
+     "belongsTo": "20,001 to 50,000 volumes",
+     "lesson": "Bigger libraries get three years.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "c",
+     "text": "By sample checking",
+     "correct": false,
+     "belongsTo": "Above 50,000 volumes",
+     "lesson": "Very large libraries check only samples, at gaps of not more than three years.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "d",
+     "text": "Once in five years",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "No five-year cycle is given.",
+     "ref": "Rule 215"
+    }
+   ],
+   "memoryTip": "20,000: yearly. 50,000: three-yearly. More: sample.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 215",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR rules on stores, reprint",
+      "url": "https://allinoneforfree100.blogspot.com/2024/08/indian-railway-codes-and-manuals_95.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-loss",
+   "topicId": "stores",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In a library, how many lost volumes for every 1,000 issued or consulted in a year are treated as reasonable?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "The rule allows a little more, because many readers handle the books.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "b",
+     "text": "10",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "Ten would be double the limit.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "c",
+     "text": "3",
+     "correct": false,
+     "belongsTo": "Years between checks",
+     "lesson": "Three is the number of years between checks in bigger libraries.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "d",
+     "text": "5",
+     "correct": true,
+     "belongsTo": "Reasonable loss",
+     "lesson": "But loss of a rare book, or one costing more than ₹1,000, must be looked into.",
+     "ref": "Rule 215"
+    }
+   ],
+   "memoryTip": "5 in 1,000 is forgiven.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 215",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR chapter 7, summary notes",
+      "url": "https://www.scribd.com/document/985938004/Chapter-7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-surplus",
+   "topicId": "stores",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "When is an item in stock ordinarily treated as surplus?",
+   "options": [
+    {
+     "id": "a",
+     "text": "When it has been lying for over three years",
+     "correct": false,
+     "belongsTo": "Library checking",
+     "lesson": "Three years belongs to library verification.",
+     "ref": "Rule 215"
+    },
+    {
+     "id": "b",
+     "text": "When its price falls below half",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "A fall in price does not by itself make an item surplus.",
+     "ref": "Rule 214"
+    },
+    {
+     "id": "c",
+     "text": "When it has been lying for over a year",
+     "correct": true,
+     "belongsTo": "Surplus stock",
+     "lesson": "The office should hold only what it needs, so that money is not locked up.",
+     "ref": "Rule 214"
+    },
+    {
+     "id": "d",
+     "text": "When it cannot be repaired",
+     "correct": false,
+     "belongsTo": "Unserviceable",
+     "lesson": "An item that cannot be used is unserviceable, which is a different reason for disposal.",
+     "ref": "Rule 217"
+    }
+   ],
+   "memoryTip": "One year untouched, surplus.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 214",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR chapter 7, summary notes",
+      "url": "https://www.scribd.com/document/985938004/Chapter-7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-mode",
+   "topicId": "stores",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Above what assessed residual value must surplus goods be sold by advertised tender or public auction?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹2 lakh",
+     "correct": false,
+     "belongsTo": "Limit before July 2024",
+     "lesson": "₹2 lakh was doubled by the OM of 10 July 2024. Old guide books still show it.",
+     "ref": "Rule 218, before 10.07.2024"
+    },
+    {
+     "id": "b",
+     "text": "₹4 lakh",
+     "correct": true,
+     "belongsTo": "Present limit",
+     "lesson": "Below this, the competent authority decides the method.",
+     "ref": "Rule 218"
+    },
+    {
+     "id": "c",
+     "text": "₹50,000",
+     "correct": false,
+     "belongsTo": "Direct purchase on GeM",
+     "lesson": "₹50,000 is about buying, not selling.",
+     "ref": "Rule 149"
+    },
+    {
+     "id": "d",
+     "text": "₹10 lakh",
+     "correct": false,
+     "belongsTo": "Bidding on GeM",
+     "lesson": "Above ₹10 lakh, buying on GeM needs bids.",
+     "ref": "Rule 149"
+    }
+   ],
+   "memoryTip": "Selling old things: 2 became 4.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 218",
+    "order": "OM F.1/3/2024-PPD dated 10.07.2024",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "latest_order",
+      "ref": "OM F.1/3/2024-PPD, summary of changes",
+      "url": "https://teamleaseregtech.com/updates/article/33457/mof-notified-regarding-the-amendment-in-general-financial-rules-2017",
+      "date": "2024-07-10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-emd",
+   "topicId": "stores",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In a public auction of old stores, how much earnest money is taken on the spot from the highest bidder?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not less than 25% of the bid",
+     "correct": true,
+     "belongsTo": "Auction",
+     "lesson": "The goods go out only after the full balance is paid.",
+     "ref": "Rule 220"
+    },
+    {
+     "id": "b",
+     "text": "Ordinarily 10% of the reserved price",
+     "correct": false,
+     "belongsTo": "Advertised tender",
+     "lesson": "10% is the usual bid security when the goods are sold by tender.",
+     "ref": "Rule 219"
+    },
+    {
+     "id": "c",
+     "text": "2% to 5% of the estimated value",
+     "correct": false,
+     "belongsTo": "Bid security while buying",
+     "lesson": "2% to 5% is the bid security when the office buys goods.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "d",
+     "text": "100% of the bid",
+     "correct": false,
+     "belongsTo": "Before taking the goods",
+     "lesson": "The full amount is needed before the goods are lifted, not at the fall of the hammer.",
+     "ref": "Rule 220"
+    }
+   ],
+   "memoryTip": "Hammer falls, a quarter falls in.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 220",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "original",
+      "ref": "GFR 2017 (NITI Aayog copy)",
+      "url": "https://www.niti.gov.in/sites/default/files/2021-08/GFR2017_06082021.pdf",
+      "date": "2021-08-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stores-charge",
+   "topicId": "stores",
+   "pattern": "document",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "When the store-keeper is transferred, who signs the statement of stores handed over?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only the incoming officer",
+     "correct": false,
+     "belongsTo": "Not enough",
+     "lesson": "The person giving charge must also certify what is handed over.",
+     "ref": "Rule 216"
+    },
+    {
+     "id": "b",
+     "text": "Only the head of the office",
+     "correct": false,
+     "belongsTo": "Not the rule",
+     "lesson": "The head may countersign, but the rule asks for the two officers.",
+     "ref": "Rule 216"
+    },
+    {
+     "id": "c",
+     "text": "A verification committee",
+     "correct": false,
+     "belongsTo": "Different work",
+     "lesson": "Checking teams come in at physical verification or disposal.",
+     "ref": "Rules 213 and 217"
+    },
+    {
+     "id": "d",
+     "text": "Both the outgoing and the incoming officer",
+     "correct": true,
+     "belongsTo": "Transfer of charge",
+     "lesson": "Each keeps a copy, so nobody can blame the other later.",
+     "ref": "Rule 216"
+    }
+   ],
+   "memoryTip": "Two hands give and take, two hands sign.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 216",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR chapter 7, summary notes",
+      "url": "https://www.scribd.com/document/985938004/Chapter-7"
+     }
+    ]
+   }
+  }
+ ]
+}

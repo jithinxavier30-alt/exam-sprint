@@ -1,0 +1,631 @@
+{
+ "questions": [
+  {
+   "id": "reserve-pct",
+   "topicId": "reserve",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In all-India direct recruitment by open competition, what are the reservation percentages for SC, ST and OBC?",
+   "options": [
+    {
+     "id": "a",
+     "text": "16.66%, 7.5% and 25.84%",
+     "correct": false,
+     "belongsTo": "Not by open competition",
+     "lesson": "These apply when all-India recruitment is made in another way.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "b",
+     "text": "15%, 7.5% and 0%",
+     "correct": false,
+     "belongsTo": "Promotion",
+     "lesson": "There is no OBC reservation in promotion.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "10%, 1% and 27%",
+     "correct": false,
+     "belongsTo": "Local recruitment in Kerala",
+     "lesson": "Group C posts that draw local candidates follow a State-wise table.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "d",
+     "text": "15%, 7.5% and 27%",
+     "correct": true,
+     "belongsTo": "Open competition, all India",
+     "lesson": "With 10% for EWS, the total comes to 59.5%.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    }
+   ],
+   "memoryTip": "15, half of 15, and 27.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT master circular on reservation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     },
+     {
+      "role": "cross_check",
+      "ref": "DoPT compilation on reservation, EPFO copy",
+      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2022-2023/circular_EO_20032023.pdf",
+      "date": "2023-03-20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-ews",
+   "topicId": "reserve",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What is the reservation for the Economically Weaker Sections in direct recruitment?",
+   "options": [
+    {
+     "id": "a",
+     "text": "4%",
+     "correct": false,
+     "belongsTo": "Benchmark disabilities",
+     "lesson": "4% is for persons with benchmark disabilities.",
+     "ref": "OM dated 15.01.2018"
+    },
+    {
+     "id": "b",
+     "text": "7.5%",
+     "correct": false,
+     "belongsTo": "ST",
+     "lesson": "7.5% is for the Scheduled Tribes.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "10%",
+     "correct": true,
+     "belongsTo": "EWS",
+     "lesson": "It is for persons not covered by SC, ST or OBC reservation.",
+     "ref": "OM dated 31.01.2019"
+    },
+    {
+     "id": "d",
+     "text": "27%",
+     "correct": false,
+     "belongsTo": "OBC",
+     "lesson": "27% is for the Other Backward Classes.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    }
+   ],
+   "memoryTip": "EWS = even ten.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM dated 31.01.2019 and master circular",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on EWS reservation",
+      "url": "https://dopt.gov.in/sites/default/files/ewsf28fT.PDF",
+      "date": "2019-01-31"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-ewsinc",
+   "topicId": "reserve",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "To be treated as EWS, the family's gross yearly income must be below:",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹6 lakh",
+     "correct": false,
+     "belongsTo": "Older creamy layer limit",
+     "lesson": "₹6 lakh was the OBC creamy layer limit from 2013 to 2017.",
+     "ref": "Creamy layer orders"
+    },
+    {
+     "id": "b",
+     "text": "₹8 lakh",
+     "correct": true,
+     "belongsTo": "EWS income limit",
+     "lesson": "Family property is also checked. For example, 5 acres of farm land or more takes a family out.",
+     "ref": "OM dated 31.01.2019"
+    },
+    {
+     "id": "c",
+     "text": "₹4 lakh",
+     "correct": false,
+     "belongsTo": "Income tax",
+     "lesson": "₹4 lakh is the first slab in the new tax regime.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "d",
+     "text": "₹12 lakh",
+     "correct": false,
+     "belongsTo": "Income tax rebate",
+     "lesson": "₹12 lakh is the income up to which the rebate makes the tax nil.",
+     "ref": "Income-tax Act 2025"
+    }
+   ],
+   "memoryTip": "8 for EWS, 8 for creamy layer.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM dated 31.01.2019",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on EWS reservation",
+      "url": "https://dopt.gov.in/sites/default/files/ewsf28fT.PDF",
+      "date": "2019-01-31"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-creamy",
+   "topicId": "reserve",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Since which year has the creamy layer income limit for OBC been ₹8 lakh?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2017",
+     "correct": true,
+     "belongsTo": "Present limit",
+     "lesson": "It was raised from ₹6 lakh. It has not been changed since.",
+     "ref": "Creamy layer orders"
+    },
+    {
+     "id": "b",
+     "text": "1993",
+     "correct": false,
+     "belongsTo": "Start of the creamy layer",
+     "lesson": "The first limit, in 1993, was ₹1 lakh.",
+     "ref": "DoPT OM of 1993"
+    },
+    {
+     "id": "c",
+     "text": "2013",
+     "correct": false,
+     "belongsTo": "Earlier rise",
+     "lesson": "In 2013 the limit became ₹6 lakh.",
+     "ref": "Creamy layer orders"
+    },
+    {
+     "id": "d",
+     "text": "2019",
+     "correct": false,
+     "belongsTo": "Start of EWS reservation",
+     "lesson": "2019 is when the 10% for EWS began.",
+     "ref": "OM dated 31.01.2019"
+    }
+   ],
+   "memoryTip": "1, 2.5, 4.5, 6, 8.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "OBC creamy layer limit",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Creamy layer limit, Business Standard",
+      "url": "https://www.business-standard.com/india-news/creamy-layer-in-obc-quota-cannot-be-decided-solely-on-parents-income-sc-126031300109_1.html",
+      "date": "2026-03-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-pwd",
+   "topicId": "reserve",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What percentage of direct recruitment vacancies is reserved for persons with benchmark disabilities?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3%",
+     "correct": false,
+     "belongsTo": "Limit under the old Act",
+     "lesson": "It was 3% before the Act of 2016.",
+     "ref": "Persons with Disabilities Act 1995"
+    },
+    {
+     "id": "b",
+     "text": "10%",
+     "correct": false,
+     "belongsTo": "EWS, or ex-servicemen in Group C",
+     "lesson": "10% is the figure for both of these.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "1%",
+     "correct": false,
+     "belongsTo": "One group of disabilities",
+     "lesson": "1% is the share of each group inside the 4%.",
+     "ref": "OM dated 15.01.2018"
+    },
+    {
+     "id": "d",
+     "text": "4%",
+     "correct": true,
+     "belongsTo": "Benchmark disabilities",
+     "lesson": "1% each for sight, hearing and movement, and 1% for the remaining group.",
+     "ref": "OM dated 15.01.2018"
+    }
+   ],
+   "memoryTip": "Four groups, 1% each.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM dated 15.01.2018",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on benchmark disabilities",
+      "url": "https://www.gconnect.in/?p=20614",
+      "date": "2018-01-15"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-pwdpts",
+   "topicId": "reserve",
+   "pattern": "number",
+   "difficulty": 3,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "In the 100-point roster for persons with benchmark disabilities, which points are reserved?",
+   "options": [
+    {
+     "id": "a",
+     "text": "25, 50, 75 and 100",
+     "correct": false,
+     "belongsTo": "Last points of the blocks",
+     "lesson": "These are the ends of the blocks, not the reserved points.",
+     "ref": "OM dated 15.01.2018"
+    },
+    {
+     "id": "b",
+     "text": "1, 11, 21 and so on up to 91",
+     "correct": false,
+     "belongsTo": "Ex-servicemen, Group C",
+     "lesson": "Ten points in 100 are for ex-servicemen.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "1, 26, 51 and 76",
+     "correct": true,
+     "belongsTo": "One in each block of 25",
+     "lesson": "The 100 points are cut into four blocks, and the first point of each is reserved.",
+     "ref": "OM dated 15.01.2018"
+    },
+    {
+     "id": "d",
+     "text": "4, 8, 12 and 16",
+     "correct": false,
+     "belongsTo": "Not in any roster order",
+     "lesson": "4% means 4 points in 100, not every fourth point.",
+     "ref": "OM dated 15.01.2018"
+    }
+   ],
+   "memoryTip": "Start of every 25.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM dated 15.01.2018",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on benchmark disabilities",
+      "url": "https://www.gconnect.in/?p=20614",
+      "date": "2018-01-15"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-exs",
+   "topicId": "reserve",
+   "pattern": "number",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What is the reservation for ex-servicemen in Group C direct recruitment?",
+   "options": [
+    {
+     "id": "a",
+     "text": "20%",
+     "correct": false,
+     "belongsTo": "Former Group D",
+     "lesson": "20% was fixed for Group D posts.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "b",
+     "text": "10%",
+     "correct": true,
+     "belongsTo": "Group C",
+     "lesson": "It is horizontal. The person is adjusted in his own category: SC, ST, OBC, EWS or unreserved.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "4%",
+     "correct": false,
+     "belongsTo": "Benchmark disabilities",
+     "lesson": "4% is another horizontal reservation.",
+     "ref": "OM dated 15.01.2018"
+    },
+    {
+     "id": "d",
+     "text": "27%",
+     "correct": false,
+     "belongsTo": "OBC",
+     "lesson": "27% is a vertical reservation for OBC.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    }
+   ],
+   "memoryTip": "C ten, D twenty.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT master circular on reservation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Reservation rules summary",
+      "url": "https://www.gfr.co.in/p/central-govt-reservation-rules.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-horiz",
+   "topicId": "reserve",
+   "pattern": "classification",
+   "difficulty": 2,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Which of these is a horizontal reservation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reservation for persons with disabilities",
+     "correct": true,
+     "belongsTo": "Horizontal",
+     "lesson": "It cuts across all categories. The person is counted in his own category.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "b",
+     "text": "Reservation for Scheduled Castes",
+     "correct": false,
+     "belongsTo": "Vertical",
+     "lesson": "SC is a separate vertical group.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "c",
+     "text": "Reservation for OBC",
+     "correct": false,
+     "belongsTo": "Vertical",
+     "lesson": "OBC is a separate vertical group.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "d",
+     "text": "Reservation for EWS",
+     "correct": false,
+     "belongsTo": "Vertical",
+     "lesson": "EWS is a separate vertical group for those not in SC, ST or OBC.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    }
+   ],
+   "memoryTip": "Vertical by class, horizontal across class.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Reservation in direct recruitment",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Reservation rules summary",
+      "url": "https://www.gfr.co.in/p/central-govt-reservation-rules.html"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-age",
+   "topicId": "reserve",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "What age relaxation does an SC or ST candidate get in direct recruitment?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 years",
+     "correct": false,
+     "belongsTo": "OBC",
+     "lesson": "OBC candidates outside the creamy layer get 3 years.",
+     "ref": "DoPT orders on age"
+    },
+    {
+     "id": "b",
+     "text": "10 years",
+     "correct": false,
+     "belongsTo": "Benchmark disabilities",
+     "lesson": "A person with benchmark disability gets 10 years.",
+     "ref": "DoPT orders on age"
+    },
+    {
+     "id": "c",
+     "text": "15 years",
+     "correct": false,
+     "belongsTo": "Disability with SC or ST",
+     "lesson": "10 and 5 are added together.",
+     "ref": "DoPT orders on age"
+    },
+    {
+     "id": "d",
+     "text": "5 years",
+     "correct": true,
+     "belongsTo": "SC and ST",
+     "lesson": "It is added to the upper age limit of the post.",
+     "ref": "DoPT orders on age"
+    }
+   ],
+   "memoryTip": "OBC 3, SC/ST 5, disability 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Age relaxation in direct recruitment",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Age relaxation codes, SSC",
+      "url": "https://ssc.nic.in/Downloads/portal/english/Category-Codes%20upper%20age%20limit.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reserve-days45",
+   "topicId": "reserve",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "IIT Hyderabad Junior Assistant, 2023",
+   "question": "Reservation applies to temporary appointments that last for:",
+   "options": [
+    {
+     "id": "a",
+     "text": "30 days or more",
+     "correct": false,
+     "belongsTo": "Not in the rule",
+     "lesson": "The line is drawn at 45 days.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "b",
+     "text": "90 days or more",
+     "correct": false,
+     "belongsTo": "Suspension review",
+     "lesson": "90 days is the time for reviewing a suspension.",
+     "ref": "CCS (CCA) Rules, Rule 10"
+    },
+    {
+     "id": "c",
+     "text": "45 days or more",
+     "correct": true,
+     "belongsTo": "Temporary appointments",
+     "lesson": "Shorter appointments are too brief for the roster.",
+     "ref": "DoPT master circular dated 11.08.2026"
+    },
+    {
+     "id": "d",
+     "text": "One year or more",
+     "correct": false,
+     "belongsTo": "LTC condition",
+     "lesson": "One year of service is needed for LTC.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "Six and a half weeks.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT master circular on reservation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DoPT master circular on reservation",
+      "url": "https://www.staffnews.in/?p=167665",
+      "date": "2026-08-11"
+     },
+     {
+      "role": "cross_check",
+      "ref": "DoPT compilation on reservation, EPFO copy",
+      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2022-2023/circular_EO_20032023.pdf",
+      "date": "2023-03-20"
+     }
+    ]
+   }
+  }
+ ]
+}

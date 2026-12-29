@@ -1,0 +1,738 @@
+{
+ "questions": [
+  {
+   "id": "accounts-personal",
+   "topicId": "accounts",
+   "pattern": "rule",
+   "difficulty": 1,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "What is the golden rule for a personal account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Debit the receiver, credit the giver",
+     "correct": true,
+     "belongsTo": "Personal account",
+     "lesson": "It is for people, firms and banks.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Debit what comes in, credit what goes out",
+     "correct": false,
+     "belongsTo": "Real account",
+     "lesson": "It is for things like cash, furniture and machinery.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Debit all expenses and losses, credit all incomes and gains",
+     "correct": false,
+     "belongsTo": "Nominal account",
+     "lesson": "It is for things like rent, salary and interest.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Debit the giver, credit the receiver",
+     "correct": false,
+     "belongsTo": "Reverse of the rule",
+     "lesson": "This turns the rule for personal accounts upside down.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Person: receiver. Thing: comes in. Expense: debit.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Golden rules of accounting",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Golden rules of accounting, Tally",
+      "url": "https://tallysolutions.com/accounting/golden-rules-of-accounting"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Golden rules of accounting, ClearTax",
+      "url": "https://cleartax.in/s/accounting-golden-rules"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-rent",
+   "topicId": "accounts",
+   "pattern": "classification",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Rent paid by an office belongs to which type of account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real account",
+     "correct": false,
+     "belongsTo": "Things owned",
+     "lesson": "Cash, buildings and machinery are real accounts.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Personal account",
+     "correct": false,
+     "belongsTo": "Persons and firms",
+     "lesson": "The landlord's own account would be a personal account.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Capital account",
+     "correct": false,
+     "belongsTo": "Owner's money",
+     "lesson": "Capital is the money put in by the owner.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Nominal account",
+     "correct": true,
+     "belongsTo": "Expenses and incomes",
+     "lesson": "Rent, salary, interest and commission are all nominal.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "You cannot touch rent, so it is nominal.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Types of accounts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Golden rules of accounting, Tally",
+      "url": "https://tallysolutions.com/accounting/golden-rules-of-accounting"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Three golden rules, GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/?p=1034666"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-cash",
+   "topicId": "accounts",
+   "pattern": "application",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Furniture is bought for cash. Which entry is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Debit cash, credit furniture",
+     "correct": false,
+     "belongsTo": "Selling furniture for cash",
+     "lesson": "This is the entry when furniture is sold and cash comes in.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Debit purchases, credit furniture",
+     "correct": false,
+     "belongsTo": "Wrong heads",
+     "lesson": "The purchases account is for goods bought to sell again.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Debit furniture, credit cash",
+     "correct": true,
+     "belongsTo": "Real account rule",
+     "lesson": "Furniture comes in, so debit it. Cash goes out, so credit it.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Debit furniture, credit the supplier",
+     "correct": false,
+     "belongsTo": "Buying on credit",
+     "lesson": "The supplier is credited only when he is to be paid later.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "What comes in, debit. What goes out, credit.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Golden rule for real accounts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Golden rules of accounting, Tally",
+      "url": "https://tallysolutions.com/accounting/golden-rules-of-accounting"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Golden rules of accounting, ClearTax",
+      "url": "https://cleartax.in/s/accounting-golden-rules"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-journal",
+   "topicId": "accounts",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Which book is called the book of original entry?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ledger",
+     "correct": false,
+     "belongsTo": "Principal book",
+     "lesson": "Entries go from the journal to separate accounts in the ledger.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Journal",
+     "correct": true,
+     "belongsTo": "First record",
+     "lesson": "Each transaction is written here first, in the order of dates.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Trial balance",
+     "correct": false,
+     "belongsTo": "List of balances",
+     "lesson": "It is a statement, not a book. It is made from ledger balances.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Balance sheet",
+     "correct": false,
+     "belongsTo": "Final statement",
+     "lesson": "It shows assets and liabilities on a particular date.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Journal first, ledger next.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Books of account",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "NCERT Accountancy chapter 3, IIT Kanpur Sathee",
+      "url": "https://sathee.iitk.ac.in/ncert-books/class-11/accountancy/financial-accounting-1/chapter-03-recording-of-transactions-1"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Journal and ledger, FreshBooks",
+      "url": "https://www.freshbooks.com/hub/accounting/an-accounting-journal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-bs",
+   "topicId": "accounts",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "What does a balance sheet show?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Financial position on a particular date",
+     "correct": true,
+     "belongsTo": "Balance sheet",
+     "lesson": "It lists what is owned and what is owed on that day.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Profit or loss for a period",
+     "correct": false,
+     "belongsTo": "Profit and loss account",
+     "lesson": "Income and expenses of a period are compared there.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Whether debit and credit totals agree",
+     "correct": false,
+     "belongsTo": "Trial balance",
+     "lesson": "The trial balance only checks that the two totals match.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Difference between cash book and bank balance",
+     "correct": false,
+     "belongsTo": "Bank reconciliation statement",
+     "lesson": "That statement explains why the two balances differ.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Balance sheet = photo of one day.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Final accounts",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "NCERT Accountancy chapter 3, IIT Kanpur Sathee",
+      "url": "https://sathee.iitk.ac.in/ncert-books/class-11/accountancy/financial-accounting-1/chapter-03-recording-of-transactions-1"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Understanding accounts, MindTools",
+      "url": "https://www.mindtools.com/ae241v5/understanding-accounts/",
+      "date": "2024-05-17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-brs",
+   "topicId": "accounts",
+   "pattern": "purpose",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Why is a bank reconciliation statement prepared?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To find the profit of the year",
+     "correct": false,
+     "belongsTo": "Profit and loss account",
+     "lesson": "Profit comes from comparing income and expenses.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "To check that ledger totals agree",
+     "correct": false,
+     "belongsTo": "Trial balance",
+     "lesson": "Ledger balances are listed in the trial balance.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "To ask the bank for a loan",
+     "correct": false,
+     "belongsTo": "Not its purpose",
+     "lesson": "A loan request may need many papers, but this statement is for matching balances.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "To explain the difference between cash book and bank statement",
+     "correct": true,
+     "belongsTo": "Bank reconciliation",
+     "lesson": "A cheque given but not yet presented is a common reason for the difference.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Your book and the bank's book shake hands.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Bank reconciliation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "NIOS lesson on bank reconciliation",
+      "url": "https://www.nios.ac.in/media/documents/srsec320newE/320EL9.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NCERT Accountancy chapter 5, IIT Kanpur Sathee",
+      "url": "https://sathee.iitk.ac.in/ncert-books/class-11/accountancy/financial-accounting-1/chapter-05-bank-reconciliation-statement"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-tb",
+   "topicId": "accounts",
+   "pattern": "exception",
+   "difficulty": 3,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Which mistake will NOT be shown by the trial balance?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A wrong total of one ledger account",
+     "correct": false,
+     "belongsTo": "One-sided mistake",
+     "lesson": "Only one side is wrong, so the totals will not agree.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Only the debit part was posted",
+     "correct": false,
+     "belongsTo": "One-sided mistake",
+     "lesson": "The credit is missing, so the totals will differ.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "A transaction left out completely",
+     "correct": true,
+     "belongsTo": "Error of omission",
+     "lesson": "Neither debit nor credit was written, so both totals still agree.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "A debit balance written on the credit side",
+     "correct": false,
+     "belongsTo": "One-sided mistake",
+     "lesson": "This disturbs both totals and shows up.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Both sides silent, trial balance silent.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Errors and trial balance",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Types of errors, Save My Exams",
+      "url": "https://www.savemyexams.com/o-level/accounting/cie/25/revision-notes/3-verification-of-accounting-records-/the-trial-balance-and-correction-of-errors/types-of-errors-/"
+     },
+     {
+      "role": "original",
+      "ref": "NIOS lesson on errors",
+      "url": "https://www.nios.ac.in/media/documents/srsec320newE/320EL11.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-princ",
+   "topicId": "accounts",
+   "pattern": "classification",
+   "difficulty": 3,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Repair of a machine is wrongly debited to the machinery account. What type of error is it?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Error of omission",
+     "correct": false,
+     "belongsTo": "Entry left out",
+     "lesson": "Here the entry was made, only in the wrong kind of account.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Error of principle",
+     "correct": true,
+     "belongsTo": "Capital and revenue mixed up",
+     "lesson": "A running expense is treated as an asset. The trial balance will still agree.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Compensating error",
+     "correct": false,
+     "belongsTo": "Two mistakes cancel",
+     "lesson": "Two or more separate mistakes hide each other.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Error of commission",
+     "correct": false,
+     "belongsTo": "Right kind, wrong account",
+     "lesson": "For example, posting to Ravi's account in place of Raju's account.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Wrong kind of account = principle.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Types of errors",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Types of errors, Save My Exams",
+      "url": "https://www.savemyexams.com/o-level/accounting/cie/25/revision-notes/3-verification-of-accounting-records-/the-trial-balance-and-correction-of-errors/types-of-errors-/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Error of principle, worked example",
+      "url": "https://www.savemyexams.com/a-level/accounting/cie/21/revision-notes/fundamentals-of-financial-accounting/reconciliation-and-verification/errors-affecting-the-trial-balance/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-slm",
+   "topicId": "accounts",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "In which method is the depreciation the same amount every year?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Straight line method",
+     "correct": true,
+     "belongsTo": "Fixed instalment",
+     "lesson": "It is worked out on the original cost.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Written down value method",
+     "correct": false,
+     "belongsTo": "Reducing amount",
+     "lesson": "It is worked out on the reduced value, so the amount falls each year.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Diminishing balance method",
+     "correct": false,
+     "belongsTo": "Another name for written down value",
+     "lesson": "It is the same as the written down value method.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Revaluation method",
+     "correct": false,
+     "belongsTo": "Value checked each year",
+     "lesson": "The item is valued each year and the fall is taken as depreciation, so it changes.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Straight line never bends.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Depreciation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "NIOS lesson on depreciation",
+      "url": "https://www.nios.ac.in/media/documents/SrSec320NEW/320_Accountancy_Eng/320_Accountancy_Eng_Lesson14.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Depreciation methods compared, Vedantu",
+      "url": "https://www.vedantu.com/commerce/straight-line-and-written-down-method"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-wdv",
+   "topicId": "accounts",
+   "pattern": "calculation",
+   "difficulty": 3,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "A machine costs ₹1,00,000. Depreciation is 10% on written down value. What is the depreciation for the second year?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹10,000",
+     "correct": false,
+     "belongsTo": "Straight line answer",
+     "lesson": "It would stay ₹10,000 every year under the straight line method.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "₹8,100",
+     "correct": false,
+     "belongsTo": "Third-year depreciation",
+     "lesson": "After two years the value is ₹81,000. 10% of that is ₹8,100.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "₹19,000",
+     "correct": false,
+     "belongsTo": "Two years together",
+     "lesson": "₹10,000 and ₹9,000 add up to ₹19,000.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "₹9,000",
+     "correct": true,
+     "belongsTo": "10% of ₹90,000",
+     "lesson": "After the first year the value is ₹90,000. 10% of that is ₹9,000.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "10,000, then 9,000, then 8,100.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Depreciation, written down value",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "NIOS lesson on depreciation",
+      "url": "https://www.nios.ac.in/media/documents/SrSec320NEW/320_Accountancy_Eng/320_Accountancy_Eng_Lesson14.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Depreciation methods compared, Vedantu",
+      "url": "https://www.vedantu.com/commerce/straight-line-and-written-down-method"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-wc",
+   "topicId": "accounts",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Working capital means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Total assets minus total liabilities",
+     "correct": false,
+     "belongsTo": "Net worth",
+     "lesson": "This is what belongs to the owner.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "b",
+     "text": "Fixed assets minus depreciation",
+     "correct": false,
+     "belongsTo": "Net fixed assets",
+     "lesson": "This is the present book value of fixed assets.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "c",
+     "text": "Current assets minus current liabilities",
+     "correct": true,
+     "belongsTo": "Working capital",
+     "lesson": "It shows if the day-to-day needs can be met.",
+     "ref": "Basic accounting"
+    },
+    {
+     "id": "d",
+     "text": "Income minus expenses",
+     "correct": false,
+     "belongsTo": "Profit",
+     "lesson": "This is the result of the year.",
+     "ref": "Basic accounting"
+    }
+   ],
+   "memoryTip": "Current minus current.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Working capital",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Working capital, AccountingCoach",
+      "url": "https://accountingcoach.com/working-capital/explanation/2"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Working capital notes",
+      "url": "https://www.scribd.com/document/367019888/BK"
+     }
+    ]
+   }
+  },
+  {
+   "id": "accounts-caprev",
+   "topicId": "accounts",
+   "pattern": "classification",
+   "difficulty": 2,
+   "yearStyle": "IIM Sirmaur Junior Office Assistant, 2022",
+   "question": "Which of these is capital expenditure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yearly servicing of the machine",
+     "correct": false,
+     "belongsTo": "Maintenance",
+     "lesson": "Keeping an asset in working order is revenue expenditure.",
+     "ref": "GFR 2017, Rule 98"
+    },
+    {
+     "id": "b",
+     "text": "Buying a new laboratory machine",
+     "correct": true,
+     "belongsTo": "Lasting asset",
+     "lesson": "It gives benefit for many years.",
+     "ref": "GFR 2017, Rule 98"
+    },
+    {
+     "id": "c",
+     "text": "Electricity bill of the laboratory",
+     "correct": false,
+     "belongsTo": "Running cost",
+     "lesson": "Day-to-day running cost is revenue expenditure.",
+     "ref": "GFR 2017, Rule 98"
+    },
+    {
+     "id": "d",
+     "text": "Salary of the laboratory staff",
+     "correct": false,
+     "belongsTo": "Running cost",
+     "lesson": "Salary is used up in the same period.",
+     "ref": "GFR 2017, Rule 98"
+    }
+   ],
+   "memoryTip": "Buy = capital. Run = revenue.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 98",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf",
+      "date": "2026-01-31"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Capital and revenue expenditure, practice notes",
+      "url": "https://elearning.mtg.in/prepcapsule/preview/practice/209965"
+     }
+    ]
+   }
+  }
+ ]
+}

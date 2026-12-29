@@ -1,0 +1,105 @@
+{
+ "topicId": "academic",
+ "title": "How an IISER is run",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "academic-n-start",
+  "title": "An institute of national importance",
+  "key": "NITSER Act 2007",
+  "teach": "IISER was set up by an Act of Parliament. So everything in it follows the Act first, then the Statutes, then the Ordinances.",
+  "ref": "NITSER Act 2007",
+  "q": [],
+  "children": [
+   {
+    "id": "academic-n-visitor",
+    "title": "Visitor",
+    "key": "President of India",
+    "teach": "The Visitor does not run it daily. The Visitor watches, and appoints the key people.",
+    "ref": "NITSER Act, section 9",
+    "q": [
+     "academic-visitor"
+    ],
+    "children": [
+     {
+      "id": "academic-n-board",
+      "title": "Board of Governors",
+      "key": "Section 11A",
+      "teach": "It sets the policy and controls the institute. The Chairperson is nominated by the Visitor.",
+      "ref": "NITSER Act, sections 11A to 13",
+      "q": [
+       "academic-chair",
+       "academic-term"
+      ],
+      "children": [
+       {
+        "id": "academic-n-meet",
+        "title": "Meetings and quorum",
+        "key": "4 meetings, half the members",
+        "teach": "The Board meets at least four times a year. Half the members must be there, with one from outside.",
+        "ref": "First Statutes, Statute 4",
+        "q": [
+         "academic-meet",
+         "academic-quorum"
+        ],
+        "children": [],
+        "why": "A few people cannot decide for all."
+       }
+      ],
+      "why": "Then who decides the big matters?"
+     },
+     {
+      "id": "academic-n-senate",
+      "title": "Senate",
+      "key": "Director is the Chairman",
+      "teach": "Teaching and examinations are for teachers to decide. So the Senate handles them.",
+      "ref": "NITSER Act, sections 14 and 15",
+      "q": [
+       "academic-senate",
+       "academic-ord"
+      ],
+      "children": [],
+      "why": "Who decides what is taught?"
+     },
+     {
+      "id": "academic-n-reg",
+      "title": "Registrar",
+      "key": "Section 18",
+      "teach": "The Registrar keeps records, seal and funds, and is the Secretary of the Board and the Senate. An Office Assistant works under this side.",
+      "ref": "NITSER Act, section 18",
+      "q": [
+       "academic-registrar"
+      ],
+      "children": [],
+      "why": "Who keeps it all running on paper?"
+     }
+    ],
+    "why": "Who stands at the top?"
+   },
+   {
+    "id": "academic-n-students",
+    "title": "Admission",
+    "key": "IAT",
+    "teach": "A Class 12 student writes the IISER Aptitude Test for the BS-MS programme.",
+    "ref": "IISER admissions",
+    "q": [
+     "academic-iat"
+    ],
+    "children": [
+     {
+      "id": "academic-n-fellow",
+      "title": "Fellowship",
+      "key": "₹70,000 to ₹80,000",
+      "teach": "The best Ph.D. students can get the Prime Minister's Research Fellowship.",
+      "ref": "PMRF scheme",
+      "q": [
+       "academic-pmrf"
+      ],
+      "children": [],
+      "why": "And the research students?"
+     }
+    ],
+    "why": "All this is for the students."
+   }
+  ]
+ }
+}

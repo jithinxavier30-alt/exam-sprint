@@ -1,0 +1,108 @@
+{
+ "topicId": "accounts",
+ "title": "Two sides of every transaction",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "accounts-n-start",
+  "title": "Money moves",
+  "key": "Every movement has two sides",
+  "teach": "If something comes in, something else goes out, or somebody has to be paid. This is double entry. Every rule below comes from this.",
+  "ref": "Basic accounting",
+  "q": [],
+  "children": [
+   {
+    "id": "accounts-n-types",
+    "title": "Three types of accounts",
+    "key": "Person, thing, expense",
+    "teach": "A person or bank is personal. A thing is real. An expense or income is nominal.",
+    "ref": "Golden rules of accounting",
+    "q": [
+     "accounts-personal",
+     "accounts-rent",
+     "accounts-cash"
+    ],
+    "children": [
+     {
+      "id": "accounts-n-books",
+      "title": "Journal and ledger",
+      "key": "First by date, then by account",
+      "teach": "The journal keeps the order of dates. The ledger puts each account in one place.",
+      "ref": "Books of account",
+      "q": [
+       "accounts-journal"
+      ],
+      "children": [
+       {
+        "id": "accounts-n-tb",
+        "title": "Trial balance",
+        "key": "Debit total = credit total",
+        "teach": "If the totals differ, there is a mistake. But if they agree, some mistakes can still be hidden.",
+        "ref": "Trial balance and errors",
+        "q": [
+         "accounts-tb",
+         "accounts-princ"
+        ],
+        "children": [],
+        "why": "The ledger has many accounts. Are they right?"
+       },
+       {
+        "id": "accounts-n-brs",
+        "title": "Bank reconciliation",
+        "key": "Two balances matched",
+        "teach": "Your cash book and the bank statement may differ because of time gaps. The statement explains each difference.",
+        "ref": "Bank reconciliation",
+        "q": [
+         "accounts-brs"
+        ],
+        "children": [],
+        "why": "One account has an outside witness: the bank."
+       },
+       {
+        "id": "accounts-n-final",
+        "title": "Balance sheet",
+        "key": "Position on one day",
+        "teach": "The profit and loss account tells how the year went. The balance sheet tells where you stand on the last day.",
+        "ref": "Final accounts",
+        "q": [
+         "accounts-bs",
+         "accounts-wc"
+        ],
+        "children": [
+         {
+          "id": "accounts-n-cap",
+          "title": "Capital or revenue",
+          "key": "Does it last?",
+          "teach": "If it gives benefit for many years, it is capital. If it is used up now, it is revenue.",
+          "ref": "GFR 2017, Rule 98",
+          "q": [
+           "accounts-caprev"
+          ],
+          "children": [
+           {
+            "id": "accounts-n-dep",
+            "title": "Depreciation",
+            "key": "Same amount or falling amount",
+            "teach": "The cost is spread over the years. Straight line gives the same amount. Written down value gives a falling amount.",
+            "ref": "Depreciation",
+            "q": [
+             "accounts-slm",
+             "accounts-wdv"
+            ],
+            "children": [],
+            "why": "A lasting asset still loses value slowly."
+           }
+          ],
+          "why": "Should a big purchase be shown as this year's expense?"
+         }
+        ],
+        "why": "The year ends. What is the result?"
+       }
+      ],
+      "why": "Now where do you write it?"
+     }
+    ],
+    "why": "To write the two sides, first ask: what kind of account is it?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,621 @@
+{
+ "questions": [
+  {
+   "id": "audit-cagart",
+   "topicId": "audit",
+   "pattern": "rule-number",
+   "difficulty": 1,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "Which Article of the Constitution provides for the Comptroller and Auditor General?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Article 112",
+     "correct": false,
+     "belongsTo": "Budget",
+     "lesson": "Article 112 is about the Annual Financial Statement.",
+     "ref": "Constitution, Article 112"
+    },
+    {
+     "id": "b",
+     "text": "Article 148",
+     "correct": true,
+     "belongsTo": "CAG",
+     "lesson": "The CAG is appointed by the President.",
+     "ref": "Constitution, Article 148"
+    },
+    {
+     "id": "c",
+     "text": "Article 266",
+     "correct": false,
+     "belongsTo": "Consolidated Fund",
+     "lesson": "Article 266 sets up the Consolidated Fund and the Public Account.",
+     "ref": "Constitution, Article 266"
+    },
+    {
+     "id": "d",
+     "text": "Article 280",
+     "correct": false,
+     "belongsTo": "Finance Commission",
+     "lesson": "Article 280 is about the Finance Commission.",
+     "ref": "Constitution, Article 280"
+    }
+   ],
+   "memoryTip": "148 the person, 149 duties, 150 form, 151 reports.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 148",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Constitutional provisions, CAG",
+      "url": "https://cag.gov.in/en/page-constitutional-provisions"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CAG in the Constitution, Drishti IAS",
+      "url": "https://www.drishtiias.com/pdf/1694798457.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-cagterm",
+   "topicId": "audit",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "What is the term of office of the CAG?",
+   "options": [
+    {
+     "id": "a",
+     "text": "6 years or up to age 65, whichever is earlier",
+     "correct": true,
+     "belongsTo": "CAG",
+     "lesson": "The term is fixed so that the CAG can work without fear.",
+     "ref": "CAG (DPC) Act 1971"
+    },
+    {
+     "id": "b",
+     "text": "5 years or up to age 65, whichever is earlier",
+     "correct": false,
+     "belongsTo": "Not the CAG",
+     "lesson": "The CAG gets six years, not five.",
+     "ref": "CAG (DPC) Act 1971"
+    },
+    {
+     "id": "c",
+     "text": "6 years or up to age 62, whichever is earlier",
+     "correct": false,
+     "belongsTo": "Members of a State service commission",
+     "lesson": "62 is the age limit for State Public Service Commission members.",
+     "ref": "Constitution, Article 316"
+    },
+    {
+     "id": "d",
+     "text": "Till the President wishes, with no fixed term",
+     "correct": false,
+     "belongsTo": "Governor and Attorney General",
+     "lesson": "These offices are held during the pleasure of the President.",
+     "ref": "Constitution, Articles 76 and 156"
+    }
+   ],
+   "memoryTip": "CAG: 6 and 65.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CAG (Duties, Powers and Conditions of Service) Act 1971",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "CAG term of office, CAG Gujarat",
+      "url": "https://cag.gov.in/ag2/gujarat/en/page-ag2-gujarat-page-ersa-gujarat-dnp"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CAG in the Constitution, Drishti IAS",
+      "url": "https://www.drishtiias.com/pdf/1694798457.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-report",
+   "topicId": "audit",
+   "pattern": "principle",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "To whom does the CAG submit the audit reports on the accounts of the Union?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Prime Minister",
+     "correct": false,
+     "belongsTo": "Not in the Article",
+     "lesson": "The report does not go to the Government's head, because it checks the Government.",
+     "ref": "Constitution, Article 151"
+    },
+    {
+     "id": "b",
+     "text": "The Finance Minister",
+     "correct": false,
+     "belongsTo": "Budget",
+     "lesson": "The Finance Minister presents the Budget, not the audit report.",
+     "ref": "Constitution, Article 112"
+    },
+    {
+     "id": "c",
+     "text": "The Governor",
+     "correct": false,
+     "belongsTo": "Accounts of a State",
+     "lesson": "Reports on a State's accounts go to the Governor.",
+     "ref": "Constitution, Article 151(2)"
+    },
+    {
+     "id": "d",
+     "text": "The President",
+     "correct": true,
+     "belongsTo": "Article 151",
+     "lesson": "The President then has them placed before both Houses of Parliament.",
+     "ref": "Constitution, Article 151"
+    }
+   ],
+   "memoryTip": "Union: President. State: Governor.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Constitution, Article 151",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "CAG in the Constitution, Drishti IAS",
+      "url": "https://www.drishtiias.com/pdf/1694798457.pdf"
+     },
+     {
+      "role": "original",
+      "ref": "Constitutional arrangements, CAG Secunderabad",
+      "url": "https://cag.gov.in/rly/secunderabad/en/page-rly-secunderabad-constitutional-arrangements"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-instaudit",
+   "topicId": "audit",
+   "pattern": "principle",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "Under the NITSER Act, who audits the accounts of an IISER?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Finance Committee",
+     "correct": false,
+     "belongsTo": "Advice on money matters",
+     "lesson": "The Finance Committee studies the budget and advises the Board. It does not audit.",
+     "ref": "First Statutes, Statute 8"
+    },
+    {
+     "id": "b",
+     "text": "The Registrar",
+     "correct": false,
+     "belongsTo": "Keeper of records and funds",
+     "lesson": "The Registrar keeps the records, the seal and the funds.",
+     "ref": "NITSER Act, section 18"
+    },
+    {
+     "id": "c",
+     "text": "The Comptroller and Auditor General",
+     "correct": true,
+     "belongsTo": "Section 22",
+     "lesson": "The audited accounts go to the Central Government and are laid before Parliament.",
+     "ref": "NITSER Act, section 22"
+    },
+    {
+     "id": "d",
+     "text": "The Income Tax Department",
+     "correct": false,
+     "belongsTo": "Tax",
+     "lesson": "It assesses tax. It does not audit an institute's accounts for Parliament.",
+     "ref": "Income-tax Act 2025"
+    }
+   ],
+   "memoryTip": "Public money, public auditor.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 22",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NITSER Act 2007, India Code",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2083/1/AAA2007__29.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-taxyear",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 1,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "From 1 April 2026, which single term replaces \"previous year\" and \"assessment year\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Financial year",
+     "correct": false,
+     "belongsTo": "Government accounts",
+     "lesson": "The financial year still runs from 1 April to 31 March for accounts and budget.",
+     "ref": "GFR 2017, Rule 42"
+    },
+    {
+     "id": "b",
+     "text": "Tax year",
+     "correct": true,
+     "belongsTo": "Income-tax Act 2025",
+     "lesson": "Income from April 2026 to March 2027 belongs to tax year 2026-27.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "c",
+     "text": "Calendar year",
+     "correct": false,
+     "belongsTo": "January to December",
+     "lesson": "Casual leave and LTC blocks go by calendar years.",
+     "ref": "Leave and LTC rules"
+    },
+    {
+     "id": "d",
+     "text": "Accounting year",
+     "correct": false,
+     "belongsTo": "General term",
+     "lesson": "It is a general term for the year of any set of accounts.",
+     "ref": "General term"
+    }
+   ],
+   "memoryTip": "Two years became one tax year.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Income-tax Act 2025",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Income-tax Act 2025 questions, ClearTax",
+      "url": "https://cleartax.in/s/income-tax-act-2025-frequently-asked-questions"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Changes from 1 April 2026, Business Today",
+      "url": "https://www.businesstoday.in/personal-finance/tax/story/tax-for-you-major-tax-changes-taking-effect-from-1-april-2026-under-new-income-tax-act-2025-520630-2026-03-15",
+      "date": "2026-03-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-newact",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 1,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "From which date did the Income-tax Act 2025 come into force?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 April 2026",
+     "correct": true,
+     "belongsTo": "New Act",
+     "lesson": "Income of 2025-26 is still taxed under the old Act of 1961.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "b",
+     "text": "1 April 2025",
+     "correct": false,
+     "belongsTo": "Start of the Unified Pension Scheme",
+     "lesson": "1 April 2025 is when the UPS began.",
+     "ref": "Unified Pension Scheme"
+    },
+    {
+     "id": "c",
+     "text": "22 September 2025",
+     "correct": false,
+     "belongsTo": "New GST rates",
+     "lesson": "The new GST rates began on this date.",
+     "ref": "GST Council, 56th meeting"
+    },
+    {
+     "id": "d",
+     "text": "1 July 2017",
+     "correct": false,
+     "belongsTo": "Start of GST",
+     "lesson": "GST itself began on 1 July 2017.",
+     "ref": "GST Acts"
+    }
+   ],
+   "memoryTip": "Act of 2025, alive from April 2026.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Income-tax Act 2025",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Income-tax Act 2025 questions, ClearTax",
+      "url": "https://cleartax.in/s/income-tax-act-2025-frequently-asked-questions"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Budget 2026 and tax slabs, Scroll",
+      "url": "https://scroll.in/latest/1090410/scroll_in",
+      "date": "2026-02-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-rebate",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "In the new tax regime, a salaried person pays no income tax on salary up to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹12 lakh",
+     "correct": false,
+     "belongsTo": "Income after the standard deduction",
+     "lesson": "₹12 lakh is the limit for total income, before adding the standard deduction of a salaried person.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "b",
+     "text": "₹4 lakh",
+     "correct": false,
+     "belongsTo": "First slab",
+     "lesson": "Up to ₹4 lakh the rate itself is nil.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "c",
+     "text": "₹7 lakh",
+     "correct": false,
+     "belongsTo": "Older rebate limit",
+     "lesson": "₹7 lakh was the limit in the new regime before April 2025.",
+     "ref": "Rule before 2025-26"
+    },
+    {
+     "id": "d",
+     "text": "₹12.75 lakh",
+     "correct": true,
+     "belongsTo": "Rebate plus standard deduction",
+     "lesson": "₹12 lakh is covered by the rebate, and ₹75,000 is the standard deduction.",
+     "ref": "Income-tax Act 2025"
+    }
+   ],
+   "memoryTip": "12 + 0.75.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Income-tax Act 2025, new tax regime",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Budget 2026 and tax slabs, Scroll",
+      "url": "https://scroll.in/latest/1090410/scroll_in",
+      "date": "2026-02-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "New income tax law, 5paisa",
+      "url": "https://www.5paisa.com/blog/new-income-tax-law-april-2026",
+      "date": "2026-04-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-slab",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "In the new tax regime, income up to what amount is taxed at a nil rate in the slab table?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹2.5 lakh",
+     "correct": false,
+     "belongsTo": "Old tax regime",
+     "lesson": "₹2.5 lakh is the nil slab for a person below 60 in the old regime.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "b",
+     "text": "₹3 lakh",
+     "correct": false,
+     "belongsTo": "New regime before April 2025",
+     "lesson": "The first slab was ₹3 lakh before it was raised.",
+     "ref": "Rule before 2025-26"
+    },
+    {
+     "id": "c",
+     "text": "₹4 lakh",
+     "correct": true,
+     "belongsTo": "First slab",
+     "lesson": "The next slab, ₹4 lakh to ₹8 lakh, is taxed at 5%.",
+     "ref": "Income-tax Act 2025"
+    },
+    {
+     "id": "d",
+     "text": "₹8 lakh",
+     "correct": false,
+     "belongsTo": "End of the 5% slab",
+     "lesson": "₹8 lakh is where the 5% slab ends.",
+     "ref": "Income-tax Act 2025"
+    }
+   ],
+   "memoryTip": "4, 8, 12, 16, 20, 24: steps of four.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Income-tax Act 2025, new tax regime",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Income-tax Act 2025 slabs, ClearTax",
+      "url": "https://cleartax.in/s/income-tax-act-2025"
+     },
+     {
+      "role": "cross_check",
+      "ref": "New tax rules for 2026, DQIndia",
+      "url": "https://www.dqindia.com/news/new-tax-rules-for-2026-wider-slabs-and-higher-rebates-take-effect-april-1-11032726"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-form130",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "Which form is now the yearly certificate of tax deducted from salary?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Form 16",
+     "correct": false,
+     "belongsTo": "Old Act",
+     "lesson": "Form 16 was used under the Act of 1961.",
+     "ref": "Income-tax Rules 1962"
+    },
+    {
+     "id": "b",
+     "text": "Form 130",
+     "correct": true,
+     "belongsTo": "Salary TDS certificate",
+     "lesson": "It has taken the place of Form 16.",
+     "ref": "Income-tax Rules 2026"
+    },
+    {
+     "id": "c",
+     "text": "Form 138",
+     "correct": false,
+     "belongsTo": "Employer's quarterly return",
+     "lesson": "The employer files Form 138 every quarter. It was Form 24Q earlier.",
+     "ref": "Income-tax Rules 2026"
+    },
+    {
+     "id": "d",
+     "text": "Form 131",
+     "correct": false,
+     "belongsTo": "TDS other than salary",
+     "lesson": "Form 131 has taken the place of Form 16A.",
+     "ref": "Income-tax Rules 2026"
+    }
+   ],
+   "memoryTip": "16 became 130, 16A became 131.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Income-tax Rules 2026",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Form 130 in place of Form 16, TaxGuru",
+      "url": "https://taxguru.in/income-tax/form-130-tds-certificate-salary-replacing-form-16.html"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Form 130, SCC Online",
+      "url": "https://www.scconline.com/blog/post/2026/06/15/overview-comparison-of-form-16-and-form-130-tds-certificate/",
+      "date": "2026-06-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-gst",
+   "topicId": "audit",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi Junior Assistant, 2022",
+   "question": "From 22 September 2025, what are the two main GST rates?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5% and 18%",
+     "correct": true,
+     "belongsTo": "Main rates",
+     "lesson": "A special rate of 40% applies to luxury and harmful goods.",
+     "ref": "GST Council, 56th meeting"
+    },
+    {
+     "id": "b",
+     "text": "12% and 28%",
+     "correct": false,
+     "belongsTo": "Rates removed",
+     "lesson": "Both of these slabs were removed.",
+     "ref": "GST Council, 56th meeting"
+    },
+    {
+     "id": "c",
+     "text": "5% and 12%",
+     "correct": false,
+     "belongsTo": "One old, one present",
+     "lesson": "12% is no more. Most of its items moved to 5%.",
+     "ref": "GST Council, 56th meeting"
+    },
+    {
+     "id": "d",
+     "text": "18% and 40%",
+     "correct": false,
+     "belongsTo": "One main, one special",
+     "lesson": "40% is only for a few luxury and harmful goods.",
+     "ref": "GST Council, 56th meeting"
+    }
+   ],
+   "memoryTip": "5 for needs, 18 for most, 40 for luxury.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GST rates from 22.09.2025",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "PIB note on GST reforms",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202594628401.pdf",
+      "date": "2025-09-04"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GST rate structure, Tally",
+      "url": "https://tallysolutions.com/gst/new-gst-rate-structure/",
+      "date": "2026-04-17"
+     }
+    ]
+   }
+  }
+ ]
+}

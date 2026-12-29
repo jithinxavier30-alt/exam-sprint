@@ -1,0 +1,681 @@
+{
+ "questions": [
+  {
+   "id": "office-dak",
+   "topicId": "office",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In office procedure, what is \"dak\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A numbered collection of papers on one subject",
+     "correct": false,
+     "belongsTo": "File",
+     "lesson": "A file has notes, correspondence and appendices on one subject.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "Remarks recorded on a case to help decide it",
+     "correct": false,
+     "belongsTo": "Note",
+     "lesson": "A note studies the matter and suggests what to do.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "Every communication received or sent by the office",
+     "correct": true,
+     "belongsTo": "Dak",
+     "lesson": "It covers letters, e-mails, notes and files, whichever way they come.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "The record of what was decided in a meeting",
+     "correct": false,
+     "belongsTo": "Minutes",
+     "lesson": "Minutes list the decisions and who has to act.",
+     "ref": "Manual of Office Procedure"
+    }
+   ],
+   "memoryTip": "Dak comes in, note thinks, file keeps.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, definitions",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Office procedure slides, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/DR%20Assistants%20final-%20Batch%20II/material/new/Office%20Procedure_VR_15.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-note",
+   "topicId": "office",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the purpose of a note on a file?",
+   "options": [
+    {
+     "id": "a",
+     "text": "To send the decision to another office",
+     "correct": false,
+     "belongsTo": "Draft",
+     "lesson": "The decision goes out through a letter or an Office Memorandum, which starts as a draft.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "To help examine and decide the case",
+     "correct": true,
+     "belongsTo": "Noting",
+     "lesson": "It gives the facts, the rule and a suggestion, so that the officer can decide.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "To record the arrival of a paper",
+     "correct": false,
+     "belongsTo": "Registration of dak",
+     "lesson": "Arrival is recorded when the dak is registered or diarised.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "To list the subjects for a meeting",
+     "correct": false,
+     "belongsTo": "Agenda",
+     "lesson": "The agenda lists what a meeting will discuss.",
+     "ref": "General office term"
+    }
+   ],
+   "memoryTip": "Note = think on paper.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, definitions",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "latest_order",
+      "ref": "CSMOP 2022, 16th edition",
+      "url": "https://www.staffnews.in/wp-content/uploads/2022/08/CSMOP-2022-BY-DARPG.pdf",
+      "date": "2022-07-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-om",
+   "topicId": "office",
+   "pattern": "form",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which form of communication is written in the third person and has no salutation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Office Memorandum",
+     "correct": true,
+     "belongsTo": "Office Memorandum",
+     "lesson": "It is used between departments and for giving information to employees. It has no \"Sir\" and no \"Yours faithfully\".",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "Demi-official letter",
+     "correct": false,
+     "belongsTo": "D.O. letter",
+     "lesson": "It is written in the first person and is friendly. It starts with \"Dear Shri\".",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "Official letter",
+     "correct": false,
+     "belongsTo": "Letter",
+     "lesson": "It starts with \"Sir\" or \"Madam\" and ends with \"Yours faithfully\".",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "Press note",
+     "correct": false,
+     "belongsTo": "Press note",
+     "lesson": "It is meant for newspapers. The press may edit it.",
+     "ref": "Manual of Office Procedure"
+    }
+   ],
+   "memoryTip": "OM: no hello, no goodbye.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, forms of communication",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "latest_order",
+      "ref": "CSMOP 2022, 16th edition",
+      "url": "https://www.staffnews.in/wp-content/uploads/2022/08/CSMOP-2022-BY-DARPG.pdf",
+      "date": "2022-07-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-do",
+   "topicId": "office",
+   "pattern": "form",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An officer wants the personal attention of another officer to a delayed matter. Which form suits best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Office order",
+     "correct": false,
+     "belongsTo": "Internal administration",
+     "lesson": "It is for things like leave, transfers and sharing of work inside the office.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "Notification",
+     "correct": false,
+     "belongsTo": "Gazette",
+     "lesson": "It is for rules and gazetted appointments, and is printed in the Gazette.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "Office Memorandum",
+     "correct": false,
+     "belongsTo": "Impersonal form",
+     "lesson": "It is impersonal, so it does not catch personal attention.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "Demi-official letter",
+     "correct": true,
+     "belongsTo": "D.O. letter",
+     "lesson": "It is addressed by name and ends with \"Yours sincerely\".",
+     "ref": "Manual of Office Procedure"
+    }
+   ],
+   "memoryTip": "D.O. = Dear Officer.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, forms of communication",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Office Management notes, MCRHRDI",
+      "url": "https://www.mcrhrdi.gov.in/4th_mesfc2022/week8/RM-OfficeManagement-FM-N-D.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-order",
+   "topicId": "office",
+   "pattern": "form",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which form is normally used to announce staff transfers and sharing of work inside an office?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Resolution",
+     "correct": false,
+     "belongsTo": "Policy decision",
+     "lesson": "A resolution announces an important policy decision in the Gazette.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "Notification",
+     "correct": false,
+     "belongsTo": "Rules and gazetted posts",
+     "lesson": "A notification is for statutory rules and gazetted appointments.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "Office order",
+     "correct": true,
+     "belongsTo": "Internal administration",
+     "lesson": "It tells the staff about regular leave, posting and distribution of work.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "Endorsement",
+     "correct": false,
+     "belongsTo": "Copy or forwarding",
+     "lesson": "An endorsement sends a copy, or forwards a paper to another office.",
+     "ref": "Manual of Office Procedure"
+    }
+   ],
+   "memoryTip": "Inside matter, office order.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, forms of communication",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "latest_order",
+      "ref": "CSMOP 2022, 16th edition",
+      "url": "https://www.staffnews.in/wp-content/uploads/2022/08/CSMOP-2022-BY-DARPG.pdf",
+      "date": "2022-07-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-mp",
+   "topicId": "office",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within how many days must a letter from a Member of Parliament be acknowledged?",
+   "options": [
+    {
+     "id": "a",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Both steps together",
+     "lesson": "Acknowledgement and reply together take 30 days.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "15 days",
+     "correct": true,
+     "belongsTo": "Acknowledgement",
+     "lesson": "The reply should follow within the next 15 days.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "5 days",
+     "correct": false,
+     "belongsTo": "Wrongly addressed letter",
+     "lesson": "A letter that belongs to another department is passed on within 5 working days.",
+     "ref": "DoPT instructions"
+    },
+    {
+     "id": "d",
+     "text": "21 days",
+     "correct": false,
+     "belongsTo": "Grievance on CPGRAMS",
+     "lesson": "21 days is for settling a public grievance.",
+     "ref": "DARPG OM dated 23.08.2024"
+    }
+   ],
+   "memoryTip": "15 to say \"received\", 15 more to reply.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure and DoPT instructions",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on letters from MPs",
+      "url": "https://dopt.gov.in/sites/default/files/Official_dealing_consolidation13092022_0.pdf",
+      "date": "2022-09-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-urgent",
+   "topicId": "office",
+   "pattern": "classification",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which urgency grading is used for extremely urgent cases?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Top Priority",
+     "correct": true,
+     "belongsTo": "Highest grading",
+     "lesson": "It should be used rarely, or it loses its meaning.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "b",
+     "text": "Immediate",
+     "correct": false,
+     "belongsTo": "Prompt attention",
+     "lesson": "It is for cases that need prompt attention.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "c",
+     "text": "Priority",
+     "correct": false,
+     "belongsTo": "Ahead of ordinary cases",
+     "lesson": "It is for cases to be handled before the ordinary ones.",
+     "ref": "Manual of Office Procedure"
+    },
+    {
+     "id": "d",
+     "text": "Confidential",
+     "correct": false,
+     "belongsTo": "Security grading",
+     "lesson": "This is about who may read the paper, not about how fast to act.",
+     "ref": "Manual of Office Procedure"
+    }
+   ],
+   "memoryTip": "Top beats Immediate beats Priority.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Manual of Office Procedure, urgency grading",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Central Secretariat Manual of Office Procedure, 14th edition",
+      "url": "https://dor.gov.in/files/inline-documents/CSMOP.pdf"
+     },
+     {
+      "role": "latest_order",
+      "ref": "CSMOP 2022, 16th edition",
+      "url": "https://www.staffnews.in/wp-content/uploads/2022/08/CSMOP-2022-BY-DARPG.pdf",
+      "date": "2022-07-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-recc",
+   "topicId": "office",
+   "pattern": "classification",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For how long at the most is a Category C record kept?",
+   "options": [
+    {
+     "id": "a",
+     "text": "For ever, with a microfilm copy",
+     "correct": false,
+     "belongsTo": "Category A",
+     "lesson": "Category A records are very precious, so a copy is also kept on microfilm.",
+     "ref": "Record retention guidelines"
+    },
+    {
+     "id": "b",
+     "text": "For ever, without microfilm",
+     "correct": false,
+     "belongsTo": "Category B",
+     "lesson": "Category B records are permanent, but no microfilm is made.",
+     "ref": "Record retention guidelines"
+    },
+    {
+     "id": "c",
+     "text": "25 years",
+     "correct": false,
+     "belongsTo": "Review of Categories A and B",
+     "lesson": "Permanent files are reviewed in their 25th year.",
+     "ref": "CSMOP 2022, para 10.9"
+    },
+    {
+     "id": "d",
+     "text": "10 years",
+     "correct": true,
+     "belongsTo": "Category C",
+     "lesson": "It has only reference value for a limited time. It can be marked C-1, C-3, C-5 or C-10.",
+     "ref": "Record retention guidelines"
+    }
+   ],
+   "memoryTip": "A and B stay, C goes by 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Record retention guidelines, CSMOP 2022 chapter 10",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Guidelines on record retention, National Archives",
+      "url": "https://www.nationalarchives.nic.in/sites/default/files/2023-06/Guidelines_for_preparation.pdf"
+     },
+     {
+      "role": "latest_order",
+      "ref": "Record management practices, 2025",
+      "url": "https://www.staffnews.in/wp-content/uploads/2025/08/Record_Management_Practices_2025.pdf",
+      "date": "2025-08-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-region",
+   "topicId": "office",
+   "pattern": "classification",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under the Official Languages Rules, Kerala is in which region?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Region A",
+     "correct": false,
+     "belongsTo": "Hindi-speaking States",
+     "lesson": "Region A has States like Bihar, Uttar Pradesh, Rajasthan, and also Delhi.",
+     "ref": "Rule 2"
+    },
+    {
+     "id": "b",
+     "text": "Region B",
+     "correct": false,
+     "belongsTo": "Gujarat, Maharashtra, Punjab",
+     "lesson": "Region B has these States and places like Chandigarh.",
+     "ref": "Rule 2"
+    },
+    {
+     "id": "c",
+     "text": "Region C",
+     "correct": true,
+     "belongsTo": "Region C",
+     "lesson": "It covers all States and Union Territories not named in A or B. Letters to such States go in English.",
+     "ref": "Rule 2"
+    },
+    {
+     "id": "d",
+     "text": "Outside the rules",
+     "correct": false,
+     "belongsTo": "Tamil Nadu",
+     "lesson": "Only Tamil Nadu is outside these rules.",
+     "ref": "Rule 1"
+    }
+   ],
+   "memoryTip": "A Hindi, B near Hindi, C the rest.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Official Languages Rules 1976, Rule 2",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Official Languages Rules 1976, CAG copy",
+      "url": "https://cag.gov.in/uploads/media/Official-Language-Rules-20200728115111.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Region list, Income Tax Department Hyderabad",
+      "url": "https://incometaxhyderabad.gov.in/docs_arch/2543Daily%20Data%20Collection%20Proforma%20for%20Quarterly%20Progress%20Report%20-%20Reg..pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-rule5",
+   "topicId": "office",
+   "pattern": "principle",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A letter in Hindi comes to a Central Government office in Kerala. In which language must the reply be?",
+   "options": [
+    {
+     "id": "a",
+     "text": "English, as Kerala is in Region C",
+     "correct": false,
+     "belongsTo": "Letters to a State",
+     "lesson": "English is for the office's own letters to a State in Region C, not for replies to Hindi letters.",
+     "ref": "Rule 3"
+    },
+    {
+     "id": "b",
+     "text": "Hindi",
+     "correct": true,
+     "belongsTo": "Rule 5",
+     "lesson": "The region does not matter. A Hindi letter gets a Hindi reply.",
+     "ref": "Rule 5"
+    },
+    {
+     "id": "c",
+     "text": "Hindi and English together",
+     "correct": false,
+     "belongsTo": "Section 3(3) papers",
+     "lesson": "Both languages are needed for papers like general orders, notifications and tenders.",
+     "ref": "Rule 6"
+    },
+    {
+     "id": "d",
+     "text": "Malayalam",
+     "correct": false,
+     "belongsTo": "State language",
+     "lesson": "The rules do not ask for the State language in such replies.",
+     "ref": "Rule 5"
+    }
+   ],
+   "memoryTip": "Hindi in, Hindi out.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Official Languages Rules 1976, Rule 5",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Official Languages Rules 1976, CAG copy",
+      "url": "https://cag.gov.in/uploads/media/Official-Language-Rules-20200728115111.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Official Language questions and answers, CAG office",
+      "url": "https://cag.gov.in/uploads/media/MCQ-on-OL-Provisions-with-answers-20211007125739.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "office-sign",
+   "topicId": "office",
+   "pattern": "principle",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Who must make sure that general orders and notifications are issued in both Hindi and English?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The person who signs the document",
+     "correct": true,
+     "belongsTo": "Rule 6",
+     "lesson": "The signature carries the responsibility.",
+     "ref": "Rule 6"
+    },
+    {
+     "id": "b",
+     "text": "The head of the office",
+     "correct": false,
+     "belongsTo": "Rule 12",
+     "lesson": "The administrative head is responsible for overall compliance with the Act and rules.",
+     "ref": "Rule 12"
+    },
+    {
+     "id": "c",
+     "text": "The Hindi translator",
+     "correct": false,
+     "belongsTo": "Helper",
+     "lesson": "The translator prepares the Hindi text, but the rule fixes the duty on the signer.",
+     "ref": "Rule 6"
+    },
+    {
+     "id": "d",
+     "text": "The person who types the document",
+     "correct": false,
+     "belongsTo": "No such duty",
+     "lesson": "The rule does not name the typist.",
+     "ref": "Rule 6"
+    }
+   ],
+   "memoryTip": "You sign it, you answer for it.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Official Languages Rules 1976, Rule 6",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Official Languages Rules 1976, CAG copy",
+      "url": "https://cag.gov.in/uploads/media/Official-Language-Rules-20200728115111.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Official Language questions and answers, CAG office",
+      "url": "https://cag.gov.in/uploads/media/MCQ-on-OL-Provisions-with-answers-20211007125739.pdf"
+     }
+    ]
+   }
+  }
+ ]
+}

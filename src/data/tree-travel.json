@@ -1,12 +1,12 @@
 {
  "topicId": "travel",
- "title": "The office pays when you move: tour, transfer and school",
+ "title": "When the office pays: tour, transfer, illness and school",
  "asOf": "2026-12-29",
  "root": {
   "id": "travel-n-start",
-  "title": "The office pays when you move",
+  "title": "The office pays you back",
   "key": "Who, how much, by when",
-  "teach": "You may move for work, or go on transfer. Or your child may move to a new class. Each has its own rule, but the pattern is the same: who can claim, how much, and by when.",
+  "teach": "You may move for work, or go on transfer. You may fall ill. Or your child may go to school. Each has its own rule, but the pattern is the same: who can claim, how much, and by when.",
   "ref": "TA, joining time and CEA rules",
   "q": [],
   "children": [
@@ -84,6 +84,32 @@
      }
     ],
     "why": "Now you go and do not come back. It is a transfer."
+   },
+   {
+    "id": "travel-n-med",
+    "title": "Medical claim",
+    "key": "6 months",
+    "teach": "The bill is paid back under the rules that the institute follows. For Central Government employees outside CGHS, these are the CS(MA) Rules.",
+    "ref": "CS(MA) Rules 1944, OM dated 27.05.2015",
+    "q": [
+     "travel-medtime",
+     "travel-medpar"
+    ],
+    "children": [
+     {
+      "id": "travel-n-medadv",
+      "title": "Medical advance",
+      "key": "90%",
+      "teach": "So up to 90% of the approved package rate can be given before the treatment.",
+      "ref": "OM dated 17.10.2016",
+      "q": [
+       "travel-medadv"
+      ],
+      "children": [],
+      "why": "A hospital asks for money first."
+     }
+    ],
+    "why": "You or your family may fall ill."
    },
    {
     "id": "travel-n-cea",

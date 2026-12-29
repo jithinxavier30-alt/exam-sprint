@@ -1,0 +1,133 @@
+{
+ "topicId": "conduct",
+ "title": "Conduct: what you must do, and what happens if you do not",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "conduct-n-start",
+  "title": "You are a government servant now",
+  "key": "Rule 3",
+  "teach": "People must be able to trust you. So the first rule asks for integrity, devotion to duty, and nothing unbecoming.",
+  "ref": "Conduct Rules, Rule 3(1)",
+  "q": [
+   "conduct-three"
+  ],
+  "children": [
+   {
+    "id": "conduct-n-work",
+    "title": "Respect at the workplace",
+    "key": "Rule 3-C",
+    "teach": "Sexual harassment is misconduct. The office must prevent it and act on complaints.",
+    "ref": "Conduct Rules, Rule 3-C",
+    "q": [
+     "conduct-harass"
+    ],
+    "children": [],
+    "why": "Trust begins with how you treat people at work."
+   },
+   {
+    "id": "conduct-n-gift",
+    "title": "Gifts",
+    "key": "Rule 13",
+    "teach": "A gift at a wedding or festival from relatives and friends is natural, so only big ones are reported. A gift without an occasion looks like a favour, so the limit is small.",
+    "ref": "Conduct Rules, Rule 13",
+    "q": [
+     "conduct-giftc",
+     "conduct-giftw"
+    ],
+    "children": [
+     {
+      "id": "conduct-n-prop",
+      "title": "Property",
+      "key": "Rule 18",
+      "teach": "So the office watches big deals. For a house or land, inform first. For a car or jewellery above two months' basic pay, report within a month.",
+      "ref": "Conduct Rules, Rule 18",
+      "q": [
+       "conduct-mov",
+       "conduct-imm"
+      ],
+      "children": [],
+      "why": "What if somebody hides a favour in a cheap car or house?"
+     }
+    ],
+    "why": "Next, nobody should be able to buy your favour."
+   },
+   {
+    "id": "conduct-n-break",
+    "title": "Penalties",
+    "key": "CCA Rules, Rule 11",
+    "teach": "A small fault gets a minor penalty, like censure. A serious fault gets a major penalty, which can end the job.",
+    "ref": "CCS (CCA) Rules, Rule 11",
+    "q": [
+     "conduct-minor",
+     "conduct-dismiss"
+    ],
+    "children": [
+     {
+      "id": "conduct-n-charge",
+      "title": "Charge sheet",
+      "key": "15 days to reply",
+      "teach": "The office writes down the charges. The employee gets 15 days to reply, and 45 days at the very most.",
+      "ref": "CCS (CCA) Rules, Rule 14(4)",
+      "q": [
+       "conduct-reply"
+      ],
+      "children": [
+       {
+        "id": "conduct-n-inquiry",
+        "title": "Inquiry",
+        "key": "6 months",
+        "teach": "An inquiry officer hears both sides. The report should ordinarily come in six months.",
+        "ref": "CCS (CCA) Rules, Rule 14",
+        "q": [
+         "conduct-inq"
+        ],
+        "children": [
+         {
+          "id": "conduct-n-appeal",
+          "title": "Appeal",
+          "key": "45 days",
+          "teach": "He can go to a higher authority within 45 days of getting the order.",
+          "ref": "CCS (CCA) Rules, Rule 25",
+          "q": [
+           "conduct-appeal"
+          ],
+          "children": [],
+          "why": "The order comes and he feels it is wrong."
+         }
+        ],
+        "why": "He says he is not guilty. Now it must be checked."
+       }
+      ],
+      "why": "But nobody can be punished without being heard."
+     },
+     {
+      "id": "conduct-n-susp",
+      "title": "Suspension",
+      "key": "90 days, then review",
+      "teach": "If he may spoil the evidence, he is kept away. Suspension is not a penalty. It must be reviewed within 90 days.",
+      "ref": "CCS (CCA) Rules, Rule 10",
+      "q": [
+       "conduct-susp90"
+      ],
+      "children": [
+       {
+        "id": "conduct-n-deemed",
+        "title": "Automatic suspension",
+        "key": "More than 48 hours",
+        "teach": "He cannot come to office anyway. So he is treated as suspended.",
+        "ref": "CCS (CCA) Rules, Rule 10(2)",
+        "q": [
+         "conduct-deemed"
+        ],
+        "children": [],
+        "why": "What if the police have arrested him?"
+       }
+      ],
+      "why": "Can he sit in the same chair while the case is on?"
+     }
+    ],
+    "why": "What happens if a rule is broken?"
+   }
+  ]
+ }
+}

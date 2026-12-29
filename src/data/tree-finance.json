@@ -1,0 +1,105 @@
+{
+ "topicId": "finance",
+ "title": "How public money is planned and given",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "finance-n-start",
+  "title": "The Government needs money to work",
+  "key": "April to March",
+  "teach": "Before the year begins, it tells Parliament how much will come in and how much will go out.",
+  "ref": "GFR 2017, Rule 42",
+  "q": [
+   "finance-fy"
+  ],
+  "children": [
+   {
+    "id": "finance-n-budget",
+    "title": "The Budget",
+    "key": "Article 112",
+    "teach": "Its name in the Constitution is the Annual Financial Statement.",
+    "ref": "Constitution, Article 112",
+    "q": [
+     "finance-a112"
+    ],
+    "children": [
+     {
+      "id": "finance-n-voa",
+      "title": "Vote on account",
+      "key": "Article 116",
+      "teach": "Salaries cannot stop. So Parliament allows spending for a part of the year.",
+      "ref": "Constitution, Article 116",
+      "q": [
+       "finance-voa"
+      ],
+      "children": [],
+      "why": "What if April comes and the Budget is not yet passed?"
+     }
+    ],
+    "why": "This statement has a name."
+   },
+   {
+    "id": "finance-n-funds",
+    "title": "Three funds",
+    "key": "Consolidated, Contingency, Public Account",
+    "teach": "Own money goes to the Consolidated Fund. Money for sudden needs is in the Contingency Fund. Money held for others is in the Public Account.",
+    "ref": "Constitution, Articles 266 and 267",
+    "q": [
+     "finance-cf",
+     "finance-cont"
+    ],
+    "children": [],
+    "why": "Where is the money kept?"
+   },
+   {
+    "id": "finance-n-office",
+    "title": "Sanction",
+    "key": "Valid for 12 months",
+    "teach": "No spending without a sanction. A sanction that is not used for a year ordinarily lapses.",
+    "ref": "GFR 2017, Rule 30",
+    "q": [
+     "finance-sanction"
+    ],
+    "children": [
+     {
+      "id": "finance-n-reapp",
+      "title": "Re-appropriation",
+      "key": "Rule 65",
+      "teach": "Savings can be moved from one head to another. What is still not needed is surrendered.",
+      "ref": "GFR 2017, Rules 62 and 65",
+      "q": [
+       "finance-reapp"
+      ],
+      "children": [],
+      "why": "One head has extra money and another has too little."
+     },
+     {
+      "id": "finance-n-grant",
+      "title": "Utilization certificate",
+      "key": "12 months, GFR 12-A",
+      "teach": "The institute must prove that the money was used for the right purpose.",
+      "ref": "GFR 2017, Rule 238",
+      "q": [
+       "finance-uc",
+       "finance-ucform"
+      ],
+      "children": [],
+      "why": "IISER gets its money as a grant."
+     },
+     {
+      "id": "finance-n-cap",
+      "title": "Capital budgeting",
+      "key": "Long-term choices",
+      "teach": "A building or a big machine locks money for years. So the choices are compared carefully first.",
+      "ref": "Financial management basics",
+      "q": [
+       "finance-capbud"
+      ],
+      "children": [],
+      "why": "Some spending will matter for many years."
+     }
+    ],
+    "why": "Now the money comes down to an office."
+   }
+  ]
+ }
+}

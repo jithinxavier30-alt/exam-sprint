@@ -1,0 +1,84 @@
+{
+ "topicId": "office",
+ "title": "The journey of a paper through the office",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "office-n-start",
+  "title": "A paper reaches the office",
+  "key": "Dak",
+  "teach": "Every paper that comes in or goes out is dak. It is registered so that it cannot get lost.",
+  "ref": "Manual of Office Procedure",
+  "q": [
+   "office-dak"
+  ],
+  "children": [
+   {
+    "id": "office-n-urgent",
+    "title": "Urgency grading",
+    "key": "Top Priority, Immediate, Priority",
+    "teach": "The grading tells how fast to move. Security grading is different: it tells who may read.",
+    "ref": "Manual of Office Procedure",
+    "q": [
+     "office-urgent",
+     "office-mp"
+    ],
+    "children": [],
+    "why": "Many papers come. Which one first?"
+   },
+   {
+    "id": "office-n-note",
+    "title": "Noting",
+    "key": "Facts, rule, suggestion",
+    "teach": "The note helps the officer decide. It goes up the line and comes back with a decision.",
+    "ref": "Manual of Office Procedure",
+    "q": [
+     "office-note"
+    ],
+    "children": [
+     {
+      "id": "office-n-forms",
+      "title": "Forms of communication",
+      "key": "Choose by the reader",
+      "teach": "To another department: Office Memorandum. To a person by name: D.O. letter. To your own staff: office order.",
+      "ref": "Manual of Office Procedure",
+      "q": [
+       "office-om",
+       "office-do",
+       "office-order"
+      ],
+      "children": [
+       {
+        "id": "office-n-lang",
+        "title": "Official language",
+        "key": "Regions A, B, C",
+        "teach": "Kerala is in Region C. But a Hindi letter always gets a Hindi reply.",
+        "ref": "Official Languages Rules 1976",
+        "q": [
+         "office-region",
+         "office-rule5",
+         "office-sign"
+        ],
+        "children": [],
+        "why": "In which language?"
+       },
+       {
+        "id": "office-n-rec",
+        "title": "Keeping records",
+        "key": "A, B, C",
+        "teach": "A and B are kept for ever. C is kept for a fixed time, up to 10 years.",
+        "ref": "Record retention guidelines",
+        "q": [
+         "office-recc"
+        ],
+        "children": [],
+        "why": "The work is over. What about the file?"
+       }
+      ],
+      "why": "It is decided. How will you tell others?"
+     }
+    ],
+    "why": "Now somebody must study it."
+   }
+  ]
+ }
+}

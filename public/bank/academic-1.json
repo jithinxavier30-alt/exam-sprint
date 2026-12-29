@@ -1,0 +1,620 @@
+{
+ "questions": [
+  {
+   "id": "academic-visitor",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 1,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Who is the Visitor of every IISER?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The President of India",
+     "correct": true,
+     "belongsTo": "Visitor",
+     "lesson": "The Visitor can order a review or an inquiry, and the institute must follow the directions.",
+     "ref": "Section 9"
+    },
+    {
+     "id": "b",
+     "text": "The Prime Minister",
+     "correct": false,
+     "belongsTo": "Not in the Act",
+     "lesson": "The Prime Minister has no post under this Act.",
+     "ref": "NITSER Act"
+    },
+    {
+     "id": "c",
+     "text": "The Union Education Minister",
+     "correct": false,
+     "belongsTo": "Council",
+     "lesson": "The Education Minister heads the Council, which looks after all these institutes together.",
+     "ref": "Section 30"
+    },
+    {
+     "id": "d",
+     "text": "The Governor of the State",
+     "correct": false,
+     "belongsTo": "State universities",
+     "lesson": "Governors are often Chancellors of State universities.",
+     "ref": "General knowledge"
+    }
+   ],
+   "memoryTip": "Visitor = the first citizen.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 9",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Council of NITSER, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Council_of_NITSER"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-chair",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Who nominates the Chairperson of the Board of Governors of an IISER?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Senate",
+     "correct": false,
+     "belongsTo": "Two professors",
+     "lesson": "The Senate nominates two professors to the Board.",
+     "ref": "Section 11A"
+    },
+    {
+     "id": "b",
+     "text": "The Council",
+     "correct": false,
+     "belongsTo": "Two scientists",
+     "lesson": "The Council nominates two eminent scientists, one of them a woman.",
+     "ref": "Section 11A"
+    },
+    {
+     "id": "c",
+     "text": "The Central Government",
+     "correct": false,
+     "belongsTo": "One IIT Director",
+     "lesson": "The Central Government nominates one IIT Director to the Board.",
+     "ref": "Section 11A"
+    },
+    {
+     "id": "d",
+     "text": "The Visitor",
+     "correct": true,
+     "belongsTo": "Section 11A",
+     "lesson": "The Chairperson presides over Board meetings and convocations.",
+     "ref": "Section 11A"
+    }
+   ],
+   "memoryTip": "Visitor picks the Chairperson and the Director.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 11A",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Board as per section 11A, IISER Berhampur",
+      "url": "https://iiserbpr.ac.in/board-of-governers"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-term",
+   "topicId": "academic",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "What is the ordinary term of the Chairperson and nominated members of the Board?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2 years",
+     "correct": false,
+     "belongsTo": "Professors, and committee nominees",
+     "lesson": "Professors nominated by the Senate, and nominees in the Finance Committee, serve two years.",
+     "ref": "Section 12, Statute 8"
+    },
+    {
+     "id": "b",
+     "text": "5 years",
+     "correct": false,
+     "belongsTo": "Director",
+     "lesson": "The Director's term is five years.",
+     "ref": "Statute 11"
+    },
+    {
+     "id": "c",
+     "text": "3 years",
+     "correct": true,
+     "belongsTo": "Term of office",
+     "lesson": "Members who come in because of their post stay as long as they hold the post.",
+     "ref": "Section 12"
+    },
+    {
+     "id": "d",
+     "text": "6 years",
+     "correct": false,
+     "belongsTo": "CAG",
+     "lesson": "Six years is the term of the CAG.",
+     "ref": "CAG (DPC) Act 1971"
+    }
+   ],
+   "memoryTip": "Board 3, Director 5.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 12",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Board, Senate and committees, IISER Kolkata",
+      "url": "https://www.iiserkol.ac.in/media/filer_public/85/45/854599a5-635e-4aed-92d7-2c498d79b9ca/tenure_of_board_councils_committees_2025.pdf",
+      "date": "2025-04-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-quorum",
+   "topicId": "academic",
+   "pattern": "number",
+   "difficulty": 3,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "What is the quorum for a Board meeting of an IISER?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Six members",
+     "correct": false,
+     "belongsTo": "NITs",
+     "lesson": "The First Statutes of the NITs fix the quorum at six.",
+     "ref": "First Statutes of the NITs"
+    },
+    {
+     "id": "b",
+     "text": "Half of the members, with at least one from outside the institute",
+     "correct": true,
+     "belongsTo": "IISER",
+     "lesson": "If less than this number come, the Board cannot decide.",
+     "ref": "Statute 4"
+    },
+    {
+     "id": "c",
+     "text": "Four members, with at least one from outside the institute",
+     "correct": false,
+     "belongsTo": "IITs",
+     "lesson": "Statutes of many IITs fix it at four, with one outsider.",
+     "ref": "Statutes of IITs"
+    },
+    {
+     "id": "d",
+     "text": "One-third of the members",
+     "correct": false,
+     "belongsTo": "IISER Senate",
+     "lesson": "One-third is the quorum for the Senate.",
+     "ref": "Statute 7"
+    }
+   ],
+   "memoryTip": "IISER half, NIT six, IIT four.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "First Statutes of the IISERs, Statute 4",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "First Statutes of the IISERs",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/First-Statutes-of-IISERs.pdf",
+      "date": "2014-08-06"
+     },
+     {
+      "role": "latest_order",
+      "ref": "2024 change to the First Statutes (does not touch this point)",
+      "url": "https://www.iisertirupati.ac.in/wp-content/uploads/2024/10/NOTIFICATION-AMENDMENT-in-the-First-Statutes-of-IISERs.pdf",
+      "date": "2024-10-25"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-meet",
+   "topicId": "academic",
+   "pattern": "number",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "How many times at least must the Board of an IISER meet in a calendar year?",
+   "options": [
+    {
+     "id": "a",
+     "text": "4",
+     "correct": true,
+     "belongsTo": "Board and Senate",
+     "lesson": "The Senate also meets at least four times.",
+     "ref": "Statutes 4 and 7"
+    },
+    {
+     "id": "b",
+     "text": "3",
+     "correct": false,
+     "belongsTo": "Finance Committee",
+     "lesson": "The Finance Committee meets at least three times.",
+     "ref": "Statute 8"
+    },
+    {
+     "id": "c",
+     "text": "2",
+     "correct": false,
+     "belongsTo": "Building and Works Committee",
+     "lesson": "It meets at least twice a year.",
+     "ref": "Statute 9"
+    },
+    {
+     "id": "d",
+     "text": "1",
+     "correct": false,
+     "belongsTo": "Not for these bodies",
+     "lesson": "None of these four bodies can manage with only one meeting.",
+     "ref": "First Statutes"
+    }
+   ],
+   "memoryTip": "Board 4, Senate 4, Finance 3, Building 2.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "First Statutes of the IISERs, Statute 4",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "First Statutes of the IISERs",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/First-Statutes-of-IISERs.pdf",
+      "date": "2014-08-06"
+     },
+     {
+      "role": "latest_order",
+      "ref": "2024 change to the First Statutes (does not touch this point)",
+      "url": "https://www.iisertirupati.ac.in/wp-content/uploads/2024/10/NOTIFICATION-AMENDMENT-in-the-First-Statutes-of-IISERs.pdf",
+      "date": "2024-10-25"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-senate",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Who is the Chairman of the Senate of an IISER?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Chairperson of the Board",
+     "correct": false,
+     "belongsTo": "Board and Finance Committee",
+     "lesson": "The Board's Chairperson also heads the Finance Committee.",
+     "ref": "Section 11A, Statute 8"
+    },
+    {
+     "id": "b",
+     "text": "The Registrar",
+     "correct": false,
+     "belongsTo": "Secretary",
+     "lesson": "The Registrar is the Secretary of the Board and the Senate.",
+     "ref": "Section 18"
+    },
+    {
+     "id": "c",
+     "text": "The Dean",
+     "correct": false,
+     "belongsTo": "Member",
+     "lesson": "A Dean helps the Director and may preside only when the seniors are absent.",
+     "ref": "Statute 7"
+    },
+    {
+     "id": "d",
+     "text": "The Director",
+     "correct": true,
+     "belongsTo": "Senate",
+     "lesson": "The Senate controls teaching, examinations and academic standards.",
+     "ref": "Section 14"
+    }
+   ],
+   "memoryTip": "Study matters: Director leads.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 14",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Board, Senate and committees, IISER Kolkata",
+      "url": "https://www.iiserkol.ac.in/media/filer_public/85/45/854599a5-635e-4aed-92d7-2c498d79b9ca/tenure_of_board_councils_committees_2025.pdf",
+      "date": "2025-04-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-registrar",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Who keeps the records, the common seal and the funds of the institute?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Director",
+     "correct": false,
+     "belongsTo": "Head of the institute",
+     "lesson": "The Director is the chief academic and executive officer.",
+     "ref": "Section 17"
+    },
+    {
+     "id": "b",
+     "text": "The Finance Committee",
+     "correct": false,
+     "belongsTo": "Adviser on money",
+     "lesson": "It studies the budget and advises the Board. It does not keep the funds.",
+     "ref": "Statute 8"
+    },
+    {
+     "id": "c",
+     "text": "The Registrar",
+     "correct": true,
+     "belongsTo": "Section 18",
+     "lesson": "The Registrar works under the Director.",
+     "ref": "Section 18"
+    },
+    {
+     "id": "d",
+     "text": "The CAG",
+     "correct": false,
+     "belongsTo": "Auditor",
+     "lesson": "The CAG audits the accounts.",
+     "ref": "Section 22"
+    }
+   ],
+   "memoryTip": "Registrar = register, seal, cash.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 18",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NITSER Act 2007, India Code",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2083/1/AAA2007__29.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-ord",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 3,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Under the Act, who makes the Ordinances of the institute?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Board",
+     "correct": false,
+     "belongsTo": "Statutes",
+     "lesson": "Later Statutes are made by the Board, and need the Visitor's assent.",
+     "ref": "Section 26"
+    },
+    {
+     "id": "b",
+     "text": "The Senate",
+     "correct": true,
+     "belongsTo": "Ordinances",
+     "lesson": "They cover admission, courses, examinations and discipline. The Board can change or cancel them.",
+     "ref": "Section 28"
+    },
+    {
+     "id": "c",
+     "text": "The Central Government",
+     "correct": false,
+     "belongsTo": "First Statutes",
+     "lesson": "Only the first Statutes were framed by the Central Government.",
+     "ref": "Section 26"
+    },
+    {
+     "id": "d",
+     "text": "The Council",
+     "correct": false,
+     "belongsTo": "All institutes together",
+     "lesson": "The Council looks after matters common to all the institutes.",
+     "ref": "Section 30"
+    }
+   ],
+   "memoryTip": "Statutes for running, Ordinances for studying.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NITSER Act 2007, section 28",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "NITSER Act 2007 with amendments, IISER Tirupati",
+      "url": "https://www.iisertirupati.ac.in/oldwebsite/institute/Comprehensive-NITSER-Act-2007.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NITSER Act 2007, India Code",
+      "url": "https://indiacode.nic.in/bitstream/123456789/2083/1/AAA2007__29.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-pmrf",
+   "topicId": "academic",
+   "pattern": "number",
+   "difficulty": 2,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "What is the monthly amount of the Prime Minister's Research Fellowship in the first year?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹70,000",
+     "correct": true,
+     "belongsTo": "Years 1 and 2",
+     "lesson": "A research grant of ₹2 lakh a year is given in addition.",
+     "ref": "PMRF scheme"
+    },
+    {
+     "id": "b",
+     "text": "₹75,000",
+     "correct": false,
+     "belongsTo": "Year 3",
+     "lesson": "The amount rises in the third year.",
+     "ref": "PMRF scheme"
+    },
+    {
+     "id": "c",
+     "text": "₹80,000",
+     "correct": false,
+     "belongsTo": "Years 4 and 5",
+     "lesson": "This is the highest amount.",
+     "ref": "PMRF scheme"
+    },
+    {
+     "id": "d",
+     "text": "₹37,000",
+     "correct": false,
+     "belongsTo": "Junior Research Fellowship",
+     "lesson": "₹37,000 is the usual JRF amount since 2023.",
+     "ref": "DST orders of 2023"
+    }
+   ],
+   "memoryTip": "70, 70, 75, 80, 80.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "PMRF scheme",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "PMRF website",
+      "url": "https://pmrf.in/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "PMRF amounts, Buddy4Study",
+      "url": "https://www.buddy4study.com/article/pmrf-research-fellowship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "academic-iat",
+   "topicId": "academic",
+   "pattern": "fact",
+   "difficulty": 1,
+   "yearStyle": "IIT Delhi and IISER Mohali papers, 2022-2023",
+   "question": "Which test is held for admission to the BS-MS programme of the IISERs?",
+   "options": [
+    {
+     "id": "a",
+     "text": "GATE",
+     "correct": false,
+     "belongsTo": "Post-graduate engineering",
+     "lesson": "GATE is mainly for M.Tech. and some Ph.D. seats.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "b",
+     "text": "CAT",
+     "correct": false,
+     "belongsTo": "Management",
+     "lesson": "CAT is for the IIMs.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "c",
+     "text": "JAM",
+     "correct": false,
+     "belongsTo": "M.Sc. in IITs",
+     "lesson": "JAM is for M.Sc. and similar courses after a degree.",
+     "ref": "General knowledge"
+    },
+    {
+     "id": "d",
+     "text": "IISER Aptitude Test (IAT)",
+     "correct": true,
+     "belongsTo": "BS-MS admission",
+     "lesson": "It is a computer-based test for students who have finished Class 12.",
+     "ref": "IISER admissions"
+    }
+   ],
+   "memoryTip": "IISER has its own test: IAT.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "IISER admissions 2026",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "IISER admissions, Vikaspedia",
+      "url": "https://en.vikaspedia.in/viewcontent/education/career-guidance/entrance-examinations/iiser-admissions"
+     },
+     {
+      "role": "cross_check",
+      "ref": "IISER admission 2026, Collegedunia",
+      "url": "https://collegedunia.com/exams/iiser/application-process"
+     }
+    ]
+   }
+  }
+ ]
+}

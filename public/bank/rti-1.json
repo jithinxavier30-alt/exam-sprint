@@ -1,0 +1,498 @@
+{
+ "questions": [
+  {
+   "id": "rti-fee",
+   "topicId": "rti",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the application fee for an RTI request to a Central Government office?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹2",
+     "correct": false,
+     "belongsTo": "Cost of one page",
+     "lesson": "₹2 is the usual charge for each A4 page of copies.",
+     "ref": "RTI Rules 2012"
+    },
+    {
+     "id": "b",
+     "text": "₹50",
+     "correct": false,
+     "belongsTo": "Not a central fee",
+     "lesson": "Some bodies outside the Centre have had higher fees. The central fee is ₹10.",
+     "ref": "RTI Rules 2012"
+    },
+    {
+     "id": "c",
+     "text": "₹250",
+     "correct": false,
+     "belongsTo": "Penalty for a day",
+     "lesson": "₹250 is the penalty on the officer for each day of delay.",
+     "ref": "Section 20(1)"
+    },
+    {
+     "id": "d",
+     "text": "₹10",
+     "correct": true,
+     "belongsTo": "Application fee",
+     "lesson": "People below the poverty line pay nothing.",
+     "ref": "RTI Rules 2012"
+    }
+   ],
+   "memoryTip": "Ask for 10, copy for 2, delay for 250.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Rules 2012",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "RTI questions answered, 2026",
+      "url": "https://righttoinformation.wiki/faq"
+     },
+     {
+      "role": "cross_check",
+      "ref": "RTI Act explained simply, RTI Wiki",
+      "url": "https://righttoinformation.wiki/rti-act-explained-simply"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-transfer",
+   "topicId": "rti",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An RTI request belongs to another office. Within how many days must it be transferred?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Third party's reply",
+     "lesson": "A third party gets 10 days to object after a notice.",
+     "ref": "Section 11"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Reply to the applicant",
+     "lesson": "30 days is the time to give the information.",
+     "ref": "Section 7(1)"
+    },
+    {
+     "id": "c",
+     "text": "5 days",
+     "correct": true,
+     "belongsTo": "Transfer",
+     "lesson": "The applicant must also be told about the transfer.",
+     "ref": "Section 6(3)"
+    },
+    {
+     "id": "d",
+     "text": "48 hours",
+     "correct": false,
+     "belongsTo": "Life or liberty",
+     "lesson": "48 hours is for information about a person's life or liberty.",
+     "ref": "Section 7(1), proviso"
+    }
+   ],
+   "memoryTip": "Wrong desk? Five days to move it.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 6(3)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "RTI time limits, RTI Wiki",
+      "url": "https://righttoinformation.wiki/guide/applicant/time-limit-under-rti"
+     },
+     {
+      "role": "cross_check",
+      "ref": "RTI Act notes, Legal Service India",
+      "url": "https://www.legalserviceindia.com/Legal-Articles/?p=36621"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-first",
+   "topicId": "rti",
+   "pattern": "time-limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within how many days must the first appeal be filed?",
+   "options": [
+    {
+     "id": "a",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Longest time to decide it",
+     "lesson": "The senior officer must decide in 30 days, or 45 days with reasons.",
+     "ref": "Section 19(6)"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": true,
+     "belongsTo": "First appeal",
+     "lesson": "It goes to a senior officer in the same office. It is counted from the reply, or from the date the reply was due.",
+     "ref": "Section 19(1)"
+    },
+    {
+     "id": "c",
+     "text": "90 days",
+     "correct": false,
+     "belongsTo": "Second appeal",
+     "lesson": "90 days is for the second appeal to the Information Commission.",
+     "ref": "Section 19(3)"
+    },
+    {
+     "id": "d",
+     "text": "5 days",
+     "correct": false,
+     "belongsTo": "Transfer of a request",
+     "lesson": "5 days is for sending a request to the right office.",
+     "ref": "Section 6(3)"
+    }
+   ],
+   "memoryTip": "30 to go up once, 90 to go up twice.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 19(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "RTI time limits, RTI Wiki",
+      "url": "https://righttoinformation.wiki/guide/applicant/time-limit-under-rti"
+     },
+     {
+      "role": "latest_order",
+      "ref": "RTI Wiki, section guide after the November 2025 change",
+      "url": "https://righttoinformation.wiki/act/start",
+      "date": "2026-07-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-second",
+   "topicId": "rti",
+   "pattern": "time-limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within how many days can a second appeal be filed before the Information Commission?",
+   "options": [
+    {
+     "id": "a",
+     "text": "90 days",
+     "correct": true,
+     "belongsTo": "Second appeal",
+     "lesson": "It is counted from the date of the first appeal decision, or the date on which it was due.",
+     "ref": "Section 19(3)"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "First appeal",
+     "lesson": "30 days is for the first appeal, inside the same office.",
+     "ref": "Section 19(1)"
+    },
+    {
+     "id": "c",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Penalty appeal, or longest time for the first appeal decision",
+     "lesson": "45 days is also the time to appeal against a penalty under the CCA Rules.",
+     "ref": "Section 19(6)"
+    },
+    {
+     "id": "d",
+     "text": "120 days",
+     "correct": false,
+     "belongsTo": "First publication under the Act",
+     "lesson": "Offices had 120 days from the Act to publish information about themselves.",
+     "ref": "Section 4(1)(b)"
+    }
+   ],
+   "memoryTip": "Second appeal: three times the first.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 19(3)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "RTI time limits, RTI Wiki",
+      "url": "https://righttoinformation.wiki/guide/applicant/time-limit-under-rti"
+     },
+     {
+      "role": "latest_order",
+      "ref": "RTI Wiki, section guide after the November 2025 change",
+      "url": "https://righttoinformation.wiki/act/start",
+      "date": "2026-07-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-pen",
+   "topicId": "rti",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the highest penalty on a Public Information Officer for delay without good reason?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹250",
+     "correct": false,
+     "belongsTo": "Rate for a day",
+     "lesson": "₹250 is for one day of delay, not the total.",
+     "ref": "Section 20(1)"
+    },
+    {
+     "id": "b",
+     "text": "₹10,000",
+     "correct": false,
+     "belongsTo": "Not in the Act",
+     "lesson": "There is no ₹10,000 limit in this section.",
+     "ref": "Section 20(1)"
+    },
+    {
+     "id": "c",
+     "text": "₹50,000",
+     "correct": false,
+     "belongsTo": "Not in the Act",
+     "lesson": "The ceiling is half of this.",
+     "ref": "Section 20(1)"
+    },
+    {
+     "id": "d",
+     "text": "₹25,000",
+     "correct": true,
+     "belongsTo": "Ceiling",
+     "lesson": "It builds up at ₹250 a day. Only the Information Commission can impose it.",
+     "ref": "Section 20(1)"
+    }
+   ],
+   "memoryTip": "250 a day, 100 days, 25,000.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 20(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "RTI Wiki, section guide after the November 2025 change",
+      "url": "https://righttoinformation.wiki/act/start",
+      "date": "2026-07-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "RTI study notes, Lotus Arise",
+      "url": "https://lotusarise.com/right-to-information-act-law-optional/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-dpdp",
+   "topicId": "rti",
+   "pattern": "latest",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "After the change of November 2025, where in the RTI Act is the public-interest test for giving personal information found?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Section 8(1)(j)",
+     "correct": false,
+     "belongsTo": "Personal information",
+     "lesson": "This clause now simply exempts personal information. Its own public-interest words were removed.",
+     "ref": "Section 8(1)(j)"
+    },
+    {
+     "id": "b",
+     "text": "Section 4(1)(b)",
+     "correct": false,
+     "belongsTo": "Information published by offices",
+     "lesson": "This section asks offices to publish details about themselves without being asked.",
+     "ref": "Section 4(1)(b)"
+    },
+    {
+     "id": "c",
+     "text": "Section 8(2)",
+     "correct": true,
+     "belongsTo": "General public-interest test",
+     "lesson": "Any exempt information can be given if public interest is greater than the harm.",
+     "ref": "Section 8(2)"
+    },
+    {
+     "id": "d",
+     "text": "Section 24",
+     "correct": false,
+     "belongsTo": "Security bodies",
+     "lesson": "This section keeps listed security and intelligence bodies out of the Act, except for corruption and human rights matters.",
+     "ref": "Section 24"
+    }
+   ],
+   "memoryTip": "(j) closes the door, 8(2) keeps the key.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 8, as changed by the DPDP Act 2023",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "RTI Wiki, section guide after the November 2025 change",
+      "url": "https://righttoinformation.wiki/act/start",
+      "date": "2026-07-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "RTI Act key provisions, GKToday",
+      "url": "https://www.gktoday.in/right-to-information-act-2005-key-provisions/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-sec24",
+   "topicId": "rti",
+   "pattern": "exception",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Security bodies listed under section 24 must still give information about:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their yearly budget",
+     "correct": false,
+     "belongsTo": "Not in the exception",
+     "lesson": "The exception names only two subjects.",
+     "ref": "Section 24"
+    },
+    {
+     "id": "b",
+     "text": "Corruption and human rights violations",
+     "correct": true,
+     "belongsTo": "Exception to section 24",
+     "lesson": "For human rights matters, the Commission's approval is needed and 45 days are given.",
+     "ref": "Section 24"
+    },
+    {
+     "id": "c",
+     "text": "Transfers of their staff",
+     "correct": false,
+     "belongsTo": "Not in the exception",
+     "lesson": "Ordinary staff matters are not in the exception.",
+     "ref": "Section 24"
+    },
+    {
+     "id": "d",
+     "text": "Any matter after five years",
+     "correct": false,
+     "belongsTo": "Not in the Act",
+     "lesson": "Some old information opens up after 20 years under section 8(3), not after five.",
+     "ref": "Section 8(3)"
+    }
+   ],
+   "memoryTip": "Security can hide secrets, not corruption.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "RTI Act 2005, section 24",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "RTI Act key provisions, GKToday",
+      "url": "https://www.gktoday.in/right-to-information-act-2005-key-provisions/"
+     },
+     {
+      "role": "cross_check",
+      "ref": "RTI Act notes, Legal Service India",
+      "url": "https://www.legalserviceindia.com/Legal-Articles/?p=36621"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rti-cpg",
+   "topicId": "rti",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under the 2024 guidelines, within how many days should a grievance on CPGRAMS ordinarily be settled?",
+   "options": [
+    {
+     "id": "a",
+     "text": "21 days",
+     "correct": true,
+     "belongsTo": "Present limit",
+     "lesson": "If more time is needed, an interim reply is given.",
+     "ref": "DARPG OM dated 23.08.2024"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Old limit, and the limit for appeals",
+     "lesson": "30 days was the earlier limit. An appeal on CPGRAMS is still decided in 30 days.",
+     "ref": "DARPG OM dated 23.08.2024"
+    },
+    {
+     "id": "c",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Longest time for an RTI first appeal",
+     "lesson": "45 days belongs to the RTI Act.",
+     "ref": "RTI Act, section 19(6)"
+    },
+    {
+     "id": "d",
+     "text": "15 days",
+     "correct": false,
+     "belongsTo": "Acknowledging an MP's letter",
+     "lesson": "15 days is for acknowledging a letter from a Member of Parliament.",
+     "ref": "CSMOP"
+    }
+   ],
+   "memoryTip": "Grievance 21, appeal 30.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DARPG guidelines on public grievances",
+    "order": "OM dated 23.08.2024",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "DARPG guidelines on public grievances",
+      "url": "https://pgportal.gov.in/Home/Preview/Q29tcHJlaGVuc2l2ZUd1aWRlbGluZXNGb3JIYW5kbGluZ1RoZVB1YmxpY0dyaWV2YW5jZXMucGRm",
+      "date": "2024-08-23"
+     },
+     {
+      "role": "cross_check",
+      "ref": "PIB note on CPGRAMS",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202689948801.pdf",
+      "date": "2026-08-09"
+     }
+    ]
+   }
+  }
+ ]
+}

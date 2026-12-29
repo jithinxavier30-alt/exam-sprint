@@ -1,0 +1,96 @@
+{
+ "topicId": "egov",
+ "title": "Working on a computer, and staying safe",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "egov-n-start",
+  "title": "You sit at an office computer",
+  "key": "Save time first",
+  "teach": "The same few keys are used all day. Learn them in families: L, E, R, J for alignment, and F keys for quick jobs.",
+  "ref": "MS Office",
+  "q": [
+   "egov-spell",
+   "egov-link"
+  ],
+  "children": [
+   {
+    "id": "egov-n-word",
+    "title": "MS Word",
+    "key": "Ctrl + E, Ctrl + H",
+    "teach": "Centre the heading. If a name is wrong in ten places, replace all at once.",
+    "ref": "MS Word shortcuts",
+    "q": [
+     "egov-find",
+     "egov-centre"
+    ],
+    "children": [],
+    "why": "You type a letter."
+   },
+   {
+    "id": "egov-n-excel",
+    "title": "MS Excel",
+    "key": "F2 and F4",
+    "teach": "F2 opens the cell for editing. F4 locks a reference with $ signs, so it does not move when copied.",
+    "ref": "MS Excel shortcuts",
+    "q": [
+     "egov-f2",
+     "egov-abs"
+    ],
+    "children": [],
+    "why": "Next, a list with numbers."
+   },
+   {
+    "id": "egov-n-gov",
+    "title": "Government systems",
+    "key": "eOffice, PFMS, GeM",
+    "teach": "Files move in eOffice, money moves in PFMS, and goods are bought on GeM.",
+    "ref": "eOffice and PFMS",
+    "q": [
+     "egov-eoffice",
+     "egov-pfms"
+    ],
+    "children": [],
+    "why": "Now the work has to move through the Government."
+   },
+   {
+    "id": "egov-n-risk",
+    "title": "Common attacks",
+    "key": "Phishing, ransomware",
+    "teach": "Phishing steals your password by a fake message. Ransomware locks your files.",
+    "ref": "Cyber safety awareness",
+    "q": [
+     "egov-phish",
+     "egov-ransom"
+    ],
+    "children": [
+     {
+      "id": "egov-n-law",
+      "title": "IT Act",
+      "key": "Sections 66C to 66F",
+      "teach": "Yes. Each kind of act has its own section.",
+      "ref": "IT Act 2000",
+      "q": [
+       "egov-s66"
+      ],
+      "children": [],
+      "why": "Is it a crime?"
+     },
+     {
+      "id": "egov-n-report",
+      "title": "Report at once",
+      "key": "1930 and 6 hours",
+      "teach": "A person calls 1930. An organisation informs CERT-In within six hours.",
+      "ref": "CERT-In directions dated 28.04.2022",
+      "q": [
+       "egov-h1930",
+       "egov-cert"
+      ],
+      "children": [],
+      "why": "You are attacked. What now?"
+     }
+    ],
+    "why": "If all work is online, thieves also come online."
+   }
+  ]
+ }
+}

@@ -686,6 +686,194 @@
      }
     ]
    }
+  },
+  {
+   "id": "travel-medtime",
+   "topicId": "travel",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within what time after the treatment ends must a medical claim ordinarily be given under the CS(MA) Rules?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 months",
+     "correct": false,
+     "belongsTo": "Old limit",
+     "lesson": "Three months was the limit before May 2015. It is still the limit for an LTC claim without advance.",
+     "ref": "Rule before 27.05.2015"
+    },
+    {
+     "id": "b",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "TA claim",
+     "lesson": "60 days is for tour and transfer claims.",
+     "ref": "GFR 2017, Rule 290"
+    },
+    {
+     "id": "c",
+     "text": "1 month",
+     "correct": false,
+     "belongsTo": "LTC claim with advance",
+     "lesson": "One month is for an LTC claim when an advance was taken.",
+     "ref": "CCS (LTC) Rules, Rule 15"
+    },
+    {
+     "id": "d",
+     "text": "6 months",
+     "correct": true,
+     "belongsTo": "Medical claim",
+     "lesson": "It was 3 months until May 2015.",
+     "ref": "OM dated 27.05.2015"
+    }
+   ],
+   "memoryTip": "Medical claim: half a year.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CS(MA) Rules, OM dated 27.05.2015",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM S.14025/19/2015-MS",
+      "url": "https://www.gconnect.in/?p=9067",
+      "date": "2015-05-27"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Medical claims, Staff News",
+      "url": "https://www.staffnews.in/2015/06/revision-of-time-limit-from-3-to-6.html",
+      "date": "2015-06-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-medadv",
+   "topicId": "travel",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For hospital treatment, how much of the approved package rate can be given as medical advance?",
+   "options": [
+    {
+     "id": "a",
+     "text": "80%",
+     "correct": false,
+     "belongsTo": "Composite transfer grant",
+     "lesson": "80% of basic pay is the grant for shifting house on transfer.",
+     "ref": "TA on transfer"
+    },
+    {
+     "id": "b",
+     "text": "50%",
+     "correct": false,
+     "belongsTo": "Not in the order",
+     "lesson": "The order gives much more than half.",
+     "ref": "OM dated 17.10.2016"
+    },
+    {
+     "id": "c",
+     "text": "90%",
+     "correct": true,
+     "belongsTo": "Medical advance",
+     "lesson": "It can be given for any indoor treatment, big or small, on the doctor's certificate.",
+     "ref": "OM dated 17.10.2016"
+    },
+    {
+     "id": "d",
+     "text": "100%",
+     "correct": false,
+     "belongsTo": "Not allowed as advance",
+     "lesson": "A part is held back until the final bill comes.",
+     "ref": "OM dated 17.10.2016"
+    }
+   ],
+   "memoryTip": "Advance 90 for LTC, 90 for hospital.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "OM dated 17.10.2016",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM on 90% medical advance",
+      "url": "https://www.nacin.gov.in/resources/file/e-books/advances/20161017.pdf",
+      "date": "2016-10-17"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Medical advance OM, GConnect",
+      "url": "https://www.gconnect.in/?p=13976",
+      "date": "2016-10-17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-medpar",
+   "topicId": "travel",
+   "pattern": "condition",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Whom can a woman employee include in her family for medical benefits under the CS(MA) Rules?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both her parents and her parents-in-law",
+     "correct": false,
+     "belongsTo": "More than the option",
+     "lesson": "The rule gives a choice between the two sets.",
+     "ref": "CS(MA) Rules"
+    },
+    {
+     "id": "b",
+     "text": "Either her parents or her parents-in-law",
+     "correct": true,
+     "belongsTo": "Option",
+     "lesson": "She can change this choice only once in her service. They must be dependent on her.",
+     "ref": "CS(MA) Rules"
+    },
+    {
+     "id": "c",
+     "text": "Only her parents-in-law after marriage",
+     "correct": false,
+     "belongsTo": "Common wrong belief",
+     "lesson": "Marriage does not take away the right to choose her own parents.",
+     "ref": "CS(MA) Rules"
+    },
+    {
+     "id": "d",
+     "text": "Neither, once she is married",
+     "correct": false,
+     "belongsTo": "Wrong",
+     "lesson": "She keeps the option after marriage also.",
+     "ref": "CS(MA) Rules"
+    }
+   ],
+   "memoryTip": "Either or, and one change.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CS(MA) Rules 1944",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "Medical reimbursement guidelines, Central Sanskrit University",
+      "url": "https://sanskrit.nic.in/uploads/2026_01_06_Medical/guidelines_instructions.pdf",
+      "date": "2026-01-06"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Medical Attendance Rules notes",
+      "url": "https://www.scribd.com/document/938878218/MA-RULES"
+     }
+    ]
+   }
   }
  ]
 }

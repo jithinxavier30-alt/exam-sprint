@@ -1,0 +1,106 @@
+{
+ "topicId": "rti",
+ "title": "A citizen asks: RTI and grievances",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "rti-n-start",
+  "title": "A citizen wants to know something",
+  "key": "Any citizen, ₹10",
+  "teach": "No reason has to be given. The person writes to the Public Information Officer and pays a small fee.",
+  "ref": "RTI Act, section 6",
+  "q": [
+   "rti-fee"
+  ],
+  "children": [
+   {
+    "id": "rti-n-time",
+    "title": "Time to reply",
+    "key": "30 days, 48 hours",
+    "teach": "30 days in ordinary cases. 48 hours if it is about life or liberty. A few more days in special cases.",
+    "ref": "RTI Act, section 7(1)",
+    "q": [
+     "rti7-time"
+    ],
+    "children": [
+     {
+      "id": "rti-n-transfer",
+      "title": "Transfer",
+      "key": "5 days",
+      "teach": "The office must not send it back. It must pass it to the right office in five days.",
+      "ref": "RTI Act, section 6(3)",
+      "q": [
+       "rti-transfer"
+      ],
+      "children": [],
+      "why": "What if the paper came to the wrong office?"
+     }
+    ],
+    "why": "The clock now starts for the officer."
+   },
+   {
+    "id": "rti-n-no",
+    "title": "What can be refused",
+    "key": "Sections 8 and 24",
+    "teach": "Yes, for things like national security or personal information. But if public interest is greater, it can still be given.",
+    "ref": "RTI Act, sections 8 and 24",
+    "q": [
+     "rti-dpdp",
+     "rti-sec24"
+    ],
+    "children": [
+     {
+      "id": "rti-n-first",
+      "title": "First appeal",
+      "key": "30 days",
+      "teach": "He goes to a senior officer in the same office.",
+      "ref": "RTI Act, section 19(1)",
+      "q": [
+       "rti-first"
+      ],
+      "children": [
+       {
+        "id": "rti-n-second",
+        "title": "Second appeal",
+        "key": "90 days",
+        "teach": "He goes outside the office, to the Information Commission.",
+        "ref": "RTI Act, section 19(3)",
+        "q": [
+         "rti-second"
+        ],
+        "children": [
+         {
+          "id": "rti-n-pen",
+          "title": "Penalty",
+          "key": "₹250 a day, up to ₹25,000",
+          "teach": "The officer pays it personally.",
+          "ref": "RTI Act, section 20",
+          "q": [
+           "rti-pen"
+          ],
+          "children": [],
+          "why": "The Commission finds that the officer was at fault."
+         }
+        ],
+        "why": "Still not happy."
+       }
+      ],
+      "why": "The citizen is not happy with the answer."
+     }
+    ],
+    "why": "Can the officer say no?"
+   },
+   {
+    "id": "rti-n-griev",
+    "title": "CPGRAMS",
+    "key": "21 days",
+    "teach": "That is a grievance. It goes to the CPGRAMS portal and should be settled in 21 days.",
+    "ref": "DARPG OM dated 23.08.2024",
+    "q": [
+     "rti-cpg"
+    ],
+    "children": [],
+    "why": "What if the citizen wants a problem solved, not information?"
+   }
+  ]
+ }
+}
