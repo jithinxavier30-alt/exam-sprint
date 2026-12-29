@@ -1,0 +1,128 @@
+{
+ "topicId": "travel",
+ "title": "The office pays when you move: tour, transfer and school",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "travel-n-start",
+  "title": "The office pays when you move",
+  "key": "Who, how much, by when",
+  "teach": "You may move for work, or go on transfer. Or your child may move to a new class. Each has its own rule, but the pattern is the same: who can claim, how much, and by when.",
+  "ref": "TA, joining time and CEA rules",
+  "q": [],
+  "children": [
+   {
+    "id": "travel-n-tour",
+    "title": "Travelling allowance on tour",
+    "key": "Claim in 60 days",
+    "teach": "Fare, stay and food are paid as per the pay level. The claim must reach the office within 60 days of the journey.",
+    "ref": "GFR 2017, Rule 290",
+    "q": [
+     "travel-taclaim"
+    ],
+    "children": [],
+    "why": "First, you go out for office work and come back."
+   },
+   {
+    "id": "travel-n-transfer",
+    "title": "Shifting the house",
+    "key": "80% of basic pay",
+    "teach": "A lump sum is given for packing and shifting, along with fares and the cost of moving goods.",
+    "ref": "TA on transfer, OM dated 13.07.2017",
+    "q": [
+     "travel-ctg"
+    ],
+    "children": [
+     {
+      "id": "travel-n-jt",
+      "title": "Joining time",
+      "key": "10, 12, 15 days",
+      "teach": "Up to 1,000 km 10 days, above 1,000 km 12 days, above 2,000 km 15 days. In the same station it is one day at the most.",
+      "ref": "CCS (Joining Time) Rules 1979",
+      "q": [
+       "travel-jt1000",
+       "travel-jt2000"
+      ],
+      "children": [
+       {
+        "id": "travel-n-jtstart",
+        "title": "Forenoon or afternoon",
+        "key": "Handing over of charge",
+        "teach": "If charge is given in the forenoon, count from the same day. If in the afternoon, count from the next day.",
+        "ref": "CCS (Joining Time) Rules 1979",
+        "q": [
+         "travel-jtstart"
+        ],
+        "children": [],
+        "why": "From which day do you count?"
+       },
+       {
+        "id": "travel-n-jtown",
+        "title": "Own request",
+        "key": "No joining time",
+        "teach": "The office does not give joining time. Leave can cover the days.",
+        "ref": "CCS (Joining Time) Rules 1979",
+        "q": [
+         "travel-jtown"
+        ],
+        "children": [],
+        "why": "What if you asked for the transfer yourself?"
+       }
+      ],
+      "why": "You also need days to pack and travel."
+     },
+     {
+      "id": "travel-n-retire",
+      "title": "Journey on retirement",
+      "key": "Claim in 180 days",
+      "teach": "Retired people get more time, so the claim limit is 180 days.",
+      "ref": "OM dated 15.06.2021",
+      "q": [
+       "travel-taretire"
+      ],
+      "children": [],
+      "why": "The last move is after retirement."
+     }
+    ],
+    "why": "Now you go and do not come back. It is a transfer."
+   },
+   {
+    "id": "travel-n-cea",
+    "title": "Children Education Allowance",
+    "key": "₹2,812.50 a month",
+    "teach": "It is a fixed amount for each of the two eldest children. For a Divyang child it is double.",
+    "ref": "OM dated 25.04.2024",
+    "q": [
+     "travel-cea",
+     "travel-ceachild"
+    ],
+    "children": [
+     {
+      "id": "travel-n-hostel",
+      "title": "Hostel subsidy",
+      "key": "50 km, up to ₹8,437.50",
+      "teach": "The school must be at least 50 km away. The actual cost is paid, up to ₹8,437.50 a month. This was made clear on 30 June 2026.",
+      "ref": "DoPT corrigendum dated 30.06.2026",
+      "q": [
+       "travel-hostel"
+      ],
+      "children": [],
+      "why": "What if the child lives in a hostel?"
+     },
+     {
+      "id": "travel-n-fail",
+      "title": "Results do not matter",
+      "key": "Same class again",
+      "teach": "The allowance is still paid in the same school. It is not linked to marks.",
+      "ref": "DoPT instructions on CEA",
+      "q": [
+       "travel-fail"
+      ],
+      "children": [],
+      "why": "And if the child fails?"
+     }
+    ],
+    "why": "Last, the child's school."
+   }
+  ]
+ }
+}

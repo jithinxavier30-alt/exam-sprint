@@ -40,12 +40,15 @@ test('two devices', () => {
   assert.equal(mergeState({ ...local, updatedAt: 1 }, cloud).papers.length, 1);
 });
 
-import { TREES, nodesOf, questionsUnder } from '../src/lib/tree.js';
+import { TREES, nodesOf, questionsUnder, nextNode, treeOfNode } from '../src/lib/tree.js';
 const counted = read('papers.json'), set1 = JSON.parse(fs.readFileSync(new URL('../public/bank/purchase-1.json', import.meta.url))).questions;
-test('tree points only to real questions, and covers all purchase questions', () => {
-  const ids = new Set([...bank, ...set1].filter(q => q.topicId === 'purchase').map(q => q.id));
-  TREES.forEach(t => { const u = questionsUnder(t.root), n = nodesOf(t).map(x => x.id); u.forEach(id => assert.ok(ids.has(id), id)); assert.equal(new Set(u).size, ids.size); assert.equal(new Set(n).size, n.length); });
+const files = JSON.parse(fs.readFileSync(new URL('../public/bank/index.json', import.meta.url))).files, sets = files.flatMap(f => JSON.parse(fs.readFileSync(new URL('../public/bank/' + f, import.meta.url))).questions);
+test('each tree points only to its own questions, and covers all of them', () => {
+  const all = [...bank, ...sets], seen = [];
+  TREES.forEach(t => { const ids = new Set(all.filter(q => q.topicId === t.topicId).map(q => q.id)), u = questionsUnder(t.root), n = nodesOf(t).map(x => x.id); u.forEach(id => assert.ok(ids.has(id), id)); assert.equal(new Set(u).size, ids.size, t.topicId); assert.equal(u.length, ids.size, 'repeat in ' + t.topicId); seen.push(...n); });
+  assert.equal(new Set(seen).size, seen.length); assert.equal(new Set(all.map(q => q.id)).size, all.length);
 });
+test('the next step is the first one not learned', () => { const t = TREES[1], a = nodesOf(t); assert.equal(nextNode(t, {}), a[0].id); assert.equal(nextNode(t, { [a[0].id]: 1 }), a[1].id); assert.equal(treeOfNode(a[3].id), t); });
 test('plan with real counts', () => {
   const r = weights(topics, counted.papers).list; console.log(r.map(t => t.id + ' ' + t.weight.toFixed(1)).join(', '));
   const p = makePlan(set, r, [], 'purchase'); console.log(p.map(d => d.day + ' ' + d.date + ' ' + d.blocks.map(b => b.topicId + ':' + b.hours.toFixed(1)).join(' ')).join('\n'));

@@ -1,0 +1,1683 @@
+{
+ "questions": [
+  {
+   "id": "leave-right",
+   "topicId": "leave",
+   "pattern": "principle",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which statement about leave is correct under Rule 7 of the CCS (Leave) Rules?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It cannot be refused once it is at credit",
+     "correct": false,
+     "belongsTo": "Common wrong belief",
+     "lesson": "Leave at credit only shows how much can be sanctioned. The office can still say no in public interest.",
+     "ref": "Rule 7"
+    },
+    {
+     "id": "b",
+     "text": "It cannot be claimed as a matter of right",
+     "correct": true,
+     "belongsTo": "Rule 7(1)",
+     "lesson": "Leave may be refused, cut short or cancelled when public service needs it.",
+     "ref": "Rule 7(1)"
+    },
+    {
+     "id": "c",
+     "text": "It must be encashed every year if not used",
+     "correct": false,
+     "belongsTo": "Encashment",
+     "lesson": "Encashment comes mainly at retirement, and in small parts with LTC. There is no yearly encashment.",
+     "ref": "Encashment rules"
+    },
+    {
+     "id": "d",
+     "text": "It lapses fully at the end of the year",
+     "correct": false,
+     "belongsTo": "Casual leave",
+     "lesson": "Lapsing at the year end is a feature of casual leave. Earned leave is carried forward.",
+     "ref": "Casual leave instructions"
+    }
+   ],
+   "memoryTip": "Leave is a request, not a right.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 7(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-elcredit",
+   "topicId": "leave",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How many days of earned leave are credited on 1 January to a non-vacation employee?",
+   "options": [
+    {
+     "id": "a",
+     "text": "15 days",
+     "correct": true,
+     "belongsTo": "Half-yearly EL credit",
+     "lesson": "15 days on 1 January and 15 on 1 July make 30 in a year. The credit is given in advance.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Yearly total of EL",
+     "lesson": "30 is the total for the year, not one credit.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "c",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Half-yearly half pay leave",
+     "lesson": "10 days is the credit of half pay leave on the same date.",
+     "ref": "Rule 29"
+    },
+    {
+     "id": "d",
+     "text": "5 days",
+     "correct": false,
+     "belongsTo": "Vacation staff",
+     "lesson": "Staff who get vacation, such as teachers, get only 5 days of EL on each date.",
+     "ref": "Rule 28"
+    }
+   ],
+   "memoryTip": "EL 15 + 15, HPL 10 + 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 26",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-elrate",
+   "topicId": "leave",
+   "pattern": "number",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For an employee who joins in the middle of a half-year, at what rate is earned leave credited for each completed month?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5/3 days",
+     "correct": false,
+     "belongsTo": "Half pay leave for each month",
+     "lesson": "10 days for six months is 5/3 days for one month. That is half pay leave.",
+     "ref": "Rule 29"
+    },
+    {
+     "id": "b",
+     "text": "5/6 day",
+     "correct": false,
+     "belongsTo": "EL for vacation staff",
+     "lesson": "Vacation staff get 5 days in six months, so 5/6 day for one month.",
+     "ref": "Rule 28"
+    },
+    {
+     "id": "c",
+     "text": "1/10 of the days",
+     "correct": false,
+     "belongsTo": "Cut in EL",
+     "lesson": "One-tenth is the cut made in EL for days of extraordinary leave.",
+     "ref": "Rule 27"
+    },
+    {
+     "id": "d",
+     "text": "2½ days",
+     "correct": true,
+     "belongsTo": "EL for each month",
+     "lesson": "15 days for six months is the same as 2½ days for one month.",
+     "ref": "Rule 26"
+    }
+   ],
+   "memoryTip": "15 divided by 6 = 2½.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 26",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-elmax",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the most earned leave that can be carried forward in the leave account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "EL at one time",
+     "lesson": "180 days is the most EL that is ordinarily granted in one go.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "b",
+     "text": "360 days",
+     "correct": false,
+     "belongsTo": "Leave not due",
+     "lesson": "360 days is the total leave not due in the whole service.",
+     "ref": "Rule 31"
+    },
+    {
+     "id": "c",
+     "text": "300 days",
+     "correct": true,
+     "belongsTo": "Ceiling on EL",
+     "lesson": "The next 15 days are shown separately as 300 + 15 until they are used in that half-year.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "d",
+     "text": "730 days",
+     "correct": false,
+     "belongsTo": "Child care leave",
+     "lesson": "730 days is the total child care leave in the whole service.",
+     "ref": "Rule 43-C"
+    }
+   ],
+   "memoryTip": "Store 300, take 180.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 26",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-elonce",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the most earned leave that can ordinarily be granted at one time?",
+   "options": [
+    {
+     "id": "a",
+     "text": "300 days",
+     "correct": false,
+     "belongsTo": "EL in the account",
+     "lesson": "300 days is the ceiling of the balance, not of one sanction.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "b",
+     "text": "180 days",
+     "correct": true,
+     "belongsTo": "EL at one time",
+     "lesson": "Group A and B officers can get more in special cases, when the extra part is spent outside India.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "c",
+     "text": "90 days",
+     "correct": false,
+     "belongsTo": "Commuted leave for study",
+     "lesson": "90 days is the limit for commuted leave without medical certificate for an approved course.",
+     "ref": "Rule 30"
+    },
+    {
+     "id": "d",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "EL encashed with LTC",
+     "lesson": "60 days is the total EL that can be encashed with LTC in the whole service.",
+     "ref": "Rule 38-A"
+    }
+   ],
+   "memoryTip": "Six months at a stretch.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 26",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-commdebit",
+   "topicId": "leave",
+   "pattern": "calculation",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An employee takes 10 days of commuted leave. How many days are cut from the half pay leave account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "20 days",
+     "correct": true,
+     "belongsTo": "Commuted leave",
+     "lesson": "Two half-pay days are joined to make one full-pay day. So the account loses double.",
+     "ref": "Rule 30"
+    },
+    {
+     "id": "b",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Plain half pay leave",
+     "lesson": "10 days would be cut if he had taken ordinary half pay leave.",
+     "ref": "Rule 29"
+    },
+    {
+     "id": "c",
+     "text": "5 days",
+     "correct": false,
+     "belongsTo": "Reverse of the rule",
+     "lesson": "The debit is double, not half. Full pay costs more leave.",
+     "ref": "Rule 30"
+    },
+    {
+     "id": "d",
+     "text": "No days",
+     "correct": false,
+     "belongsTo": "Maternity and paternity leave",
+     "lesson": "Special kinds of leave like maternity leave are not cut from any account.",
+     "ref": "Rule 43"
+    }
+   ],
+   "memoryTip": "Full pay today, double cut from HPL.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 30",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-commstudy",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How much commuted leave can be granted in the whole service without a medical certificate for an approved course of study?",
+   "options": [
+    {
+     "id": "a",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "The debit, not the leave",
+     "lesson": "180 is the half pay leave that gets used up to give 90 days of commuted leave.",
+     "ref": "Rule 30"
+    },
+    {
+     "id": "b",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "Along with maternity leave",
+     "lesson": "Up to 60 days of commuted leave can follow maternity leave without a medical certificate.",
+     "ref": "Rule 43"
+    },
+    {
+     "id": "c",
+     "text": "360 days",
+     "correct": false,
+     "belongsTo": "Leave not due",
+     "lesson": "360 days is the ceiling for leave not due.",
+     "ref": "Rule 31"
+    },
+    {
+     "id": "d",
+     "text": "90 days",
+     "correct": true,
+     "belongsTo": "Commuted leave for study",
+     "lesson": "It uses up 180 days of half pay leave. The course must be in public interest.",
+     "ref": "Rule 30"
+    }
+   ],
+   "memoryTip": "90 taken = 180 cut.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 30",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-lnd",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the maximum leave not due in the entire service?",
+   "options": [
+    {
+     "id": "a",
+     "text": "300 days",
+     "correct": false,
+     "belongsTo": "EL ceiling",
+     "lesson": "300 days is the ceiling of earned leave in the account.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "b",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "EL at one time",
+     "lesson": "180 days is the usual ceiling for EL in one sanction.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "c",
+     "text": "360 days",
+     "correct": true,
+     "belongsTo": "Leave not due",
+     "lesson": "It is like a loan of half pay leave. The employee earns it back later by working.",
+     "ref": "Rule 31"
+    },
+    {
+     "id": "d",
+     "text": "730 days",
+     "correct": false,
+     "belongsTo": "Child care leave",
+     "lesson": "730 days is the total for child care leave.",
+     "ref": "Rule 43-C"
+    }
+   ],
+   "memoryTip": "Leave not due = leave on loan, 360.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 31",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-fiveyr",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For how long can a government servant ordinarily be on continuous leave of any kind?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2 years",
+     "correct": false,
+     "belongsTo": "Child care leave or study leave",
+     "lesson": "About two years is the total of child care leave, and also of study leave, in the whole service.",
+     "ref": "Rules 43-C and 51"
+    },
+    {
+     "id": "b",
+     "text": "5 years",
+     "correct": true,
+     "belongsTo": "Rule 12",
+     "lesson": "Beyond five years, special approval is needed. Otherwise it can be treated as resignation.",
+     "ref": "Rule 12"
+    },
+    {
+     "id": "c",
+     "text": "28 months",
+     "correct": false,
+     "belongsTo": "Study leave joined with other leave",
+     "lesson": "28 months is the ordinary limit when study leave is joined with other leave.",
+     "ref": "Rule 54"
+    },
+    {
+     "id": "d",
+     "text": "7 years",
+     "correct": false,
+     "belongsTo": "Longest deputation",
+     "lesson": "Seven years is the outer limit for deputation with the Minister's approval.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "Five years away, and the job may go.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 12",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-mat",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How many days of maternity leave are given to a woman with fewer than two surviving children?",
+   "options": [
+    {
+     "id": "a",
+     "text": "180 days",
+     "correct": true,
+     "belongsTo": "Maternity leave",
+     "lesson": "It is on full pay and is not cut from the leave account.",
+     "ref": "Rule 43"
+    },
+    {
+     "id": "b",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Miscarriage",
+     "lesson": "45 days is the total in the whole service for miscarriage or abortion.",
+     "ref": "Rule 43"
+    },
+    {
+     "id": "c",
+     "text": "135 days",
+     "correct": false,
+     "belongsTo": "Older limit",
+     "lesson": "135 days was the limit before it was raised to 180 days in 2008.",
+     "ref": "Earlier Rule 43"
+    },
+    {
+     "id": "d",
+     "text": "15 days",
+     "correct": false,
+     "belongsTo": "Paternity leave",
+     "lesson": "15 days is given to the father.",
+     "ref": "Rule 43-A"
+    }
+   ],
+   "memoryTip": "Mother 180, father 15, miscarriage 45.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 43",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-pat",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How many days of paternity leave are given to a male employee with fewer than two surviving children?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "EL encashed on one LTC",
+     "lesson": "10 days of EL can be encashed each time LTC is used.",
+     "ref": "Rule 38-A"
+    },
+    {
+     "id": "b",
+     "text": "8 days",
+     "correct": false,
+     "belongsTo": "Casual leave",
+     "lesson": "8 days is the casual leave for a year.",
+     "ref": "Casual leave instructions"
+    },
+    {
+     "id": "c",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "EL of one year",
+     "lesson": "30 days is the EL earned in a whole year.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "d",
+     "text": "15 days",
+     "correct": true,
+     "belongsTo": "Paternity leave",
+     "lesson": "It can be used from 15 days before the birth up to six months after it.",
+     "ref": "Rule 43-A"
+    }
+   ],
+   "memoryTip": "15 days, within 6 months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 43-A",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-ccl",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the total child care leave in the entire service?",
+   "options": [
+    {
+     "id": "a",
+     "text": "365 days",
+     "correct": false,
+     "belongsTo": "Part on full leave salary",
+     "lesson": "The first 365 days are paid at 100%. That is only half of the total.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "b",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "Maternity leave",
+     "lesson": "180 days is maternity leave, or EL at one time.",
+     "ref": "Rule 43"
+    },
+    {
+     "id": "c",
+     "text": "730 days",
+     "correct": true,
+     "belongsTo": "Child care leave",
+     "lesson": "It is for the two eldest surviving children under 18. A disabled child has no age limit.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "d",
+     "text": "360 days",
+     "correct": false,
+     "belongsTo": "Leave not due",
+     "lesson": "360 days is leave not due.",
+     "ref": "Rule 31"
+    }
+   ],
+   "memoryTip": "365 + 365 = 730.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 43-C",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-cclpay",
+   "topicId": "leave",
+   "pattern": "calculation",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "At what rate is leave salary paid for the second 365 days of child care leave?",
+   "options": [
+    {
+     "id": "a",
+     "text": "100%",
+     "correct": false,
+     "belongsTo": "First half of CCL",
+     "lesson": "Full leave salary is only for the first 365 days.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "b",
+     "text": "80%",
+     "correct": true,
+     "belongsTo": "Second half of CCL",
+     "lesson": "The first 365 days are at 100%. After that it comes down to 80%.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "c",
+     "text": "50%",
+     "correct": false,
+     "belongsTo": "Half pay leave",
+     "lesson": "Half is the leave salary for half pay leave and leave not due.",
+     "ref": "Rule 40"
+    },
+    {
+     "id": "d",
+     "text": "Nil",
+     "correct": false,
+     "belongsTo": "Extraordinary leave",
+     "lesson": "No leave salary is paid during extraordinary leave.",
+     "ref": "Rule 40"
+    }
+   ],
+   "memoryTip": "100 first, 80 next.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 43-C",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     },
+     {
+      "role": "original",
+      "ref": "DoPT note on the amended Leave Rules",
+      "url": "https://dopt.gov.in/sites/default/files/CCSAMENDMENTRULES.PDF",
+      "date": "2018-12-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-cclspell",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In how many spells can child care leave ordinarily be taken in a calendar year by an employee who is not a single parent?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3",
+     "correct": true,
+     "belongsTo": "Ordinary limit",
+     "lesson": "Each spell must be at least five days.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "b",
+     "text": "5",
+     "correct": false,
+     "belongsTo": "Smallest spell in days",
+     "lesson": "Five is the minimum number of days in one spell, not the number of spells.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "c",
+     "text": "6",
+     "correct": false,
+     "belongsTo": "Single woman employee",
+     "lesson": "A single woman employee can take it in up to six spells in a year.",
+     "ref": "Rule 43-C"
+    },
+    {
+     "id": "d",
+     "text": "2",
+     "correct": false,
+     "belongsTo": "Number of children",
+     "lesson": "Two is the number of eldest surviving children for whom the leave is given.",
+     "ref": "Rule 43-C"
+    }
+   ],
+   "memoryTip": "3 spells, 5 days each at least.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 43-C",
+    "order": "OM A-24011/5/2024-Estt.(Leave) dated 29.07.2024",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Child care leave orders, a recap",
+      "url": "https://www.gconnect.in/ask-gc/child-care-leave-orders.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-study",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the maximum study leave ordinarily allowed in the entire service?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12 months",
+     "correct": false,
+     "belongsTo": "At one time",
+     "lesson": "12 months is the ordinary limit for one spell.",
+     "ref": "Rule 51"
+    },
+    {
+     "id": "b",
+     "text": "28 months",
+     "correct": false,
+     "belongsTo": "Joined with other leave",
+     "lesson": "28 months is the limit when study leave is joined with other leave, other than extraordinary leave.",
+     "ref": "Rule 54"
+    },
+    {
+     "id": "c",
+     "text": "36 months",
+     "correct": false,
+     "belongsTo": "Certain medical officers",
+     "lesson": "36 months is for Central Health Service officers doing post-graduate study.",
+     "ref": "Rule 51"
+    },
+    {
+     "id": "d",
+     "text": "24 months",
+     "correct": true,
+     "belongsTo": "Whole service",
+     "lesson": "It is not cut from the leave account. The course must be useful to the work.",
+     "ref": "Rule 51"
+    }
+   ],
+   "memoryTip": "12 at a time, 24 in all.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 51",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Leave Rules notes, Tripura training institute",
+      "url": "https://panchayat.tripura.gov.in/sites/default/files/2024-09/Leave%20Rules.pdf",
+      "date": "2024-09-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-cl",
+   "topicId": "leave",
+   "pattern": "number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How many days of casual leave does a Central Government employee get in a calendar year?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12 days",
+     "correct": false,
+     "belongsTo": "Employees with disability",
+     "lesson": "A differently abled employee gets 12 days in all.",
+     "ref": "Casual leave instructions"
+    },
+    {
+     "id": "b",
+     "text": "2 days",
+     "correct": false,
+     "belongsTo": "Restricted holidays",
+     "lesson": "Two restricted holidays can be taken in a year.",
+     "ref": "Holiday instructions"
+    },
+    {
+     "id": "c",
+     "text": "8 days",
+     "correct": true,
+     "belongsTo": "Casual leave",
+     "lesson": "It cannot be saved for the next year and cannot be joined with joining time.",
+     "ref": "Casual leave instructions"
+    },
+    {
+     "id": "d",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Half pay leave credit",
+     "lesson": "10 days is the half pay leave credited every six months.",
+     "ref": "Rule 29"
+    }
+   ],
+   "memoryTip": "8 casual, 2 restricted.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Instructions on casual leave",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-encash",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Up to how many days of earned leave can be encashed on retirement?",
+   "options": [
+    {
+     "id": "a",
+     "text": "150 days",
+     "correct": false,
+     "belongsTo": "On resignation",
+     "lesson": "On resignation only half of the EL at credit is encashed, up to 150 days.",
+     "ref": "Rule 39"
+    },
+    {
+     "id": "b",
+     "text": "300 days",
+     "correct": true,
+     "belongsTo": "Encashment on retirement",
+     "lesson": "If EL is short of 300, half pay leave can fill the gap, but the total still stops at 300.",
+     "ref": "Rule 39"
+    },
+    {
+     "id": "c",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "With LTC",
+     "lesson": "60 days is the total that can be encashed with LTC in the whole service.",
+     "ref": "Rule 38-A"
+    },
+    {
+     "id": "d",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "EL at one time",
+     "lesson": "180 days is about taking leave, not about encashing it.",
+     "ref": "Rule 26"
+    }
+   ],
+   "memoryTip": "Retire 300, resign 150, LTC 60.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 39",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-susp",
+   "topicId": "leave",
+   "pattern": "principle",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An employee under suspension applies for earned leave. What is the rule?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leave cannot be granted during suspension",
+     "correct": true,
+     "belongsTo": "Rule 55",
+     "lesson": "Leave is time off from duty. A suspended person is not on duty, so there is nothing to take leave from.",
+     "ref": "Rule 55"
+    },
+    {
+     "id": "b",
+     "text": "Leave can be granted up to 180 days",
+     "correct": false,
+     "belongsTo": "Ordinary limit of EL",
+     "lesson": "180 days is for a person on duty.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "c",
+     "text": "Only half pay leave can be granted",
+     "correct": false,
+     "belongsTo": "Way of working out the allowance",
+     "lesson": "Half pay is used only to work out the subsistence allowance. The person is not on half pay leave.",
+     "ref": "FR 53"
+    },
+    {
+     "id": "d",
+     "text": "Leave can be granted after three months",
+     "correct": false,
+     "belongsTo": "Review of the allowance",
+     "lesson": "After three months the amount of the allowance is reviewed. The ban on leave stays.",
+     "ref": "FR 53"
+    }
+   ],
+   "memoryTip": "No duty, so no leave.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 55",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on CCS (Leave) Rules",
+      "url": "https://www.staffnews.in/2026/11/ccs-leave-rules-1972-important-faqs.html",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-ltcsvc",
+   "topicId": "leave",
+   "pattern": "condition",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How much continuous service is needed before an employee can use LTC?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Two years",
+     "correct": false,
+     "belongsTo": "Length of a home town block",
+     "lesson": "Two years is the block for one home town journey.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "b",
+     "text": "Four years",
+     "correct": false,
+     "belongsTo": "Length of the main block",
+     "lesson": "Four years is the block for one journey to any place in India.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "c",
+     "text": "Six months",
+     "correct": false,
+     "belongsTo": "Service before the first increment",
+     "lesson": "Six months is linked to the first increment after a promotion.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    },
+    {
+     "id": "d",
+     "text": "One year",
+     "correct": true,
+     "belongsTo": "Condition for LTC",
+     "lesson": "It is counted on the date of the journey. After that, home town and any place in India trips open up.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "1 to start, 2 for home, 4 for India.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (LTC) Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/TPN%20murthy%20%20LTC%20Rules%201988%20(1).pdf",
+      "date": "2025-11-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC guidelines, SVNIT",
+      "url": "https://www.svnit.ac.in/Data/forms/Guidelines_LTC.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-block",
+   "topicId": "leave",
+   "pattern": "latest",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which is the present four-year LTC block, as of December 2026?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2022-2025",
+     "correct": false,
+     "belongsTo": "Last block",
+     "lesson": "This block has ended. An unused journey from it can still be used in 2026.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "b",
+     "text": "2018-2021",
+     "correct": false,
+     "belongsTo": "Block before that",
+     "lesson": "This is an older block.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "c",
+     "text": "2026-2029",
+     "correct": true,
+     "belongsTo": "Present block",
+     "lesson": "It began on 1 January 2026. It is split into 2026-27 and 2028-29.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "d",
+     "text": "2024-2027",
+     "correct": false,
+     "belongsTo": "Not a block",
+     "lesson": "Blocks run in fixed groups of four years. 2024-25 was only the second half of the last block.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "Next block = last block plus 4.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, block years",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "LTC block years FAQ",
+      "url": "https://www.staffnews.in/2025/07/block-year-under-ccs-ltc-rules.html",
+      "date": "2025-07-01"
+     },
+     {
+      "role": "consolidated",
+      "ref": "CCS (LTC) Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/TPN%20murthy%20%20LTC%20Rules%201988%20(1).pdf",
+      "date": "2025-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-carry",
+   "topicId": "leave",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An employee did not use LTC in the 2022-25 block. Until when can it be used?",
+   "options": [
+    {
+     "id": "a",
+     "text": "31 December 2025",
+     "correct": false,
+     "belongsTo": "End of the block itself",
+     "lesson": "The block ended here, but the rule gives one more year.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "b",
+     "text": "31 December 2026",
+     "correct": true,
+     "belongsTo": "First year of the next block",
+     "lesson": "One extra year is given automatically. After that the unused LTC is lost.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "c",
+     "text": "31 December 2027",
+     "correct": false,
+     "belongsTo": "End of the first sub-block",
+     "lesson": "This is when the 2026-27 half of the present block ends.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "d",
+     "text": "31 December 2029",
+     "correct": false,
+     "belongsTo": "End of the present block",
+     "lesson": "Unused LTC is not carried for the full next block.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "One year of grace, no more.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, extension of block",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "LTC block years FAQ",
+      "url": "https://www.staffnews.in/2025/07/block-year-under-ccs-ltc-rules.html",
+      "date": "2025-07-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC carry forward, last date in 2026",
+      "url": "https://govtserviceinfo.com/?p=7265",
+      "date": "2026-11-27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-fresh",
+   "topicId": "leave",
+   "pattern": "number",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In the first four-year block, how many home town LTC journeys can a fresh recruit take before the any-place-in-India journey?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3",
+     "correct": true,
+     "belongsTo": "Fresh recruits",
+     "lesson": "Three home town trips, then one trip to any place in India. This works for the first two blocks, that is eight years.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "b",
+     "text": "1",
+     "correct": false,
+     "belongsTo": "Ordinary employee in a two-year block",
+     "lesson": "An ordinary employee gets one home town journey in a two-year block.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "c",
+     "text": "2",
+     "correct": false,
+     "belongsTo": "Number of such blocks",
+     "lesson": "Two is the number of four-year blocks for which this special rule works.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "d",
+     "text": "4",
+     "correct": false,
+     "belongsTo": "All journeys in the block",
+     "lesson": "Four is the total: three to home town and one to any place in India.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "Home, home, home, India.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, fresh recruits",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (LTC) Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/TPN%20murthy%20%20LTC%20Rules%201988%20(1).pdf",
+      "date": "2025-11-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC guidelines, SVNIT",
+      "url": "https://www.svnit.ac.in/Data/forms/Guidelines_LTC.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-adv",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How much of the estimated fare can be given as LTC advance?",
+   "options": [
+    {
+     "id": "a",
+     "text": "80%",
+     "correct": false,
+     "belongsTo": "Composite transfer grant",
+     "lesson": "80% of the last month's basic pay is the composite transfer grant.",
+     "ref": "TA on transfer"
+    },
+    {
+     "id": "b",
+     "text": "100%",
+     "correct": false,
+     "belongsTo": "Not allowed",
+     "lesson": "Some part is always held back until the claim comes with proof.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "c",
+     "text": "50%",
+     "correct": false,
+     "belongsTo": "Refund of half",
+     "lesson": "Half of the advance is refunded when the family's absence will cross the limit and the return trip is delayed.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "d",
+     "text": "90%",
+     "correct": true,
+     "belongsTo": "LTC advance",
+     "lesson": "The remaining part is paid after the claim is settled.",
+     "ref": "CCS (LTC) Rules"
+    }
+   ],
+   "memoryTip": "Advance 90, settle the last 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, advance",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (LTC) Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/TPN%20murthy%20%20LTC%20Rules%201988%20(1).pdf",
+      "date": "2025-11-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC advance form, CAG office",
+      "url": "https://cag.gov.in/uploads/media/LTC-Forms-20200902161614.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-ticket",
+   "topicId": "leave",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "After drawing LTC advance, within how many days must copies of the tickets be produced?",
+   "options": [
+    {
+     "id": "a",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Joining time extension",
+     "lesson": "30 days is up to where a Head of Department can extend joining time.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Refund for a late claim",
+     "lesson": "45 days is the time to refund the full advance when a late claim is to be admitted.",
+     "ref": "DoPT OM on LTC claims"
+    },
+    {
+     "id": "c",
+     "text": "10 days",
+     "correct": true,
+     "belongsTo": "Proof of booking",
+     "lesson": "This shows that the money was really used to book the journey.",
+     "ref": "DoPT OM on LTC claims"
+    },
+    {
+     "id": "d",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "TA claim",
+     "lesson": "60 days is the limit for a tour or transfer TA claim.",
+     "ref": "GFR 2017, Rule 290"
+    }
+   ],
+   "memoryTip": "Advance in hand, tickets in 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM dated 01.04.2015",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on LTC claims",
+      "url": "https://www.referencer.in/LTC_Rules/Files_Original/20150401-31011_3_2015-Estt.A-IV.pdf",
+      "date": "2015-04-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC guidelines, NIT Sikkim",
+      "url": "https://nitsikkim.ac.in/documents/accounts/noticesAndCirculars/LTC%20Guidelines_NIT%20Sikkim.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-claimadv",
+   "topicId": "leave",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "LTC advance was drawn. Within what time of completing the return journey must the claim be given?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Three months",
+     "correct": false,
+     "belongsTo": "Claim without advance",
+     "lesson": "Three months is given when the employee has spent his own money.",
+     "ref": "CCS (LTC) Rules, Rule 14"
+    },
+    {
+     "id": "b",
+     "text": "One month",
+     "correct": true,
+     "belongsTo": "Claim with advance",
+     "lesson": "The Government's money is already with the employee, so the time is short.",
+     "ref": "CCS (LTC) Rules, Rule 15"
+    },
+    {
+     "id": "c",
+     "text": "Six months",
+     "correct": false,
+     "belongsTo": "Late claim, no advance",
+     "lesson": "Up to six months can be allowed by the Ministry in special cases when no advance was taken.",
+     "ref": "DoPT OM on LTC claims"
+    },
+    {
+     "id": "d",
+     "text": "Sixty days",
+     "correct": false,
+     "belongsTo": "TA claim",
+     "lesson": "Sixty days is for tour and transfer claims, not for LTC.",
+     "ref": "GFR 2017, Rule 290"
+    }
+   ],
+   "memoryTip": "Their money 1 month, your money 3 months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, Rules 14 and 15",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on LTC claims",
+      "url": "https://www.referencer.in/LTC_Rules/Files_Original/20150401-31011_3_2015-Estt.A-IV.pdf",
+      "date": "2015-04-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC guidelines, Central University of Tamil Nadu",
+      "url": "https://cutn.ac.in/wp-content/uploads/2019/12/LTC_Guidelines_06122019.pdf",
+      "date": "2019-12-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-claimno",
+   "topicId": "leave",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "No LTC advance was drawn. Within what time must the claim be given?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Three months",
+     "correct": true,
+     "belongsTo": "Claim without advance",
+     "lesson": "If it is late and not specially allowed, the claim is lost.",
+     "ref": "CCS (LTC) Rules, Rule 14"
+    },
+    {
+     "id": "b",
+     "text": "One month",
+     "correct": false,
+     "belongsTo": "Claim with advance",
+     "lesson": "One month is the limit when an advance was taken.",
+     "ref": "CCS (LTC) Rules, Rule 15"
+    },
+    {
+     "id": "c",
+     "text": "One year",
+     "correct": false,
+     "belongsTo": "Old TA limit",
+     "lesson": "One year was the time for TA claims before it was cut to sixty days.",
+     "ref": "Rule before 13.03.2018"
+    },
+    {
+     "id": "d",
+     "text": "Ten days",
+     "correct": false,
+     "belongsTo": "Ticket copies",
+     "lesson": "Ten days is for producing ticket copies after an advance.",
+     "ref": "DoPT OM on LTC claims"
+    }
+   ],
+   "memoryTip": "No advance, more patience: 3 months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (LTC) Rules, Rule 14",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "DoPT OM on LTC claims",
+      "url": "https://www.referencer.in/LTC_Rules/Files_Original/20150401-31011_3_2015-Estt.A-IV.pdf",
+      "date": "2015-04-01"
+     },
+     {
+      "role": "cross_check",
+      "ref": "LTC guidelines, Central University of Tamil Nadu",
+      "url": "https://cutn.ac.in/wp-content/uploads/2019/12/LTC_Guidelines_06122019.pdf",
+      "date": "2019-12-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-ltccash",
+   "topicId": "leave",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "How many days of earned leave can be encashed on one occasion of LTC?",
+   "options": [
+    {
+     "id": "a",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "Whole service",
+     "lesson": "60 days is the total for all LTC journeys put together.",
+     "ref": "Rule 38-A"
+    },
+    {
+     "id": "b",
+     "text": "15 days",
+     "correct": false,
+     "belongsTo": "EL credit",
+     "lesson": "15 days is the EL credited every half-year.",
+     "ref": "Rule 26"
+    },
+    {
+     "id": "c",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Balance to be kept",
+     "lesson": "At least 30 days of EL must be left after the encashment.",
+     "ref": "Rule 38-A"
+    },
+    {
+     "id": "d",
+     "text": "10 days",
+     "correct": true,
+     "belongsTo": "Each occasion",
+     "lesson": "The total in the whole service is 60 days. This is separate from the 300 days on retirement.",
+     "ref": "Rule 38-A"
+    }
+   ],
+   "memoryTip": "10 a time, 60 a lifetime.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Leave) Rules, Rule 38-A",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "CCS (LTC) Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/TPN%20murthy%20%20LTC%20Rules%201988%20(1).pdf",
+      "date": "2025-11-01"
+     },
+     {
+      "role": "consolidated",
+      "ref": "CCS (Leave) Rules notes, ISTM",
+      "url": "https://www.istm.gov.in/uploads/tenders/17037623701674040098Leave_Rules.pdf"
+     }
+    ]
+   }
+  }
+ ]
+}

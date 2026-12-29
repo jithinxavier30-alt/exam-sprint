@@ -1,0 +1,291 @@
+{
+ "topicId": "pay",
+ "title": "From joining to retirement: how pay works",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "pay-n-duty",
+  "title": "You join and pay begins",
+  "key": "FR 9, FR 17",
+  "teach": "Pay is the return for duty. Once you take charge, pay starts. Every rule below answers one question: is this person on duty, and at what pay?",
+  "ref": "FR 9 and FR 17",
+  "q": [],
+  "children": [
+   {
+    "id": "pay-n-absent",
+    "title": "No permission, no pay",
+    "key": "FR 17(1)",
+    "teach": "Absence without authority earns nothing. It is not leave and it is not duty.",
+    "ref": "Proviso to FR 17(1)",
+    "q": [
+     "pay-noauth"
+    ],
+    "children": [
+     {
+      "id": "pay-n-break",
+      "title": "Break in service",
+      "key": "FR 17-A",
+      "teach": "The absence cuts the service into two parts. This hurts LTC and eligibility for departmental examinations, unless the authority decides otherwise.",
+      "ref": "FR 17-A",
+      "q": [
+       "pay-17a"
+      ],
+      "children": [],
+      "why": "And if the person deserts the post?"
+     }
+    ],
+    "why": "What if a person simply does not come?"
+   },
+   {
+    "id": "pay-n-inc",
+    "title": "Annual increment",
+    "key": "1 January or 1 July",
+    "teach": "There are two dates, but each person gets one increment a year. The date depends on when the person joined or was promoted.",
+    "ref": "CCS (RP) Rules 2016, Rule 10",
+    "q": [
+     "pay-incdates"
+    ],
+    "children": [
+     {
+      "id": "pay-n-count",
+      "title": "What counts for increment",
+      "key": "FR 26",
+      "teach": "Duty, joining time and all paid leave count. Only extraordinary leave without a medical certificate does not count.",
+      "ref": "FR 26",
+      "q": [
+       "pay-noinc"
+      ],
+      "children": [],
+      "why": "Does every kind of absence count as service for this?"
+     },
+     {
+      "id": "pay-n-promo",
+      "title": "Pay on promotion",
+      "key": "Down one, then across",
+      "teach": "Give one increment in the old level. Then find the same figure in the new level. If it is not there, take the next higher cell.",
+      "ref": "FR 22(I)(a)(1)",
+      "q": [
+       "pay-fix"
+      ],
+      "children": [
+       {
+        "id": "pay-n-option",
+        "title": "Option on promotion",
+        "key": "One month",
+        "teach": "The person can choose to have the pay fixed from the promotion date or from the next increment date in the old post.",
+        "ref": "FR 22(I)(a)(1), OM dated 27.07.2017",
+        "q": [
+         "pay-opt"
+        ],
+        "children": [],
+        "why": "Sometimes waiting for the next increment gives more pay."
+       }
+      ],
+      "why": "Now the person moves to a higher post."
+     },
+     {
+      "id": "pay-n-adds",
+      "title": "Dearness Allowance",
+      "key": "63% from 1 July 2026",
+      "teach": "DA is a percentage of basic pay. It is raised from January and July. The 7th Pay Commission structure is still in use, because the 8th one is not implemented yet.",
+      "ref": "OM dated 29.10.2026",
+      "q": [
+       "pay-da"
+      ],
+      "children": [
+       {
+        "id": "pay-n-npa",
+        "title": "Non-Practising Allowance",
+        "key": "20%, ceiling ₹2,37,500",
+        "teach": "Doctors who cannot do private practice get 20% of basic pay. Basic pay plus this allowance cannot cross ₹2,37,500.",
+        "ref": "OM dated 07.07.2017",
+        "q": [
+         "pay-npa",
+         "pay-npacap"
+        ],
+        "children": [],
+        "why": "Some people get an extra for a special reason. First, doctors."
+       },
+       {
+        "id": "pay-n-hindi",
+        "title": "Personal pay for Hindi",
+        "key": "One increment, 12 months",
+        "teach": "Passing an examination under the Hindi Teaching Scheme can bring personal pay equal to one increment, for one year only.",
+        "ref": "Hindi Teaching Scheme",
+        "q": [
+         "pay-hindi"
+        ],
+        "children": [],
+        "why": "Next, people who learn Hindi."
+       }
+      ],
+      "why": "Basic pay is fixed. What is added to it?"
+     },
+     {
+      "id": "pay-n-cut",
+      "title": "NPS and UPS",
+      "key": "10 + 14, or 10 + 18.5",
+      "teach": "In NPS the employee gives 10% and the Government 14%. In UPS the Government gives 18.5% in all, and the pension is assured after enough service.",
+      "ref": "PFRDA",
+      "q": [
+       "pay-nps",
+       "pay-ups"
+      ],
+      "children": [],
+      "why": "And what is taken out of it for old age?"
+     }
+    ],
+    "why": "You are on duty all year. So the pay should grow."
+   },
+   {
+    "id": "pay-n-away",
+    "title": "Deputation and foreign service",
+    "key": "FR 9(7)",
+    "teach": "If the other office pays from its own money, it is called foreign service. The place does not matter. Who pays is what matters.",
+    "ref": "FR 9(7)",
+    "q": [
+     "pay-foreign"
+    ],
+    "children": [
+     {
+      "id": "pay-n-lien",
+      "title": "Lien",
+      "key": "FR 9(13)",
+      "teach": "Yes. Lien is the right to come back to your regular post.",
+      "ref": "FR 9(13)",
+      "q": [
+       "pay-lien"
+      ],
+      "children": [
+       {
+        "id": "pay-n-dda",
+        "title": "Deputation allowance",
+        "key": "5% or 10%",
+        "teach": "Same station 5%, other station 10%. The monthly caps were ₹4,500 and ₹9,000. They rose by 25% from 1 January 2024.",
+        "ref": "DoPT compendium on deputation",
+        "q": [
+         "pay-dda"
+        ],
+        "children": [
+         {
+          "id": "pay-n-tenure",
+          "title": "How long",
+          "key": "5, 6, 7 years",
+          "teach": "Five years ordinarily, the sixth with the Secretary's approval, the seventh with the Minister's.",
+          "ref": "DoPT compendium on deputation",
+          "q": [
+           "pay-tenure"
+          ],
+          "children": [
+           {
+            "id": "pay-n-overstay",
+            "title": "Overstay",
+            "key": "FR and DoPT orders",
+            "teach": "Those days do not count for pension, the increment gets delayed, and action can be taken.",
+            "ref": "DoPT compendium on deputation",
+            "q": [
+             "pay-over"
+            ],
+            "children": [],
+            "why": "What if the person does not come back in time?"
+           },
+           {
+            "id": "pay-n-cool",
+            "title": "Cooling-off",
+            "key": "3 years",
+            "teach": "Up to Joint Secretary level, three years must be spent in the parent office first.",
+            "ref": "DoPT compendium on deputation",
+            "q": [
+             "pay-cool"
+            ],
+            "children": [],
+            "why": "The person came back. Can he go again at once?"
+           }
+          ],
+          "why": "It is extra money, so it cannot go on for ever."
+         }
+        ],
+        "why": "You keep the right. Do you get something extra for going?"
+       }
+      ],
+      "why": "You left the chair. Is it still yours?"
+     }
+    ],
+    "why": "What if the office lends you to another office?"
+   },
+   {
+    "id": "pay-n-susp",
+    "title": "Suspension",
+    "key": "FR 53",
+    "teach": "A suspended person is not on duty, so there is no pay. But the family must live. So the rule gives a subsistence allowance.",
+    "ref": "FR 53",
+    "q": [
+     "pay-sub"
+    ],
+    "children": [
+     {
+      "id": "pay-n-review",
+      "title": "Review of the allowance",
+      "key": "Up or down by 50%",
+      "teach": "If the delay is not the employee's fault, it can go up by half of itself. If the employee caused the delay, it can come down by half.",
+      "ref": "FR 53(1)(ii)(a)",
+      "q": [
+       "pay-review"
+      ],
+      "children": [],
+      "why": "Three months pass and the case is not over."
+     },
+     {
+      "id": "pay-n-cert",
+      "title": "Non-employment certificate",
+      "key": "FR 53(2)",
+      "teach": "The employee certifies that he has no other job, business or profession. Without it, no payment.",
+      "ref": "FR 53(2)",
+      "q": [
+       "pay-cert"
+      ],
+      "children": [],
+      "why": "The allowance is for a person with no other income. How is that shown?"
+     }
+    ],
+    "why": "What if the office itself keeps you away from duty?"
+   },
+   {
+    "id": "pay-n-end",
+    "title": "Retirement",
+    "key": "Age 60, last day of the month",
+    "teach": "The person retires on the last day of the month in which he becomes 60. If born on the first of a month, it is the last day of the month before.",
+    "ref": "FR 56(a)",
+    "q": [
+     "pay-retire"
+    ],
+    "children": [
+     {
+      "id": "pay-n-dob",
+      "title": "Change of date of birth",
+      "key": "5 years",
+      "teach": "Only if the request is made within five years of joining, and a genuine mistake is proved.",
+      "ref": "FR 56, Note 6",
+      "q": [
+       "pay-dob"
+      ],
+      "children": [],
+      "why": "So the date of birth decides everything. Can it be changed?"
+     },
+     {
+      "id": "pay-n-early",
+      "title": "Retirement in public interest",
+      "key": "FR 56(j)",
+      "teach": "Yes, after a certain age. Three months' notice is given, or three months' pay in place of it.",
+      "ref": "FR 56(j)",
+      "q": [
+       "pay-56j"
+      ],
+      "children": [],
+      "why": "Can the Government ask a person to go earlier?"
+     }
+    ],
+    "why": "Every service has a last day."
+   }
+  ]
+ }
+}

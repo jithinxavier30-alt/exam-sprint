@@ -1,0 +1,691 @@
+{
+ "questions": [
+  {
+   "id": "travel-taclaim",
+   "topicId": "travel",
+   "pattern": "time-limit",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Within how many days of completing a tour must the TA claim be submitted?",
+   "options": [
+    {
+     "id": "a",
+     "text": "180 days",
+     "correct": false,
+     "belongsTo": "TA on retirement",
+     "lesson": "180 days is only for the journey after retirement.",
+     "ref": "OM dated 15.06.2021"
+    },
+    {
+     "id": "b",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "LTC claim with advance",
+     "lesson": "About a month is the limit for an LTC claim when an advance was drawn.",
+     "ref": "CCS (LTC) Rules, Rule 15"
+    },
+    {
+     "id": "c",
+     "text": "60 days",
+     "correct": true,
+     "belongsTo": "TA claim",
+     "lesson": "It was one year before. A claim given after 60 days is treated as given up.",
+     "ref": "GFR 2017, Rule 290"
+    },
+    {
+     "id": "d",
+     "text": "365 days",
+     "correct": false,
+     "belongsTo": "Old limit",
+     "lesson": "One year was the rule before March 2018.",
+     "ref": "Rule before 13.03.2018"
+    }
+   ],
+   "memoryTip": "Tour 60, retirement 180.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 290",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "OM 19030/1/2017-E.IV on TA claims",
+      "url": "https://niv.icmr.org.in/images/pdf/circular/OM_regarding_travlling.pdf",
+      "date": "2018-03-13"
+     },
+     {
+      "role": "latest_order",
+      "ref": "OM on TA claims on retirement",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-060c9be06504086-55285740.pdf",
+      "date": "2021-06-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-taretire",
+   "topicId": "travel",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the time limit for the TA claim for the journey on retirement?",
+   "options": [
+    {
+     "id": "a",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "Tour, transfer and training",
+     "lesson": "60 days still applies to people in service.",
+     "ref": "GFR 2017, Rule 290"
+    },
+    {
+     "id": "b",
+     "text": "180 days",
+     "correct": true,
+     "belongsTo": "TA on retirement",
+     "lesson": "It was raised from 60 days in June 2021, because retired people need more time to settle.",
+     "ref": "OM dated 15.06.2021"
+    },
+    {
+     "id": "c",
+     "text": "90 days",
+     "correct": false,
+     "belongsTo": "LTC claim without advance",
+     "lesson": "Three months is for an LTC claim with no advance.",
+     "ref": "CCS (LTC) Rules, Rule 14"
+    },
+    {
+     "id": "d",
+     "text": "365 days",
+     "correct": false,
+     "belongsTo": "Old limit",
+     "lesson": "One year was the rule before March 2018.",
+     "ref": "Rule before 13.03.2018"
+    }
+   ],
+   "memoryTip": "Retired? You get three times 60.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "OM dated 15.06.2021",
+    "order": "OM 19030/1/2017-E.IV dated 15.06.2021",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM on TA claims on retirement",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-060c9be06504086-55285740.pdf",
+      "date": "2021-06-15"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Department of Posts letter on TA time limits",
+      "url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=12021"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-ctg",
+   "topicId": "travel",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the composite transfer grant when the new station is 20 km or more away?",
+   "options": [
+    {
+     "id": "a",
+     "text": "80% of the last month's basic pay",
+     "correct": true,
+     "belongsTo": "Composite transfer and packing grant",
+     "lesson": "It is a lump sum for packing and shifting. Fares and the cost of moving goods are paid separately.",
+     "ref": "TA on transfer"
+    },
+    {
+     "id": "b",
+     "text": "100% of the last month's basic pay",
+     "correct": false,
+     "belongsTo": "Special island cases",
+     "lesson": "Full basic pay is given for transfer to or from the Andaman and Nicobar or Lakshadweep islands.",
+     "ref": "TA on transfer"
+    },
+    {
+     "id": "c",
+     "text": "90% of the last month's basic pay",
+     "correct": false,
+     "belongsTo": "LTC advance",
+     "lesson": "90% is the part of the fare that can be given as LTC advance.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "d",
+     "text": "10% of the basic pay",
+     "correct": false,
+     "belongsTo": "Deputation allowance",
+     "lesson": "10% is the monthly deputation allowance in another station.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "Shift the house, get 80%.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "TA on transfer, OM dated 13.07.2017",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "TA on transfer, Department of Expenditure annexure",
+      "url": "https://www.staffnews.in/?p=2550",
+      "date": "2017-07-13"
+     },
+     {
+      "role": "cross_check",
+      "ref": "TA Rules notes, MCRHRDI",
+      "url": "https://mcrhrdi.gov.in/2025/splfc2025/weeks/week6/SPL%20FC%20TA%20RULES%20Nov%2025%20TPN%20Murthy%20(2).pdf",
+      "date": "2025-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-jt1000",
+   "topicId": "travel",
+   "pattern": "calculation",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An official is transferred in public interest to a place 550 km away by rail. How much joining time is allowed?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12 days",
+     "correct": false,
+     "belongsTo": "Above 1,000 km",
+     "lesson": "12 days is for more than 1,000 km, or when over 200 km is by continuous road travel.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "15 days",
+     "correct": false,
+     "belongsTo": "Above 2,000 km",
+     "lesson": "15 days is for more than 2,000 km.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "c",
+     "text": "1 day",
+     "correct": false,
+     "belongsTo": "Same station",
+     "lesson": "One day is the most for a transfer inside the same station.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "d",
+     "text": "10 days",
+     "correct": true,
+     "belongsTo": "Up to 1,000 km",
+     "lesson": "999 km also gives 10 days. The count changes only after 1,000 km.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "10, 12, 15 for 1,000, 2,000 and beyond.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Joining Time) Rules 1979",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on joining time",
+      "url": "https://www.gconnect.in/orders-in-brief/conduct-rules/central-civil-services-joining-time-rules-1979-2.html",
+      "date": "2022-09-12"
+     },
+     {
+      "role": "original",
+      "ref": "CCS (Joining Time) Rules 1979",
+      "url": "https://www.nacin.gov.in/resources/file/e-books/leave/19790508.pdf",
+      "date": "1979-05-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-jt2000",
+   "topicId": "travel",
+   "pattern": "calculation",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What joining time is allowed for a transfer over a distance of 1,500 km by rail?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Up to 1,000 km",
+     "lesson": "10 days would be right for 1,000 km or less.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "15 days",
+     "correct": false,
+     "belongsTo": "Above 2,000 km",
+     "lesson": "15 days starts only after 2,000 km.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "c",
+     "text": "12 days",
+     "correct": true,
+     "belongsTo": "Above 1,000 and up to 2,000 km",
+     "lesson": "Longer distance, two more days.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "d",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Extension",
+     "lesson": "A Head of Department can extend joining time by up to 30 days. It is not the ordinary count.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "10, 12, 15.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Joining Time) Rules 1979",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on joining time",
+      "url": "https://www.gconnect.in/orders-in-brief/conduct-rules/central-civil-services-joining-time-rules-1979-2.html",
+      "date": "2022-09-12"
+     },
+     {
+      "role": "original",
+      "ref": "CCS (Joining Time) Rules 1979",
+      "url": "https://www.nacin.gov.in/resources/file/e-books/leave/19790508.pdf",
+      "date": "1979-05-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-jtown",
+   "topicId": "travel",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What joining time is given for a transfer at the employee's own request?",
+   "options": [
+    {
+     "id": "a",
+     "text": "One day",
+     "correct": false,
+     "belongsTo": "Same station",
+     "lesson": "One day is for a transfer in public interest inside the same station.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "None",
+     "correct": true,
+     "belongsTo": "Own request",
+     "lesson": "The move helps the employee, not the office. Leave can be granted to cover the gap.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "c",
+     "text": "10 days",
+     "correct": false,
+     "belongsTo": "Public interest, up to 1,000 km",
+     "lesson": "10 days is only for a transfer in public interest.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "d",
+     "text": "Two extra days",
+     "correct": false,
+     "belongsTo": "North-East and other listed areas",
+     "lesson": "Two extra days are added for places like the North-East and Ladakh.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "Your wish, your leave.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Joining Time) Rules 1979",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on joining time",
+      "url": "https://www.gconnect.in/orders-in-brief/conduct-rules/central-civil-services-joining-time-rules-1979-2.html",
+      "date": "2022-09-12"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-jtstart",
+   "topicId": "travel",
+   "pattern": "calculation",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An official hands over charge in the afternoon of 5 January. From which date is joining time counted?",
+   "options": [
+    {
+     "id": "a",
+     "text": "6 January",
+     "correct": true,
+     "belongsTo": "Charge given in the afternoon",
+     "lesson": "He has worked that day, so counting starts the next day.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "5 January",
+     "correct": false,
+     "belongsTo": "Charge given in the forenoon",
+     "lesson": "If he had handed over in the forenoon, counting would start the same day.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "c",
+     "text": "The day of actual journey",
+     "correct": false,
+     "belongsTo": "Not the rule",
+     "lesson": "Counting follows the handing over of charge, not the train ticket.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "d",
+     "text": "The next working day",
+     "correct": false,
+     "belongsTo": "Holidays at the end",
+     "lesson": "Holidays can matter at the end of joining time. They do not shift the start.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "Forenoon same day, afternoon next day.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (Joining Time) Rules 1979",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on joining time",
+      "url": "https://www.gconnect.in/orders-in-brief/conduct-rules/central-civil-services-joining-time-rules-1979-2.html",
+      "date": "2022-09-12"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-cea",
+   "topicId": "travel",
+   "pattern": "latest",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the present Children Education Allowance for one child in a month?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹2,250",
+     "correct": false,
+     "belongsTo": "Rate before 2024",
+     "lesson": "₹2,250 rose by 25% when DA reached 50%.",
+     "ref": "OM dated 17.07.2018"
+    },
+    {
+     "id": "b",
+     "text": "₹5,625",
+     "correct": false,
+     "belongsTo": "Divyang child",
+     "lesson": "Double the normal rate is paid for a Divyang child.",
+     "ref": "OM dated 25.04.2024"
+    },
+    {
+     "id": "c",
+     "text": "₹8,437.50",
+     "correct": false,
+     "belongsTo": "Ceiling of hostel subsidy",
+     "lesson": "This is the monthly ceiling for hostel subsidy.",
+     "ref": "OM dated 25.04.2024"
+    },
+    {
+     "id": "d",
+     "text": "₹2,812.50",
+     "correct": true,
+     "belongsTo": "Rate since January 2024",
+     "lesson": "It is a fixed amount. It does not depend on the fees actually paid.",
+     "ref": "OM dated 25.04.2024"
+    }
+   ],
+   "memoryTip": "2,250 + 25% = 2,812.50. Double it for Divyang.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT OM on CEA",
+    "order": "OM A-27012/01/2023-Pers.Policy(Allowance) dated 25.04.2024, corrigendum dated 30.06.2026",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM A-27012/01/2023-Pers.Policy(Allowance)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2024/04/2024043051.pdf",
+      "date": "2024-04-25"
+     },
+     {
+      "role": "latest_order",
+      "ref": "DoPT corrigendum on hostel subsidy",
+      "url": "https://www.staffnews.in/2026/07/revision-of-rates-of-children-education-allowance-corrigendum.html",
+      "date": "2026-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-ceachild",
+   "topicId": "travel",
+   "pattern": "condition",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For how many children is Children Education Allowance ordinarily paid?",
+   "options": [
+    {
+     "id": "a",
+     "text": "All children in school",
+     "correct": false,
+     "belongsTo": "No limit",
+     "lesson": "There is a limit of two. Only cases like twins at the second birth go beyond it.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "b",
+     "text": "The two youngest children",
+     "correct": false,
+     "belongsTo": "Reverse of the rule",
+     "lesson": "The rule counts from the eldest, as in child care leave.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "c",
+     "text": "The two eldest surviving children",
+     "correct": true,
+     "belongsTo": "Ordinary limit",
+     "lesson": "If the second birth brings twins, they are also covered.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "d",
+     "text": "One child for each parent",
+     "correct": false,
+     "belongsTo": "Both parents in service",
+     "lesson": "When both parents are government servants, only one of them can claim, for both children.",
+     "ref": "DoPT instructions on CEA"
+    }
+   ],
+   "memoryTip": "Two eldest, one claimant.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT instructions on CEA",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT consolidated CEA instructions",
+      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2018-2019/HRD_7CPC_CEA_57.pdf",
+      "date": "2018-07-17"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CEA and hostel subsidy compared, Staff News",
+      "url": "https://www.staffnews.in/2022/08/children-education-allowance-and-hostel-subsidy.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-hostel",
+   "topicId": "travel",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For hostel subsidy, the school must be at least how far from the employee's residence?",
+   "options": [
+    {
+     "id": "a",
+     "text": "20 km",
+     "correct": false,
+     "belongsTo": "Composite transfer grant",
+     "lesson": "20 km is the distance for the composite transfer grant.",
+     "ref": "TA on transfer"
+    },
+    {
+     "id": "b",
+     "text": "50 km",
+     "correct": true,
+     "belongsTo": "Residential school",
+     "lesson": "If the school is near, the child can live at home, so no hostel subsidy is paid.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "c",
+     "text": "8 km",
+     "correct": false,
+     "belongsTo": "Local limit for daily allowance",
+     "lesson": "8 km from the duty point is a well-known limit in the daily allowance rules.",
+     "ref": "TA Rules"
+    },
+    {
+     "id": "d",
+     "text": "200 km",
+     "correct": false,
+     "belongsTo": "Road travel in joining time",
+     "lesson": "200 km of continuous road travel adds days to joining time.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "Hostel 50, transfer 20, road 200.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT instructions on CEA",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT consolidated CEA instructions",
+      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2018-2019/HRD_7CPC_CEA_57.pdf",
+      "date": "2018-07-17"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CEA and hostel subsidy compared, Staff News",
+      "url": "https://www.staffnews.in/2022/08/children-education-allowance-and-hostel-subsidy.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "travel-fail",
+   "topicId": "travel",
+   "pattern": "effect",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A child fails and studies the same class again in the same school. What happens to Children Education Allowance?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is still paid",
+     "correct": true,
+     "belongsTo": "No link with results",
+     "lesson": "The allowance is not linked to how the child performs.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "b",
+     "text": "It stops for that year",
+     "correct": false,
+     "belongsTo": "Same class in another school",
+     "lesson": "It is not paid when the child joins the same class in another school after passing it, or in the middle of the session.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "c",
+     "text": "It is paid at half the rate",
+     "correct": false,
+     "belongsTo": "No half rate",
+     "lesson": "The only different rate is the double rate for a Divyang child.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "d",
+     "text": "It is paid only after passing",
+     "correct": false,
+     "belongsTo": "Proof needed",
+     "lesson": "What is needed is a certificate from the school that the child studied there, not a pass result.",
+     "ref": "DoPT instructions on CEA"
+    }
+   ],
+   "memoryTip": "Study, not marks.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "DoPT instructions on CEA",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT consolidated CEA instructions",
+      "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2018-2019/HRD_7CPC_CEA_57.pdf",
+      "date": "2018-07-17"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CEA and hostel subsidy compared, Staff News",
+      "url": "https://www.staffnews.in/2022/08/children-education-allowance-and-hostel-subsidy.html"
+     }
+    ]
+   }
+  }
+ ]
+}

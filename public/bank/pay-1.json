@@ -1,0 +1,1487 @@
+{
+ "questions": [
+  {
+   "id": "pay-foreign",
+   "topicId": "pay",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Under FR 9(7), what is \"foreign service\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Service in an Indian office located outside India",
+     "correct": false,
+     "belongsTo": "Posting abroad",
+     "lesson": "A person in an Indian mission is still paid from the Consolidated Fund of India, so this is ordinary government service.",
+     "ref": "FR 9(7)"
+    },
+    {
+     "id": "b",
+     "text": "Service in a higher post of the same department",
+     "correct": false,
+     "belongsTo": "Promotion",
+     "lesson": "A higher post in the same department is promotion. Pay is then fixed under FR 22(I)(a)(1).",
+     "ref": "FR 22(I)(a)(1)"
+    },
+    {
+     "id": "c",
+     "text": "Service in another post while keeping no right to the old one",
+     "correct": false,
+     "belongsTo": "Loss of lien",
+     "lesson": "The right to go back to the regular post is called lien. Foreign service does not by itself take it away.",
+     "ref": "FR 9(13)"
+    },
+    {
+     "id": "d",
+     "text": "Service where the pay comes from a source other than the Consolidated Fund",
+     "correct": true,
+     "belongsTo": "Foreign service, FR 9(7)",
+     "lesson": "It is about who pays, not about going abroad. A clerk paid by an autonomous body in the same city can be on foreign service.",
+     "ref": "FR 9(7)"
+    }
+   ],
+   "memoryTip": "Foreign service = foreign purse, not foreign country.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 9(7)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-lien",
+   "topicId": "pay",
+   "pattern": "definition",
+   "difficulty": 1,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "The right of a government servant to hold a regular post, now or after a period of absence, is called:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joining time",
+     "correct": false,
+     "belongsTo": "Time to join on transfer",
+     "lesson": "Joining time is only the days given to move and join a new post on transfer in public interest.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "Tenure",
+     "correct": false,
+     "belongsTo": "Period of a deputation",
+     "lesson": "Tenure is how long a person may stay in a borrowed post, ordinarily up to five years.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "Lien",
+     "correct": true,
+     "belongsTo": "Lien, FR 9(13)",
+     "lesson": "Lien is the thread that ties a person to the regular post. It lets the person come back after deputation or leave.",
+     "ref": "FR 9(13)"
+    },
+    {
+     "id": "d",
+     "text": "Seniority",
+     "correct": false,
+     "belongsTo": "Place in the grade list",
+     "lesson": "Seniority is only the order of names in a grade. It gives no right to come back to a post.",
+     "ref": "General service term"
+    }
+   ],
+   "memoryTip": "Lien = the thread to your own post.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 9(13)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-noauth",
+   "topicId": "pay",
+   "pattern": "effect",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "An employee stays away from duty without any permission. What pay is due for those days?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Half pay with DA",
+     "correct": false,
+     "belongsTo": "Subsistence allowance or half pay leave",
+     "lesson": "Half pay with DA is for a person under suspension, or on sanctioned half pay leave.",
+     "ref": "FR 53"
+    },
+    {
+     "id": "b",
+     "text": "No pay and allowances",
+     "correct": true,
+     "belongsTo": "Proviso to FR 17(1)",
+     "lesson": "Pay is for duty or for sanctioned leave. Absence without authority is neither, so nothing is paid.",
+     "ref": "FR 17(1)"
+    },
+    {
+     "id": "c",
+     "text": "Full pay, recovered later",
+     "correct": false,
+     "belongsTo": "Overpayment",
+     "lesson": "Pay is not released first and recovered later. It is simply not due for unauthorised absence.",
+     "ref": "FR 17(1)"
+    },
+    {
+     "id": "d",
+     "text": "Pay as drawn before leaving the old post",
+     "correct": false,
+     "belongsTo": "Pay during joining time",
+     "lesson": "This is the pay during joining time, when a person moves on transfer in public interest.",
+     "ref": "CCS (Joining Time) Rules"
+    }
+   ],
+   "memoryTip": "No duty, no leave, no pay.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 17(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "DoPT instructions on unauthorised absence",
+      "url": "https://www.gconnect.in/orders-in-brief/leave-ltc/leave/unauthorised-absense-from-duty-consolidated-instructions.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-17a",
+   "topicId": "pay",
+   "pattern": "effect",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Under FR 17-A, what does unauthorised absence by deserting the post cause?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A break in service",
+     "correct": true,
+     "belongsTo": "FR 17-A",
+     "lesson": "The break affects things like LTC and eligibility for departmental examinations, unless the competent authority decides otherwise.",
+     "ref": "FR 17-A"
+    },
+    {
+     "id": "b",
+     "text": "Automatic dismissal",
+     "correct": false,
+     "belongsTo": "Major penalty",
+     "lesson": "Dismissal is a penalty. It can come only after the disciplinary procedure, not by itself.",
+     "ref": "CCS (CCA) Rules"
+    },
+    {
+     "id": "c",
+     "text": "Deemed resignation from the first day",
+     "correct": false,
+     "belongsTo": "Absence beyond five years",
+     "lesson": "Deemed resignation comes into the picture only for continuous absence beyond five years, other than on foreign service.",
+     "ref": "CCS (Leave) Rules, Rule 12"
+    },
+    {
+     "id": "d",
+     "text": "Reduction to a lower post",
+     "correct": false,
+     "belongsTo": "Another major penalty",
+     "lesson": "Reduction in rank is also a penalty and needs an inquiry.",
+     "ref": "CCS (CCA) Rules"
+    }
+   ],
+   "memoryTip": "17-A: Absent, so a gap in service.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 17-A",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CAT order quoting FR 17-A",
+      "url": "https://future.indiankanoon.org/doc/181859972/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-incdates",
+   "topicId": "pay",
+   "pattern": "date",
+   "difficulty": 1,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "In the 7th Pay Commission structure, on which dates can the annual increment fall?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 July only",
+     "correct": false,
+     "belongsTo": "6th Pay Commission rule",
+     "lesson": "A single common date, 1 July, was the rule before 2016.",
+     "ref": "CCS (RP) Rules 2008, Rule 10"
+    },
+    {
+     "id": "b",
+     "text": "1 April and 1 October",
+     "correct": false,
+     "belongsTo": "Halves of the financial year",
+     "lesson": "The financial year starts on 1 April. It has no link with increments.",
+     "ref": "General finance term"
+    },
+    {
+     "id": "c",
+     "text": "1 January only",
+     "correct": false,
+     "belongsTo": "DA revision date",
+     "lesson": "DA is also revised from 1 January and 1 July, but 1 January alone is not the increment rule.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    },
+    {
+     "id": "d",
+     "text": "1 January and 1 July",
+     "correct": true,
+     "belongsTo": "Two dates of increment",
+     "lesson": "There are two dates. A person gets the increment on only one of them each year.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    }
+   ],
+   "memoryTip": "Two Js: January and July.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "CCS (RP) Rules 2016, Rule 10",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "Rule 10, CCS (Revised Pay) Rules 2016, in a Lok Sabha reply",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2994198/1/AU2452_YFIBnK.pdf",
+      "date": "2025-08-04"
+     },
+     {
+      "role": "latest_order",
+      "ref": "Notional increment note, Railway Board and DoPT",
+      "url": "https://www.staffnews.in/wp-content/uploads/2026/12/railway-board-dopt-notional-increment-16-12-2026.pdf",
+      "date": "2026-12-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-noinc",
+   "topicId": "pay",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Which of these periods does NOT count for increment under FR 26?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joining time",
+     "correct": false,
+     "belongsTo": "Treated as duty",
+     "lesson": "Joining time counts for increment. If the increment falls due in that time, the money is paid from the day of joining.",
+     "ref": "FR 26"
+    },
+    {
+     "id": "b",
+     "text": "Earned leave",
+     "correct": false,
+     "belongsTo": "Ordinary paid leave",
+     "lesson": "Earned leave counts fully, like all leave other than extraordinary leave.",
+     "ref": "FR 26(b)(ii)"
+    },
+    {
+     "id": "c",
+     "text": "Extraordinary leave without a medical certificate",
+     "correct": true,
+     "belongsTo": "The exception in FR 26(b)(ii)",
+     "lesson": "All leave counts except extraordinary leave taken without a medical certificate. Some cases, like approved higher studies, are allowed specially.",
+     "ref": "FR 26(b)(ii)"
+    },
+    {
+     "id": "d",
+     "text": "Extraordinary leave on a medical certificate",
+     "correct": false,
+     "belongsTo": "Leave without pay due to illness",
+     "lesson": "Illness is not held against the employee, so this period counts even though no pay was given.",
+     "ref": "FR 26(b)(ii)"
+    }
+   ],
+   "memoryTip": "Only EOL with no doctor's paper stops the clock.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 26(b)(ii)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "DoPT instructions on unauthorised absence",
+      "url": "https://www.gconnect.in/orders-in-brief/leave-ltc/leave/unauthorised-absense-from-duty-consolidated-instructions.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-fix",
+   "topicId": "pay",
+   "pattern": "calculation",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "An official at Level 7 is promoted to Level 8 with higher responsibility. How is the pay fixed under FR 22(I)(a)(1)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "First cell of Level 8 in every case",
+     "correct": false,
+     "belongsTo": "Entry pay",
+     "lesson": "The first cell is where a new recruit to that level normally starts. It would be unfair to a person who already earns more.",
+     "ref": "CCS (RP) Rules 2016"
+    },
+    {
+     "id": "b",
+     "text": "One increment in Level 7, then the equal or next higher cell in Level 8",
+     "correct": true,
+     "belongsTo": "Pay fixation on promotion",
+     "lesson": "First go one step down the old column. Then move across to the new column and take the same figure, or the next higher one.",
+     "ref": "FR 22(I)(a)(1)"
+    },
+    {
+     "id": "c",
+     "text": "Same figure in Level 8, with no increment",
+     "correct": false,
+     "belongsTo": "Move without higher responsibility",
+     "lesson": "When the new post has no higher responsibility, no promotion increment is given.",
+     "ref": "FR 22(I)(a)(2)"
+    },
+    {
+     "id": "d",
+     "text": "Pay of Level 7 plus 5% allowance",
+     "correct": false,
+     "belongsTo": "Deputation duty allowance",
+     "lesson": "A 5% allowance is for deputation in the same station, not for promotion.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "Down one, then across.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 22(I)(a)(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on pay fixation",
+      "url": "https://doptcirculars.nic.in/OM/ViewOMNew.aspx?id=140"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-opt",
+   "topicId": "pay",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Within what time must an official give the option for date of pay fixation on promotion?",
+   "options": [
+    {
+     "id": "a",
+     "text": "One month",
+     "correct": true,
+     "belongsTo": "Option on promotion",
+     "lesson": "The choice is between fixing pay from the promotion date or from the next increment date in the lower post.",
+     "ref": "FR 22(I)(a)(1)"
+    },
+    {
+     "id": "b",
+     "text": "Three months",
+     "correct": false,
+     "belongsTo": "Notice for retirement in public interest",
+     "lesson": "Three months is the notice period under FR 56(j), not the option period.",
+     "ref": "FR 56(j)"
+    },
+    {
+     "id": "c",
+     "text": "Sixty days",
+     "correct": false,
+     "belongsTo": "TA claim",
+     "lesson": "Sixty days is the limit to send a travelling allowance claim after a tour or transfer.",
+     "ref": "GFR 2017, Rule 290"
+    },
+    {
+     "id": "d",
+     "text": "Six months",
+     "correct": false,
+     "belongsTo": "Service before the first increment",
+     "lesson": "Six months of service is the length looked at for the first increment after a promotion.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    }
+   ],
+   "memoryTip": "One promotion, one month, one option.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 22(I)(a)(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on pay fixation",
+      "url": "https://doptcirculars.nic.in/OM/ViewOMNew.aspx?id=140"
+     },
+     {
+      "role": "original",
+      "ref": "DoPT OM on option for pay fixation",
+      "url": "https://www.staffnews.in/2017/07/applicability-of-fr-22ia1-in-7th-cpc.html",
+      "date": "2017-07-27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-da",
+   "topicId": "pay",
+   "pattern": "latest",
+   "difficulty": 1,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the rate of Dearness Allowance for Central Government employees from 1 July 2026?",
+   "options": [
+    {
+     "id": "a",
+     "text": "60% of basic pay",
+     "correct": false,
+     "belongsTo": "Rate from January 2026",
+     "lesson": "60% was paid from 1 January 2026 until June 2026.",
+     "ref": "OM 1/1(i)/2026-E.II(B)"
+    },
+    {
+     "id": "b",
+     "text": "58% of basic pay",
+     "correct": false,
+     "belongsTo": "Rate from July 2025",
+     "lesson": "58% was paid from 1 July 2025 until December 2025.",
+     "ref": "OM 1/4(i)/2025-E.II(B)"
+    },
+    {
+     "id": "c",
+     "text": "50% of basic pay",
+     "correct": false,
+     "belongsTo": "Rate from January 2024",
+     "lesson": "When DA touched 50%, many allowances went up by 25%.",
+     "ref": "DA rate from 01.01.2024"
+    },
+    {
+     "id": "d",
+     "text": "63% of basic pay",
+     "correct": true,
+     "belongsTo": "Current rate",
+     "lesson": "The order was issued on 29 October 2026. It raised the rate by three points.",
+     "ref": "OM 1/2(i)/2026-E.II(B)"
+    }
+   ],
+   "memoryTip": "58, 60, 63: up by 2, then by 3.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Dearness Allowance order",
+    "order": "OM 1/2(i)/2026-E.II(B) dated 29.10.2026",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM 1/2(i)/2026-E.II(B)",
+      "url": "https://www.staffnews.in/2026/10/revision-of-rates-of-dearness-allowance-from-01-07-2026.html",
+      "date": "2026-10-29"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Labour law update on the DA order",
+      "url": "https://elplaw.in/wp-content/uploads/2026/11/Labour-Law-Update.pdf",
+      "date": "2026-11-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-npa",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the rate of Non-Practising Allowance in the 7th Pay Commission structure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "25% of basic pay",
+     "correct": false,
+     "belongsTo": "NPA before July 2017",
+     "lesson": "The earlier rate was 25% of the pre-revised pay.",
+     "ref": "Orders before 01.07.2017"
+    },
+    {
+     "id": "b",
+     "text": "10% of basic pay",
+     "correct": false,
+     "belongsTo": "Deputation allowance, other station",
+     "lesson": "10% is the deputation duty allowance when the new post is in another station.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "20% of basic pay",
+     "correct": true,
+     "belongsTo": "NPA rate",
+     "lesson": "It is paid to doctors who are not allowed private practice. It counts as pay for working out DA.",
+     "ref": "OM 12-2/2016-E.III.A"
+    },
+    {
+     "id": "d",
+     "text": "14% of basic pay plus DA",
+     "correct": false,
+     "belongsTo": "Government share in NPS",
+     "lesson": "14% is what the Government puts into the NPS account of an employee.",
+     "ref": "PFRDA"
+    }
+   ],
+   "memoryTip": "NPA: 25 became 20.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "OM 12-2/2016-E.III.A dated 07.07.2017",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "NPA order, OM 12-2/2016-E.III.A",
+      "url": "https://dot.gov.in/sites/default/files/Circular%2022.pdf?download=1",
+      "date": "2017-07-07"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NPA order for other medical posts",
+      "url": "https://cdnbbsr.s3waas.gov.in/s35b8e4fd39d9786228649a8a8bec4e008/uploads/2023/07/2023071711.pdf",
+      "date": "2017-07-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-npacap",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Basic pay plus Non-Practising Allowance must not cross:",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹2,25,000",
+     "correct": false,
+     "belongsTo": "Ceiling on basic pay plus deputation allowance",
+     "lesson": "This lower ceiling is for basic pay plus deputation duty allowance.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "b",
+     "text": "₹2,37,500",
+     "correct": true,
+     "belongsTo": "Ceiling on pay plus NPA",
+     "lesson": "However high the pay is, the total of basic pay and NPA stops here.",
+     "ref": "OM 12-2/2016-E.III.A"
+    },
+    {
+     "id": "c",
+     "text": "₹2,50,000",
+     "correct": false,
+     "belongsTo": "Pay at the top of the pay matrix",
+     "lesson": "This is the fixed pay of Level 18, the Cabinet Secretary.",
+     "ref": "Pay matrix, Level 18"
+    },
+    {
+     "id": "d",
+     "text": "₹11,250",
+     "correct": false,
+     "belongsTo": "Monthly cap on deputation allowance",
+     "lesson": "This is the present monthly cap for deputation in another station: ₹9,000 raised by 25%.",
+     "ref": "DoPT OM dated 24.11.2017"
+    }
+   ],
+   "memoryTip": "225 for deputation, 237.5 for doctors, 250 for the top.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "OM 12-2/2016-E.III.A dated 07.07.2017",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "NPA order, OM 12-2/2016-E.III.A",
+      "url": "https://dot.gov.in/sites/default/files/Circular%2022.pdf?download=1",
+      "date": "2017-07-07"
+     },
+     {
+      "role": "cross_check",
+      "ref": "NPA order for other medical posts",
+      "url": "https://cdnbbsr.s3waas.gov.in/s35b8e4fd39d9786228649a8a8bec4e008/uploads/2023/07/2023071711.pdf",
+      "date": "2017-07-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-nps",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 1,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Under NPS, how much does the Central Government pay into an employee's account?",
+   "options": [
+    {
+     "id": "a",
+     "text": "14% of basic pay plus DA",
+     "correct": true,
+     "belongsTo": "Government share in NPS",
+     "lesson": "The employee gives 10% and the Government gives 14%, so 24% goes in every month.",
+     "ref": "PFRDA"
+    },
+    {
+     "id": "b",
+     "text": "10% of basic pay plus DA",
+     "correct": false,
+     "belongsTo": "Employee share in NPS",
+     "lesson": "10% is what the employee gives. In UPS both sides give 10% to the individual account.",
+     "ref": "PFRDA"
+    },
+    {
+     "id": "c",
+     "text": "18.5% of basic pay plus DA",
+     "correct": false,
+     "belongsTo": "Total Government share in UPS",
+     "lesson": "Under UPS the Government gives 10% to the individual account and about 8.5% to a common pool.",
+     "ref": "PFRDA, UPS"
+    },
+    {
+     "id": "d",
+     "text": "8.5% of basic pay plus DA",
+     "correct": false,
+     "belongsTo": "Pool part of UPS",
+     "lesson": "8.5% is only the extra part that goes to the common pool under UPS.",
+     "ref": "PFRDA, UPS"
+    }
+   ],
+   "memoryTip": "NPS 10 + 14. UPS 10 + 10 + 8.5.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "NPS contribution, PFRDA",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "PFRDA, NPS for Central Government",
+      "url": "https://www.pfrda.org.in/web/pfrda/schemes/national-pension-system/nps-for-central-government"
+     },
+     {
+      "role": "cross_check",
+      "ref": "PFRDA, Unified Pension Scheme",
+      "url": "https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-ups",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the minimum service for the full assured payout (50% of average basic pay) under the Unified Pension Scheme?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10 years",
+     "correct": false,
+     "belongsTo": "Minimum payout",
+     "lesson": "With at least 10 years of service, the minimum assured payout is ₹10,000 a month.",
+     "ref": "PFRDA, UPS"
+    },
+    {
+     "id": "b",
+     "text": "5 years",
+     "correct": false,
+     "belongsTo": "Normal deputation tenure",
+     "lesson": "Five years is the ordinary limit of a deputation, not a pension condition.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "33 years",
+     "correct": false,
+     "belongsTo": "Old pension rule",
+     "lesson": "Under the old rules before 2006, full pension needed 33 years of service.",
+     "ref": "Earlier pension rules"
+    },
+    {
+     "id": "d",
+     "text": "25 years",
+     "correct": true,
+     "belongsTo": "Full assured payout",
+     "lesson": "The payout is half of the average basic pay of the last 12 months.",
+     "ref": "PFRDA, UPS"
+    }
+   ],
+   "memoryTip": "25 years for full, 10 years for minimum.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Unified Pension Scheme",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "cross_check",
+      "ref": "PFRDA, Unified Pension Scheme",
+      "url": "https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FAQs on UPS, central record keeping agency",
+      "url": "https://www.npscra.proteantech.in/download/government-sector/central-government/forms/FAQs%20on%20UPS.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-hindi",
+   "topicId": "pay",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Personal pay equal to one increment is given for passing a Hindi examination under the Hindi Teaching Scheme. For how long?",
+   "options": [
+    {
+     "id": "a",
+     "text": "3 months",
+     "correct": false,
+     "belongsTo": "Suspension review period",
+     "lesson": "Three months is when the subsistence allowance of a suspended person is reviewed.",
+     "ref": "FR 53"
+    },
+    {
+     "id": "b",
+     "text": "6 months",
+     "correct": false,
+     "belongsTo": "Service before the first increment",
+     "lesson": "Six months is linked to the first increment after promotion.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    },
+    {
+     "id": "c",
+     "text": "12 months",
+     "correct": true,
+     "belongsTo": "Personal pay for Hindi",
+     "lesson": "It is a reward for one year only. It is not added to the pay for ever.",
+     "ref": "Hindi Teaching Scheme orders"
+    },
+    {
+     "id": "d",
+     "text": "Till retirement",
+     "correct": false,
+     "belongsTo": "Ordinary annual increment",
+     "lesson": "A normal yearly increment stays in the pay. Personal pay for Hindi does not.",
+     "ref": "CCS (RP) Rules 2016, Rule 10"
+    }
+   ],
+   "memoryTip": "One exam, one increment, one year.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Hindi Teaching Scheme personal pay",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "CAG office order, Hindi Pragya personal pay",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-065a8caf3759a25-56218972.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "CAG office order, Hindi Typing personal pay",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-0655c98ab4d3a46-32699916.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-dda",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the rate of deputation (duty) allowance when the new post is in the same station?",
+   "options": [
+    {
+     "id": "a",
+     "text": "10% of basic pay",
+     "correct": false,
+     "belongsTo": "Other station",
+     "lesson": "10% is for a change of station, because the person has to move.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "b",
+     "text": "5% of basic pay",
+     "correct": true,
+     "belongsTo": "Same station",
+     "lesson": "There is no shifting of home, so the rate is small. It also has a monthly cap.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "20% of basic pay",
+     "correct": false,
+     "belongsTo": "Non-Practising Allowance",
+     "lesson": "20% is the allowance for doctors who cannot do private practice.",
+     "ref": "OM 12-2/2016-E.III.A"
+    },
+    {
+     "id": "d",
+     "text": "25% of basic pay",
+     "correct": false,
+     "belongsTo": "Rise in the caps",
+     "lesson": "25% is how much the monthly caps rise each time DA goes up by 50%.",
+     "ref": "DoPT OM dated 24.11.2017"
+    }
+   ],
+   "memoryTip": "Same city 5, other city 10.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Deputation (duty) allowance",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on deputation",
+      "url": "https://dpar.py.gov.in/Archives/Instructions_on_Deputation/OM_08.09.22.pdf",
+      "date": "2022-09-08"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Deputation terms, Staff News copy",
+      "url": "https://www.staffnews.in/2022/09/regulation-of-terms-and-conditions-governing-deputation-foreign-service.html",
+      "date": "2022-09-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-tenure",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the longest total period allowed for a deputation, with the approval of the Minister?",
+   "options": [
+    {
+     "id": "a",
+     "text": "7 years",
+     "correct": true,
+     "belongsTo": "Outer limit",
+     "lesson": "The seventh year needs the Minister. Beyond seven years it is not allowed.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "b",
+     "text": "5 years",
+     "correct": false,
+     "belongsTo": "Ordinary limit",
+     "lesson": "The tenure is as per the Recruitment Rules, or five years where the rules are silent.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "6 years",
+     "correct": false,
+     "belongsTo": "With the Secretary's approval",
+     "lesson": "The sixth year can be allowed with the approval of the Secretary.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "d",
+     "text": "3 years",
+     "correct": false,
+     "belongsTo": "Cooling-off period",
+     "lesson": "Three years is the gap needed before the next deputation, up to Joint Secretary level.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "5 normal, 6 Secretary, 7 Minister, 8 never.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Tenure of deputation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on deputation",
+      "url": "https://dpar.py.gov.in/Archives/Instructions_on_Deputation/OM_08.09.22.pdf",
+      "date": "2022-09-08"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Deputation terms, Staff News copy",
+      "url": "https://www.staffnews.in/2022/09/regulation-of-terms-and-conditions-governing-deputation-foreign-service.html",
+      "date": "2022-09-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-cool",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the cooling-off period between two deputations for posts up to Joint Secretary level?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 year",
+     "correct": false,
+     "belongsTo": "Additional Secretary level",
+     "lesson": "At Additional Secretary level the gap is only one year.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "b",
+     "text": "2 years",
+     "correct": false,
+     "belongsTo": "Debarment of a supplier",
+     "lesson": "Two years is the usual upper limit for which a Ministry can debar a bidder.",
+     "ref": "GFR 2017, Rule 151"
+    },
+    {
+     "id": "c",
+     "text": "9 years",
+     "correct": false,
+     "belongsTo": "Service before the first deputation",
+     "lesson": "Nine years is the ordinary minimum service before a person can go on deputation.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "d",
+     "text": "3 years",
+     "correct": true,
+     "belongsTo": "Up to Joint Secretary",
+     "lesson": "The person must work in the parent office for three years before going out again.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "9 years to go, 5 to stay, 3 to cool.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Cooling-off period",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on deputation",
+      "url": "https://dpar.py.gov.in/Archives/Instructions_on_Deputation/OM_08.09.22.pdf",
+      "date": "2022-09-08"
+     },
+     {
+      "role": "cross_check",
+      "ref": "DoPT clarification on cooling-off",
+      "url": "https://gconnect.in/orders-in-brief/transfer/cooling-off-period-for-deputation-dopt-clarification.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-over",
+   "topicId": "pay",
+   "pattern": "effect",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "An official stays on deputation after the sanctioned period without approval. What follows?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The period is treated as joining time",
+     "correct": false,
+     "belongsTo": "Joining time",
+     "lesson": "Joining time is given only to move on transfer in public interest.",
+     "ref": "CCS (Joining Time) Rules"
+    },
+    {
+     "id": "b",
+     "text": "The deputation is extended by one year",
+     "correct": false,
+     "belongsTo": "Extension with approval",
+     "lesson": "Extension needs approval before the period ends. The sixth year needs the Secretary.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "c",
+     "text": "The period does not count for pension and the increment is deferred",
+     "correct": true,
+     "belongsTo": "Overstay on deputation",
+     "lesson": "Disciplinary action can also be taken. The date of return is known in advance, so ignorance is no excuse.",
+     "ref": "DoPT compendium on deputation"
+    },
+    {
+     "id": "d",
+     "text": "The period is treated as leave on reversion",
+     "correct": false,
+     "belongsTo": "Leave on return",
+     "lesson": "Up to two months of leave can be given on reversion, but it has to be sanctioned.",
+     "ref": "DoPT compendium on deputation"
+    }
+   ],
+   "memoryTip": "Overstay: no pension, late increment, action.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "Overstay on deputation",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "DoPT compendium on deputation",
+      "url": "https://dpar.py.gov.in/Archives/Instructions_on_Deputation/OM_08.09.22.pdf",
+      "date": "2022-09-08"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Overstay on deputation, DoT circular",
+      "url": "https://dot.gov.in/sites/default/files/Overstay-13042023.pdf",
+      "date": "2023-04-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-sub",
+   "topicId": "pay",
+   "pattern": "calculation",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What is the subsistence allowance during the first three months of suspension?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Full pay plus DA",
+     "correct": false,
+     "belongsTo": "Leave salary on earned leave",
+     "lesson": "Full pay is given on earned leave. It may also be ordered later if the suspension is found wholly unjustified.",
+     "ref": "FR 54-B"
+    },
+    {
+     "id": "b",
+     "text": "Leave salary on half pay, plus DA on it",
+     "correct": true,
+     "belongsTo": "Subsistence allowance",
+     "lesson": "It keeps the family going. A suspended person is not on duty, so it is not called pay.",
+     "ref": "FR 53(1)(ii)(a)"
+    },
+    {
+     "id": "c",
+     "text": "Three-fourths of pay plus DA",
+     "correct": false,
+     "belongsTo": "After review",
+     "lesson": "Half pay raised by half of itself becomes three-fourths. This can come only after three months.",
+     "ref": "FR 53(1)(ii)(a)"
+    },
+    {
+     "id": "d",
+     "text": "Nothing until the case ends",
+     "correct": false,
+     "belongsTo": "Unauthorised absence",
+     "lesson": "No pay is the result of staying away without permission. Suspension is ordered by the office.",
+     "ref": "FR 17(1)"
+    }
+   ],
+   "memoryTip": "Suspended: half first, review at three months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 53(1)(ii)(a)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "FR 52 to 54 (text)",
+      "url": "https://www.staffnews.in/wp-content/uploads/2023/03/FR_525354_E_0.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "DoPT consolidated instructions on suspension",
+      "url": "https://documents.doptcirculars.nic.in/D2/D02est/DeletedFiles/11012_17_2013-Estt.A-02012014.pdf",
+      "date": "2014-01-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-review",
+   "topicId": "pay",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "After three months, by how much can the subsistence allowance be increased if the delay is not the employee's fault?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Up to 50% of the allowance of the first three months",
+     "correct": true,
+     "belongsTo": "Increase after review",
+     "lesson": "It can also be reduced by up to 50% if the employee caused the delay.",
+     "ref": "FR 53(1)(ii)(a)"
+    },
+    {
+     "id": "b",
+     "text": "Up to 50% of the basic pay",
+     "correct": false,
+     "belongsTo": "Mix-up with the first rate",
+     "lesson": "Half of the pay is the starting rate itself. The increase is worked out on the allowance, not on the pay.",
+     "ref": "FR 53(1)(ii)(a)"
+    },
+    {
+     "id": "c",
+     "text": "Up to one-third of the allowance",
+     "correct": false,
+     "belongsTo": "Recovery of overpayment",
+     "lesson": "One-third is the limit suggested when an overpayment is recovered from the subsistence allowance.",
+     "ref": "Orders below FR 53"
+    },
+    {
+     "id": "d",
+     "text": "Up to 25% of the allowance",
+     "correct": false,
+     "belongsTo": "Rise in other allowances",
+     "lesson": "25% is the rise in many allowances each time DA goes up by 50%.",
+     "ref": "7th CPC allowance orders"
+    }
+   ],
+   "memoryTip": "Half of the half, up or down.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 53(1)(ii)(a)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "FR 52 to 54 (text)",
+      "url": "https://www.staffnews.in/wp-content/uploads/2023/03/FR_525354_E_0.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "DoPT consolidated instructions on suspension",
+      "url": "https://documents.doptcirculars.nic.in/D2/D02est/DeletedFiles/11012_17_2013-Estt.A-02012014.pdf",
+      "date": "2014-01-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-cert",
+   "topicId": "pay",
+   "pattern": "document",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Which certificate must a suspended employee give to get the subsistence allowance?",
+   "options": [
+    {
+     "id": "a",
+     "text": "That he is fit to resume duty",
+     "correct": false,
+     "belongsTo": "Fitness certificate",
+     "lesson": "This is needed when a person returns from leave taken on medical certificate.",
+     "ref": "CCS (Leave) Rules"
+    },
+    {
+     "id": "b",
+     "text": "That his child studied in the school for the year",
+     "correct": false,
+     "belongsTo": "School certificate",
+     "lesson": "This one, from the head of the school, is for Children Education Allowance.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "c",
+     "text": "That his spouse has not claimed the same amount",
+     "correct": false,
+     "belongsTo": "One claim per couple",
+     "lesson": "When both parents are government servants, only one can claim Children Education Allowance.",
+     "ref": "DoPT instructions on CEA"
+    },
+    {
+     "id": "d",
+     "text": "That he is not in any other employment, business or profession",
+     "correct": true,
+     "belongsTo": "Non-employment certificate",
+     "lesson": "The allowance is for a person who has no other earning. Without the certificate, no payment is made.",
+     "ref": "FR 53(2)"
+    }
+   ],
+   "memoryTip": "No other job, then the allowance.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 53(2)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "original",
+      "ref": "FR 52 to 54 (text)",
+      "url": "https://www.staffnews.in/wp-content/uploads/2023/03/FR_525354_E_0.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "Same certificate rule in the AIS (D&A) Rules, Rule 4",
+      "url": "https://www.referencer.in/cs_regulations/AIS(DA)Rules1969/Rule_04.aspx"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-retire",
+   "topicId": "pay",
+   "pattern": "calculation",
+   "difficulty": 3,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "A government servant was born on 1 March 1967. On which date will he retire at the age of 60?",
+   "options": [
+    {
+     "id": "a",
+     "text": "31 March 2027",
+     "correct": false,
+     "belongsTo": "Born on any other day of March",
+     "lesson": "A person born on 2 to 31 March retires on the last day of March.",
+     "ref": "FR 56(a)"
+    },
+    {
+     "id": "b",
+     "text": "1 March 2027",
+     "correct": false,
+     "belongsTo": "The 60th birthday",
+     "lesson": "Retirement is always on the last day of a month, not on the birthday.",
+     "ref": "FR 56(a)"
+    },
+    {
+     "id": "c",
+     "text": "28 February 2027",
+     "correct": true,
+     "belongsTo": "Born on the first of a month",
+     "lesson": "A person born on the first retires on the last day of the month before.",
+     "ref": "FR 56(a)"
+    },
+    {
+     "id": "d",
+     "text": "28 February 2025",
+     "correct": false,
+     "belongsTo": "Retirement at 58",
+     "lesson": "58 was the retirement age before it was raised to 60 in 1998.",
+     "ref": "Earlier FR 56"
+    }
+   ],
+   "memoryTip": "Born on the 1st? Go one month back.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 56(a)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-dob",
+   "topicId": "pay",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "Within what time of joining must an employee ask for a change in the recorded date of birth?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1 year",
+     "correct": false,
+     "belongsTo": "Service before LTC",
+     "lesson": "One year of continuous service is the condition for LTC.",
+     "ref": "CCS (LTC) Rules"
+    },
+    {
+     "id": "b",
+     "text": "5 years",
+     "correct": true,
+     "belongsTo": "Alteration of date of birth",
+     "lesson": "It must also be proved that a genuine mistake was made in the record.",
+     "ref": "FR 56, Note 6"
+    },
+    {
+     "id": "c",
+     "text": "1 month",
+     "correct": false,
+     "belongsTo": "Option for pay fixation",
+     "lesson": "One month is the time to choose the date of pay fixation on promotion.",
+     "ref": "FR 22(I)(a)(1)"
+    },
+    {
+     "id": "d",
+     "text": "10 years",
+     "correct": false,
+     "belongsTo": "Minimum payout in UPS",
+     "lesson": "Ten years of service is the condition for the minimum assured payout in UPS.",
+     "ref": "PFRDA, UPS"
+    }
+   ],
+   "memoryTip": "Date of birth: speak within 5 years.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 56, Note 6",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "DoPT instructions on date of birth",
+      "url": "https://www.gconnect.in/orders-in-brief/service-rules/alteration-date-birth-government-employees-instructions.html",
+      "date": "2014-12-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-56j",
+   "topicId": "pay",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "IISER Mohali Office Assistant (Multi Skill), 2023",
+   "question": "What notice is needed to retire a government servant in public interest under FR 56(j)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Three months, or pay in place of it",
+     "correct": true,
+     "belongsTo": "FR 56(j)",
+     "lesson": "The Government can also pay three months' pay and allowances instead of the notice.",
+     "ref": "FR 56(j)"
+    },
+    {
+     "id": "b",
+     "text": "One month, or pay in place of it",
+     "correct": false,
+     "belongsTo": "Temporary employees",
+     "lesson": "One month is the notice for ending a temporary service.",
+     "ref": "CCS (Temporary Service) Rules"
+    },
+    {
+     "id": "c",
+     "text": "Sixty days, with no pay option",
+     "correct": false,
+     "belongsTo": "Time to represent",
+     "lesson": "Sixty days is given to represent against a partial payment for the suspension period.",
+     "ref": "FR 54-B"
+    },
+    {
+     "id": "d",
+     "text": "Forty-five days, with no pay option",
+     "correct": false,
+     "belongsTo": "Refund of LTC advance",
+     "lesson": "45 days is the time to refund the full LTC advance when a late claim is to be admitted.",
+     "ref": "DoPT OM on LTC claims"
+    }
+   ],
+   "memoryTip": "56(j): three letters in \"job\", three months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "FR 56(j)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "Fundamental and Supplementary Rules (IIT Goa copy)",
+      "url": "https://iitgoa.ac.in/wp-content/uploads/Compilation-of-FR-SR.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "FRSR notes, CAG office",
+      "url": "https://cag.gov.in/uploads/media/FRSR-Other-Notes-20210331110403.pdf"
+     }
+    ]
+   }
+  }
+ ]
+}

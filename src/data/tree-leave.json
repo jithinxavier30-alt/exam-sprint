@@ -1,0 +1,283 @@
+{
+ "topicId": "leave",
+ "title": "You need time off: leave and LTC",
+ "asOf": "2026-12-29",
+ "root": {
+  "id": "leave-n-start",
+  "title": "You need time off",
+  "key": "Rule 7",
+  "teach": "Leave is permission to be away from duty. It is not a right. The office can refuse it if work needs you.",
+  "ref": "Rule 7(1)",
+  "q": [
+   "leave-right"
+  ],
+  "children": [
+   {
+    "id": "leave-n-cl",
+    "title": "Casual leave",
+    "key": "8 days a year",
+    "teach": "This is for small needs. It lapses at the end of the year and is not kept in the leave account.",
+    "ref": "Casual leave instructions",
+    "q": [
+     "leave-cl"
+    ],
+    "children": [],
+    "why": "Only a day or two?"
+   },
+   {
+    "id": "leave-n-el",
+    "title": "Earned leave",
+    "key": "15 + 15",
+    "teach": "You earn it by working. It is credited in advance on 1 January and 1 July, on full pay.",
+    "ref": "Rule 26",
+    "q": [
+     "leave-elcredit",
+     "leave-elrate"
+    ],
+    "children": [
+     {
+      "id": "leave-n-elmax",
+      "title": "It adds up, but only to a limit",
+      "key": "Store 300, take 180",
+      "teach": "The account can hold 300 days. One sanction ordinarily stops at 180 days.",
+      "ref": "Rule 26",
+      "q": [
+       "leave-elmax",
+       "leave-elonce"
+      ],
+      "children": [
+       {
+        "id": "leave-n-cash",
+        "title": "Encashment",
+        "key": "300 days",
+        "teach": "On retirement the balance is turned into money, up to 300 days. On resignation it is half, up to 150.",
+        "ref": "Rule 39",
+        "q": [
+         "leave-encash"
+        ],
+        "children": [],
+        "why": "And what if it is still there on the last day?"
+       }
+      ],
+      "why": "What if you do not use it?"
+     },
+     {
+      "id": "leave-n-hpl",
+      "title": "Half pay leave",
+      "key": "10 + 10",
+      "teach": "It is credited on the same dates. You get half the pay, so it is a cheaper kind of leave.",
+      "ref": "Rule 29",
+      "q": [],
+      "children": [
+       {
+        "id": "leave-n-comm",
+        "title": "Commuted leave",
+        "key": "Double cut",
+        "teach": "Two half-pay days are changed into one full-pay day. Normally a medical certificate is needed. For approved study up to 90 days can be given without it.",
+        "ref": "Rule 30",
+        "q": [
+         "leave-commdebit",
+         "leave-commstudy"
+        ],
+        "children": [
+         {
+          "id": "leave-n-lnd",
+          "title": "Leave not due",
+          "key": "360 days",
+          "teach": "The office gives half pay leave as a loan. You earn it back when you return to work.",
+          "ref": "Rule 31",
+          "q": [
+           "leave-lnd"
+          ],
+          "children": [
+           {
+            "id": "leave-n-eol",
+            "title": "Extraordinary leave",
+            "key": "No pay",
+            "teach": "This is leave without pay. It can cut the next EL credit by one-tenth of those days, and may not count for increment.",
+            "ref": "Rules 27 and 32",
+            "q": [],
+            "children": [
+             {
+              "id": "leave-n-five",
+              "title": "Five-year stop",
+              "key": "Rule 12",
+              "teach": "No leave of any kind can ordinarily run beyond five years at a stretch.",
+              "ref": "Rule 12",
+              "q": [
+               "leave-fiveyr"
+              ],
+              "children": [],
+              "why": "Can this go on for ever?"
+             }
+            ],
+            "why": "Nothing is left, or no other leave can be given."
+           }
+          ],
+          "why": "The half pay account is empty too. What now?"
+         }
+        ],
+        "why": "But you are ill and need full pay."
+       }
+      ],
+      "why": "There is a second account that runs beside it."
+     }
+    ],
+    "why": "You need more days. Now the leave account is opened."
+   },
+   {
+    "id": "leave-n-family",
+    "title": "Leave for a new child",
+    "key": "180 and 15",
+    "teach": "The mother gets 180 days. The father gets 15 days. Both need fewer than two surviving children.",
+    "ref": "Rules 43 and 43-A",
+    "q": [
+     "leave-mat",
+     "leave-pat"
+    ],
+    "children": [
+     {
+      "id": "leave-n-ccl",
+      "title": "Child care leave",
+      "key": "730 days",
+      "teach": "It is for the two eldest children under 18. The first 365 days are at full leave salary and the next 365 at 80%.",
+      "ref": "Rule 43-C",
+      "q": [
+       "leave-ccl",
+       "leave-cclpay"
+      ],
+      "children": [
+       {
+        "id": "leave-n-spell",
+        "title": "Spells",
+        "key": "3 a year, 5 days each",
+        "teach": "No. Each spell is at least five days, and ordinarily there are three spells in a year.",
+        "ref": "Rule 43-C, OM dated 29.07.2024",
+        "q": [
+         "leave-cclspell"
+        ],
+        "children": [],
+        "why": "Can it be taken one day at a time?"
+       }
+      ],
+      "why": "The child grows and still needs care."
+     }
+    ],
+    "why": "Some needs come from the family. These do not touch your account."
+   },
+   {
+    "id": "leave-n-study",
+    "title": "Study leave",
+    "key": "12 and 24 months",
+    "teach": "12 months at a time, and 24 months in the whole service. It is also kept outside the leave account.",
+    "ref": "Rule 51",
+    "q": [
+     "leave-study"
+    ],
+    "children": [],
+    "why": "You want to learn something useful for the work."
+   },
+   {
+    "id": "leave-n-ltc",
+    "title": "Leave travel concession",
+    "key": "After one year of service",
+    "teach": "After one year of service, the Government pays the fare for some trips.",
+    "ref": "CCS (LTC) Rules 1988",
+    "q": [
+     "leave-ltcsvc"
+    ],
+    "children": [
+     {
+      "id": "leave-n-block",
+      "title": "Blocks",
+      "key": "2026-2029",
+      "teach": "One home town trip in two years, or one of these changed to any place in India once in four years.",
+      "ref": "CCS (LTC) Rules 1988",
+      "q": [
+       "leave-block"
+      ],
+      "children": [
+       {
+        "id": "leave-n-carry",
+        "title": "One year of grace",
+        "key": "First year of the next block",
+        "teach": "An unused trip can be used in the first year of the next block.",
+        "ref": "CCS (LTC) Rules 1988",
+        "q": [
+         "leave-carry"
+        ],
+        "children": [],
+        "why": "What if you miss it?"
+       },
+       {
+        "id": "leave-n-fresh",
+        "title": "Fresh recruits",
+        "key": "3 home + 1 India",
+        "teach": "In each of the first two blocks they get three home town trips and one any-place trip.",
+        "ref": "CCS (LTC) Rules 1988",
+        "q": [
+         "leave-fresh"
+        ],
+        "children": [],
+        "why": "New employees miss home more."
+       }
+      ],
+      "why": "Not every year. It goes by blocks."
+     },
+     {
+      "id": "leave-n-adv",
+      "title": "Advance",
+      "key": "90%, tickets in 10 days",
+      "teach": "Up to 90% of the fare is given. Copies of the tickets must be shown within 10 days.",
+      "ref": "DoPT OM dated 01.04.2015",
+      "q": [
+       "leave-adv",
+       "leave-ticket"
+      ],
+      "children": [
+       {
+        "id": "leave-n-claim",
+        "title": "Claim",
+        "key": "1 month or 3 months",
+        "teach": "With advance one month, without advance three months.",
+        "ref": "CCS (LTC) Rules, Rules 14 and 15",
+        "q": [
+         "leave-claimadv",
+         "leave-claimno"
+        ],
+        "children": [],
+        "why": "The trip is over. Now settle the account."
+       }
+      ],
+      "why": "Tickets are costly. Can you get money before the trip?"
+     },
+     {
+      "id": "leave-n-ltccash",
+      "title": "Encash some EL",
+      "key": "10 days, 60 in all",
+      "teach": "With each LTC, up to 10 days of EL can be turned into money. The lifetime total is 60 days.",
+      "ref": "CCS (Leave) Rules, Rule 38-A",
+      "q": [
+       "leave-ltccash"
+      ],
+      "children": [],
+      "why": "You may also need cash on the trip."
+     }
+    ],
+    "why": "You take leave and want to travel with the family."
+   },
+   {
+    "id": "leave-n-nosusp",
+    "title": "A suspended person",
+    "key": "Rule 55",
+    "teach": "A suspended person is already away from duty, so no leave is granted.",
+    "ref": "Rule 55",
+    "q": [
+     "leave-susp"
+    ],
+    "children": [],
+    "why": "Is there anyone who cannot get leave at all?"
+   }
+  ]
+ }
+}
