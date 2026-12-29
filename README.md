@@ -2,7 +2,7 @@
 A 24-day study app for exams on government rules. React, Tailwind CSS and Firebase.
 
 - Question and tracker structure: `docs/SCHEMA.md`
-- Prompt for making new questions: `docs/SYSTEM_PROMPT.md` (also under Bank > Copy prompt)
+- Prompt for making new questions: `docs/SYSTEM_PROMPT.md` (also on the setup page, `#setup`)
 - Five sample questions: `src/data/questions.json`
 
 ## Run
@@ -15,3 +15,9 @@ A 24-day study app for exams on government rules. React, Tailwind CSS and Fireba
 
 ## Add questions for everyone
 Put the JSON file in `public/bank/` and add its name to `public/bank/index.json`. Run `npm run check:bank` first.
+
+## Who sees what
+The learner's menu has Today, Learn, Practice, Plan and Progress. The setup page (`#setup`) and weightage page (`#weightage`) open only from their own address.
+
+## English, maths, reasoning, GK and current affairs
+These come from the Typing Journey packs. `public/general/base.json` holds the packs up to its `upTo` date. Newer packs are read from `/annie-typing/packs/` when the app opens. To rebuild the file: `node tools/build-general.mjs <packs folder>`.

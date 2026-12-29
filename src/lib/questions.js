@@ -20,6 +20,7 @@ export function problems(q) {
 }
 // The badge needs a date, a rule, and two different sources, one of them recent-order or consolidated or cross-check.
 export function badge(q, now = today()) {
+  if (q.general) return { state: 'general', checks: [] };
   const v = q.verification || {}, c = (Array.isArray(v.checks) ? v.checks : []).filter(x => x && text(x.ref) && web(x.url));
   const two = new Set(c.map(x => x.url)).size >= 2;
   const latest = c.some(x => ['latest_order', 'consolidated', 'cross_check'].includes(x.role));

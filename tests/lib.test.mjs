@@ -51,3 +51,16 @@ test('plan with real counts', () => {
   const p = makePlan(set, r, [], 'purchase'); console.log(p.map(d => d.day + ' ' + d.date + ' ' + d.blocks.map(b => b.topicId + ':' + b.hours.toFixed(1)).join(' ')).join('\n'));
   assert.equal(p[0].blocks[0].topicId, 'purchase'); topics.filter(t => t.kind === 'study').forEach(t => assert.ok(p.some(d => d.blocks.some(b => b.topicId === t.id)), t.id));
 });
+
+import { convert, dailyMix, mockSet, MIX_TOTAL } from '../src/lib/general.js'; import { makeReport } from '../src/lib/report.js'; import { byTopic } from '../src/lib/progress.js';
+const base = JSON.parse(fs.readFileSync(new URL('../public/general/base.json', import.meta.url))), gen = base.questions.map(q => convert(q, q.d || base.upTo)), full = [...bank, ...set1, ...gen], same = a => [...a];
+test('general questions', () => {
+  assert.equal(new Set(gen.map(q => q.id)).size, gen.length); gen.forEach(q => { assert.equal(q.options.filter(o => o.correct).length, 1); assert.ok(q.options.every(o => o.lesson && o.text), q.id); });
+  const m = dailyMix(full, emptyProgress(), same); assert.equal(m.length, MIX_TOTAL); assert.equal(m.filter(q => q.sub === 'current').length, 3);
+  const k = mockSet(full, weights(topics, counted.papers).list, 70, same); assert.equal(k.length, 70); assert.equal(new Set(k.map(q => q.id)).size, 70); const c = {}; k.forEach(q => { c[q.topicId] = (c[q.topicId] || 0) + 1; }); console.log('mock', JSON.stringify(c), 'kept in order', gen.filter(q => q.keepOrder).length);
+});
+test('report', () => {
+  let p = record(emptyProgress(), bank[0].id, false, '2026-12-30', { pick: 'c', ms: 9000 }); p = record(p, gen[0].id, true, '2026-12-30', { pick: 'a', ms: 5000 });
+  const r = makeReport({ state: { settings: { ...set, name: 'X' }, progress: p }, bank: full, plan: makePlan(set, weights(topics, counted.papers).list, [], 'purchase'), name: id => id, now: '2026-12-30' });
+  assert.match(r, /My answer: ₹1,00,000\. Right: ₹50,000/); assert.match(r, /Day 1/); console.log(r);
+});

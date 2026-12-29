@@ -1,10 +1,10 @@
 import { addDays, today } from './dates.js';
 export const emptyProgress = () => ({ q: {}, daily: {}, doneDays: {}, bookmarks: {}, finished: {}, mocks: [], learned: {} });
-export function record(p, id, ok, date = today()) {
+export function record(p, id, ok, date = today(), { pick, ms } = {}) {
   const o = p.q[id] || { n: 0, ok: 0, run: 0, wrong: false }, d = p.daily[date] || { n: 0, ok: 0 }, run = ok ? o.run + 1 : 0;
   return { ...p,
-    q: { ...p.q, [id]: { n: o.n + 1, ok: o.ok + (ok ? 1 : 0), run, wrong: ok ? (o.wrong && run < 2) : true, at: Date.now() } },
-    daily: { ...p.daily, [date]: { n: d.n + 1, ok: d.ok + (ok ? 1 : 0) } } };
+    q: { ...p.q, [id]: { n: o.n + 1, ok: o.ok + (ok ? 1 : 0), run, wrong: ok ? (o.wrong && run < 2) : true, at: Date.now(), ...(ok ? (o.pick ? { pick: o.pick } : {}) : pick ? { pick } : {}), ...(ms ? { ms: Math.round(o.ms ? (o.ms * o.n + ms) / (o.n + 1) : ms) } : o.ms ? { ms: o.ms } : {}) } },
+    daily: { ...p.daily, [date]: { ...d, n: d.n + 1, ok: d.ok + (ok ? 1 : 0) } } };
 }
 export function streak(p, now = today()) {
   const on = d => p.daily[d]?.n > 0 || p.doneDays[d];
