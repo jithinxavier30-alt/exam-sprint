@@ -1,5 +1,6 @@
-const PRIOR_STRENGTH = 40; // the starting estimate counts like 40 questions
+const PRIOR_STRENGTH = 300; // her own syllabus still counts, like 300 questions, because it lists topics other institutes did not ask
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// A paper for the same post counts double.
 const recency = y => 1 + Math.max(0, y - 2015) * 0.1; // 2015 counts 1.0, 2026 counts 2.1
 
 export function splitQuestions(t) {
@@ -34,7 +35,7 @@ export function analysePaper(raw, year, name, topics) {
 export function weights(topics, papers) {
   const sum = topics.reduce((a, t) => a + (t.prior || 1), 0), score = {}; let evidence = 0;
   topics.forEach(t => { score[t.id] = (t.prior || 1) / sum * PRIOR_STRENGTH; });
-  papers.forEach(p => Object.entries(p.counts).forEach(([id, n]) => { if (id in score) { score[id] += n * recency(p.year); evidence += n; } }));
+  papers.forEach(p => Object.entries(p.counts).forEach(([id, n]) => { if (id in score) { score[id] += n * recency(p.year) * (p.samePost ? 2 : 1); evidence += n; } }));
   const all = Object.values(score).reduce((a, b) => a + b, 0);
   return { evidence, list: topics.map(t => ({ ...t, weight: score[t.id] / all * 100, seen: papers.reduce((a, p) => a + (p.counts[t.id] || 0), 0) })).sort((a, b) => b.weight - a.weight) };
 }

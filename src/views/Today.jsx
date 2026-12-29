@@ -1,4 +1,5 @@
 import { diff, nice } from '../lib/dates.js';
+import { TREES } from '../lib/tree.js';
 import { streak, weak } from '../lib/progress.js';
 const hrs = h => { const m = Math.max(5, Math.round(h * 60 / 5) * 5); return m < 60 ? `${m} min` : m % 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m / 60} h`; };
 export function DayGrid({ plan, now, doneDays }) {
@@ -30,7 +31,8 @@ export default function Today({ state, plan, now, name, bank, start, toggleDay, 
           {day.dailyTopic && <li className="flex justify-between gap-3 py-3"><span>Daily practice: <b>{name(day.dailyTopic)}</b></span><b className="shrink-0">{hrs(Math.min(1, day.hours * .25))}</b></li>}
         </ul>
         <div className="mt-4 flex flex-wrap gap-3">
-          {day.type === 'mock' ? <button className="btn" onClick={() => start({ mode: 'mock' })}>Start mock test</button> : day.type === 'study' && <button className="btn" onClick={() => start(has(first) ? { mode: 'topic', topicId: first } : { mode: 'all' })}>Start today's MCQs</button>}
+          {day.type === 'study' && TREES.some(t => day.blocks.some(b => b.topicId === t.topicId)) && <button className="btn" onClick={() => go('learn')}>Learn with the tree</button>}
+          {day.type === 'mock' ? <button className="btn" onClick={() => start({ mode: 'mock' })}>Start mock test</button> : day.type === 'study' && <button className="btn2" onClick={() => start(has(first) ? { mode: 'topic', topicId: first } : { mode: 'all' })}>Start today's MCQs</button>}
           {before <= 0 && day.type !== 'exam' && <button className="btn2" aria-pressed={!!progress.doneDays[day.date]} onClick={() => toggleDay(day.date)}>{progress.doneDays[day.date] ? 'Day done. Undo' : 'Mark day as done'}</button>}
         </div>
         {day.type === 'study' && first && !has(first) && <p className="mt-3 text-soft">There are no questions on {name(first)} yet. Add them in Bank. Until then, practice uses all topics.</p>}

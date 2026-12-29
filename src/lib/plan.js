@@ -1,6 +1,7 @@
 import { addDays, diff, isWeekend } from './dates.js';
 // High-weight topics come first. The last day is the exam, the days before it are for mock tests.
-export function makePlan({ start, examDate, weekdayHours = 2, weekendHours = 5 }, ranked, doneTopics = []) {
+// "lead" is a topic to teach first, because its lesson is ready. The rest follow by weightage.
+export function makePlan({ start, examDate, weekdayHours = 2, weekendHours = 5 }, ranked, doneTopics = [], lead = null) {
   const n = diff(start, examDate) + 1;
   if (!(n >= 1 && n <= 366)) return [];
   const days = Array.from({ length: n }, (_, i) => { const date = addDays(start, i), weekend = isWeekend(date); return { day: i + 1, date, weekend, hours: weekend ? weekendHours : weekdayHours, type: 'study', blocks: [] }; });
@@ -9,6 +10,7 @@ export function makePlan({ start, examDate, weekdayHours = 2, weekendHours = 5 }
   for (let i = n - 1 - mocks; i < n - 1; i++) days[i].type = 'mock';
   const study = days.filter(d => d.type === 'study'), daily = ranked.filter(t => t.kind === 'daily');
   let topics = ranked.filter(t => t.kind !== 'daily' && !doneTopics.includes(t.id));
+  if (lead) topics = [...topics.filter(t => t.id === lead), ...topics.filter(t => t.id !== lead)];
   const general = d => daily.length ? Math.min(1, d.hours * .25) : 0;
   const room = d => Math.max(.25, d.hours - general(d) - d.hours * .25); // a quarter of the time is for MCQs
   const total = study.reduce((a, d) => a + room(d), 0), sum = topics.reduce((a, t) => a + t.weight, 0) || 1;

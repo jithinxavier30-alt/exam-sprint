@@ -1,0 +1,1583 @@
+{
+ "schemaVersion": 1,
+ "batchId": "purchase-1",
+ "title": "GFR, purchase and GeM: set 1",
+ "createdOn": "2026-12-29",
+ "questions": [
+  {
+   "id": "gfr23-delegation",
+   "topicId": "purchase",
+   "pattern": "rule-number",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which rule of GFR 2017 is titled \"Delegation of Financial Powers\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rule 23",
+     "correct": true,
+     "belongsTo": "Delegation of Financial Powers",
+     "lesson": "Financial powers are given to lower authorities through the Delegation of Financial Powers Rules. Powers that are not delegated stay with the Finance Ministry.",
+     "ref": "Rule 23"
+    },
+    {
+     "id": "b",
+     "text": "Rule 17",
+     "correct": false,
+     "belongsTo": "Miscellaneous Demands",
+     "lesson": "Accounts Officers watch the recovery of government dues that are outside ordinary revenue, such as contributions from State Governments and contractors.",
+     "ref": "Rule 17"
+    },
+    {
+     "id": "c",
+     "text": "Rule 21",
+     "correct": false,
+     "belongsTo": "Standards of financial propriety",
+     "lesson": "An officer must be as careful with public money as with his own, and must not spend more than the occasion needs.",
+     "ref": "Rule 21"
+    },
+    {
+     "id": "d",
+     "text": "Rule 22",
+     "correct": false,
+     "belongsTo": "Expenditure from Public Funds",
+     "lesson": "No authority may spend or take on a liability from public funds unless a competent authority has sanctioned it.",
+     "ref": "Rule 22"
+    }
+   ],
+   "memoryTip": "21 care, 22 sanction, 23 delegation.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 23",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "original",
+      "ref": "GFR 2017 (NITI Aayog copy)",
+      "date": "2021-08-06",
+      "url": "https://www.niti.gov.in/sites/default/files/2021-08/GFR2017_06082021.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr143-goods",
+   "topicId": "purchase",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under Rule 143, which of these is NOT covered by the word \"goods\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Software",
+     "correct": false,
+     "belongsTo": "Intangible goods",
+     "lesson": "Goods need not be things you can touch. Software, technology transfer, licences and patents are included.",
+     "ref": "Rule 143"
+    },
+    {
+     "id": "b",
+     "text": "Books and periodicals for a library",
+     "correct": true,
+     "belongsTo": "The exception in Rule 143",
+     "lesson": "Library books, publications and periodicals are kept out of \"goods\". They still have their own rule for stock verification, which is Rule 215.",
+     "ref": "Rule 143"
+    },
+    {
+     "id": "c",
+     "text": "Vehicles",
+     "correct": false,
+     "belongsTo": "Ordinary goods",
+     "lesson": "Vehicles, machinery, medicines and equipment are plain examples of goods. On GeM, direct purchase of automobiles has no money ceiling.",
+     "ref": "Rules 143 and 149(i)"
+    },
+    {
+     "id": "d",
+     "text": "Installation that comes with a machine",
+     "correct": false,
+     "belongsTo": "Incidental services",
+     "lesson": "Small works and services that come with the purchase, such as transport, insurance, installation, training and maintenance, are counted as goods.",
+     "ref": "Rule 143"
+    }
+   ],
+   "memoryTip": "Goods = touch, no-touch, and the service that comes along. Library books stay out.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 143",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr144-app",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under Rule 144, when should a Ministry publish its Annual Procurement Plan on its website?",
+   "options": [
+    {
+     "id": "a",
+     "text": "When the tender is issued",
+     "correct": false,
+     "belongsTo": "Procurement schedule",
+     "lesson": "The complete schedule of one particular purchase, not the yearly plan, is published on the day its tender is issued.",
+     "ref": "Rule 144(viii)"
+    },
+    {
+     "id": "b",
+     "text": "Within 30 days of Budget approval",
+     "correct": false,
+     "belongsTo": "Annual Procurement Plan on GeM",
+     "lesson": "The same plan has to be put on GeM within 30 days of Budget approval. This question asks about the Ministry's own website.",
+     "ref": "Rule 149"
+    },
+    {
+     "id": "c",
+     "text": "Before the year begins",
+     "correct": true,
+     "belongsTo": "Annual Procurement Plan on the website",
+     "lesson": "The yearly plan tells suppliers in advance what will be bought. It is one of the yardsticks under the basic principles of public buying.",
+     "ref": "Rule 144(ix)"
+    },
+    {
+     "id": "d",
+     "text": "Every quarter",
+     "correct": false,
+     "belongsTo": "Report of e-publishing exemptions",
+     "lesson": "Cases kept out of e-publishing for national security are reported to the Department of Expenditure every quarter.",
+     "ref": "Rule 159"
+    }
+   ],
+   "memoryTip": "Website: before the year. GeM: 30 days after Budget. Schedule: with the tender.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 144",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr149-above10",
+   "topicId": "purchase",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "An office wants to buy ordinary goods worth ₹12 lakh on GeM. What must it do under Rule 149?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buy directly from any suitable seller",
+     "correct": false,
+     "belongsTo": "GeM purchase up to ₹50,000",
+     "lesson": "Direct choice of a seller is allowed only up to ₹50,000 for ordinary offices.",
+     "ref": "Rule 149(i), OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "b",
+     "text": "Take the lowest price among three manufacturers",
+     "correct": false,
+     "belongsTo": "GeM purchase above ₹50,000 and up to ₹10 lakh",
+     "lesson": "In this middle range, the office compares sellers of at least three different manufacturers and takes the lowest price.",
+     "ref": "Rule 149(ii), OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "c",
+     "text": "Form a Local Purchase Committee",
+     "correct": false,
+     "belongsTo": "Purchase outside GeM",
+     "lesson": "The three-member committee is for goods that are not available on GeM, above ₹50,000 and up to ₹5 lakh.",
+     "ref": "Rule 155, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "d",
+     "text": "Use online bidding or reverse auction",
+     "correct": true,
+     "belongsTo": "GeM purchase above ₹10 lakh",
+     "lesson": "Above ₹10 lakh, bids are a must. The order goes to the lowest-price supplier who meets the quality, specification and delivery period.",
+     "ref": "Rule 149(iii), OM F.1/3/2024-PPD dated 10.07.2024"
+    }
+   ],
+   "memoryTip": "50 thousand pick, 10 lakh compare, above that compete.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 149(iii)",
+    "order": "OM F.1/3/2024-PPD dated 10.07.2024",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM F.1/3/2024-PPD",
+      "date": "2024-07-10",
+      "url": "https://www.du.ac.in/uploads/new-web/09082024-ec-Appendix-123.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr149-number",
+   "topicId": "purchase",
+   "pattern": "rule-number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which rule of GFR 2017 makes it compulsory to buy common goods and services through GeM when they are available there?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rule 149",
+     "correct": true,
+     "belongsTo": "Government e-Marketplace",
+     "lesson": "Rule 149 sets up buying through GeM and gives its three money steps: ₹50,000, ₹10 lakh and above ₹10 lakh.",
+     "ref": "Rule 149"
+    },
+    {
+     "id": "b",
+     "text": "Rule 147",
+     "correct": false,
+     "belongsTo": "Powers for purchase outside GeM",
+     "lesson": "Ministries have full powers to arrange goods and services that are NOT available on GeM.",
+     "ref": "Rule 147"
+    },
+    {
+     "id": "c",
+     "text": "Rule 150",
+     "correct": false,
+     "belongsTo": "Registration of suppliers",
+     "lesson": "Registration of suppliers is for goods and services not on GeM. It is valid for 1 to 3 years.",
+     "ref": "Rule 150"
+    },
+    {
+     "id": "d",
+     "text": "Rule 154",
+     "correct": false,
+     "belongsTo": "Purchase without quotation",
+     "lesson": "This is for small purchases of items not on GeM, up to ₹50,000 on each occasion.",
+     "ref": "Rule 154, OM F.1/3/2024-PPD dated 10.07.2024"
+    }
+   ],
+   "memoryTip": "147 powers, 149 GeM, 150 register.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 149",
+    "order": "OM F.1/3/2024-PPD dated 10.07.2024",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr155-scientific",
+   "topicId": "purchase",
+   "pattern": "exception",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A research institute covered by the special order buys scientific equipment for research. What is its Purchase Committee range under Rule 155?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Above ₹1 lakh and up to ₹10 lakh",
+     "correct": false,
+     "belongsTo": "Earlier range for scientific bodies",
+     "lesson": "This came from the order of 20 May 2024. The 2025 order replaced it.",
+     "ref": "OM F.20/42/2021-PPD dated 20.05.2024"
+    },
+    {
+     "id": "b",
+     "text": "Above ₹2 lakh and up to ₹25 lakh",
+     "correct": true,
+     "belongsTo": "Present range for scientific bodies",
+     "lesson": "The order of 5 June 2025 raised both ends. It covers only scientific equipment and consumables for research.",
+     "ref": "Rule 155, OM F.20/42/2021-PPD dated 05.06.2025"
+    },
+    {
+     "id": "c",
+     "text": "Above ₹50,000 and up to ₹5 lakh",
+     "correct": false,
+     "belongsTo": "Normal range",
+     "lesson": "This is the range for ordinary offices, and for items that are not for research.",
+     "ref": "Rule 155, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "d",
+     "text": "Above ₹50,000 and up to ₹10 lakh",
+     "correct": false,
+     "belongsTo": "Comparison on GeM",
+     "lesson": "This is not a committee range. It is the step on GeM where three manufacturers are compared.",
+     "ref": "Rule 149(ii), OM F.1/3/2024-PPD dated 10.07.2024"
+    }
+   ],
+   "memoryTip": "Normal 5 lakh, science 25 lakh.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 155 (scientific bodies)",
+    "order": "OM F.20/42/2021-PPD dated 05.06.2025",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM F.20/42/2021-PPD",
+      "date": "2025-06-05",
+      "url": "https://hnbgu.ac.in/sites/default/files/2025-08/notification%20GFR.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr162-limit",
+   "topicId": "purchase",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For ordinary goods, up to what estimated value can a Limited Tender Enquiry normally be used under Rule 162?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹25 lakh",
+     "correct": false,
+     "belongsTo": "Old limit",
+     "lesson": "This was the limit before the order of 10 July 2024. Old answer keys may still show it.",
+     "ref": "Rule 162, before OM dated 10.07.2024"
+    },
+    {
+     "id": "b",
+     "text": "₹1 crore",
+     "correct": false,
+     "belongsTo": "Limit for scientific bodies",
+     "lesson": "Scientific bodies can use limited tender up to ₹1 crore for research equipment and consumables.",
+     "ref": "Rule 162, OM F.20/42/2021-PPD dated 05.06.2025"
+    },
+    {
+     "id": "c",
+     "text": "₹50 lakh",
+     "correct": true,
+     "belongsTo": "Present normal limit",
+     "lesson": "The July 2024 order doubled it from ₹25 lakh. Above ₹50 lakh, limited tender is allowed only for recorded reasons such as urgency.",
+     "ref": "Rule 162, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "d",
+     "text": "₹5 lakh",
+     "correct": false,
+     "belongsTo": "Purchase Committee limit",
+     "lesson": "Up to ₹5 lakh, goods not on GeM can be bought through a Purchase Committee, without a tender.",
+     "ref": "Rule 155, OM F.1/3/2024-PPD dated 10.07.2024"
+    }
+   ],
+   "memoryTip": "Committee 5 lakh, limited tender 50 lakh: add one zero.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 162",
+    "order": "OM F.1/3/2024-PPD dated 10.07.2024",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM F.1/3/2024-PPD",
+      "date": "2024-07-10",
+      "url": "https://www.du.ac.in/uploads/new-web/09082024-ec-Appendix-123.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr162-firms",
+   "topicId": "purchase",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Under Rule 162, a Limited Tender Enquiry should be sent to how many supplier firms?",
+   "options": [
+    {
+     "id": "a",
+     "text": "At least three",
+     "correct": false,
+     "belongsTo": "Comparison on GeM",
+     "lesson": "On GeM, above ₹50,000 and up to ₹10 lakh, sellers of at least three different manufacturers are compared.",
+     "ref": "Rule 149(ii)"
+    },
+    {
+     "id": "b",
+     "text": "Only one",
+     "correct": false,
+     "belongsTo": "Single Tender Enquiry",
+     "lesson": "One firm is asked when it is the only maker, in an emergency, or to keep machinery standardised.",
+     "ref": "Rule 166"
+    },
+    {
+     "id": "c",
+     "text": "All interested firms",
+     "correct": false,
+     "belongsTo": "Advertised Tender Enquiry",
+     "lesson": "From ₹50 lakh upwards, the tender is advertised so that anyone eligible can bid.",
+     "ref": "Rule 161, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "d",
+     "text": "More than three",
+     "correct": true,
+     "belongsTo": "Limited Tender Enquiry",
+     "lesson": "The documents go directly to registered suppliers, and there should be more than three. Unsolicited bids are not accepted.",
+     "ref": "Rule 162"
+    }
+   ],
+   "memoryTip": "GeM compare: three. Limited tender: MORE than three.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 162",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr161-threshold",
+   "topicId": "purchase",
+   "pattern": "limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For ordinary goods, from what estimated value is an Advertised Tender Enquiry required under Rule 161?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹50 lakh and above",
+     "correct": true,
+     "belongsTo": "Present normal limit",
+     "lesson": "It must be published on GeM and the Central Public Procurement Portal. The July 2024 order raised it from ₹25 lakh.",
+     "ref": "Rule 161, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "b",
+     "text": "₹25 lakh and above",
+     "correct": false,
+     "belongsTo": "Old limit",
+     "lesson": "This was the limit before the order of 10 July 2024.",
+     "ref": "Rule 161, before OM dated 10.07.2024"
+    },
+    {
+     "id": "c",
+     "text": "Above ₹1 crore",
+     "correct": false,
+     "belongsTo": "Limit for scientific bodies",
+     "lesson": "For research equipment and consumables, scientific bodies advertise only above ₹1 crore.",
+     "ref": "Rule 161, OM F.20/42/2021-PPD dated 05.06.2025"
+    },
+    {
+     "id": "d",
+     "text": "Above ₹10 lakh",
+     "correct": false,
+     "belongsTo": "Bidding on GeM",
+     "lesson": "This is where bidding or reverse auction becomes a must on GeM. It is not the Rule 161 limit.",
+     "ref": "Rule 149(iii), OM F.1/3/2024-PPD dated 10.07.2024"
+    }
+   ],
+   "memoryTip": "50 lakh is the wall: limited tender below, advertisement above.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 161",
+    "order": "OM F.1/3/2024-PPD dated 10.07.2024",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "OM F.1/3/2024-PPD",
+      "date": "2024-07-10",
+      "url": "https://www.du.ac.in/uploads/new-web/09082024-ec-Appendix-123.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr161-time",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In an advertised tender open only to bidders in India, what is the minimum time to submit bids under Rule 161?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Four weeks",
+     "correct": false,
+     "belongsTo": "When foreign bidders are also invited",
+     "lesson": "If bids are also wanted from abroad, both Indian and foreign bidders get at least four weeks.",
+     "ref": "Rule 161"
+    },
+    {
+     "id": "b",
+     "text": "Three weeks",
+     "correct": true,
+     "belongsTo": "Domestic tenders",
+     "lesson": "It is counted from the tender notice or from the date the documents are available, whichever is later.",
+     "ref": "Rule 161"
+    },
+    {
+     "id": "c",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Bid security validity",
+     "lesson": "Bid security stays valid for 45 days beyond the final bid validity period.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "d",
+     "text": "60 days",
+     "correct": false,
+     "belongsTo": "Performance security validity",
+     "lesson": "Performance security stays valid for 60 days beyond completion of all obligations, including warranty.",
+     "ref": "Rule 171"
+    }
+   ],
+   "memoryTip": "3 at home, 4 with abroad.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 161",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr161-gte",
+   "topicId": "purchase",
+   "pattern": "limit",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "As a rule, up to what value should no Global Tender Enquiry be invited under Rule 161(iv)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "₹50 lakh",
+     "correct": false,
+     "belongsTo": "Advertised tender starts",
+     "lesson": "At ₹50 lakh and above, ordinary goods need an advertised tender within the country.",
+     "ref": "Rule 161, OM F.1/3/2024-PPD dated 10.07.2024"
+    },
+    {
+     "id": "b",
+     "text": "₹1 crore",
+     "correct": false,
+     "belongsTo": "Limited tender for scientific bodies",
+     "lesson": "Scientific bodies may use limited tender up to ₹1 crore for research purchases.",
+     "ref": "Rule 162, OM F.20/42/2021-PPD dated 05.06.2025"
+    },
+    {
+     "id": "c",
+     "text": "₹200 crore",
+     "correct": true,
+     "belongsTo": "Global Tender Enquiry",
+     "lesson": "This protects Indian suppliers. In exceptional cases the competent authority can approve one. For research needs, Directors of covered institutes can approve it.",
+     "ref": "Rule 161(iv), and OM F.20/42/2021-PPD dated 05.06.2025"
+    },
+    {
+     "id": "d",
+     "text": "₹25 lakh",
+     "correct": false,
+     "belongsTo": "Purchase Committee for scientific bodies",
+     "lesson": "Scientific bodies may buy above ₹2 lakh and up to ₹25 lakh through a committee.",
+     "ref": "Rule 155, OM F.20/42/2021-PPD dated 05.06.2025"
+    }
+   ],
+   "memoryTip": "Global means 200 crore.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 161(iv)",
+    "order": "OM F.12/17/2019-PPD dated 15.05.2020",
+    "checks": [
+     {
+      "role": "latest_order",
+      "ref": "Consolidated instructions on Global Tender Enquiry",
+      "date": "2021-06-30",
+      "url": "https://doe.gov.in/files/circulars_document/Consolidated_instructions_Global_Tender_Enquiry_under_Rule_161_iv_2017.pdf"
+     },
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr150-validity",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For how long is a supplier's registration valid under Rule 150?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not more than 2 years",
+     "correct": false,
+     "belongsTo": "Debarment for breach of integrity",
+     "lesson": "This is how long a procuring entity can keep out a bidder who breaks the code of integrity.",
+     "ref": "Rule 151"
+    },
+    {
+     "id": "b",
+     "text": "Not more than 6 months",
+     "correct": false,
+     "belongsTo": "Advance for maintenance contracts",
+     "lesson": "Advance for a maintenance contract cannot be more than the amount payable for six months.",
+     "ref": "Rule 172"
+    },
+    {
+     "id": "c",
+     "text": "60 days beyond the contract",
+     "correct": false,
+     "belongsTo": "Performance security",
+     "lesson": "This is how long performance security must stay valid after all obligations are over.",
+     "ref": "Rule 171"
+    },
+    {
+     "id": "d",
+     "text": "1 to 3 years, depending on the goods",
+     "correct": true,
+     "belongsTo": "Registration of suppliers",
+     "lesson": "After that, the supplier must apply again. The department also keeps watching the supplier's performance.",
+     "ref": "Rule 150"
+    }
+   ],
+   "memoryTip": "Register 1 to 3, debar 2.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 150",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr151-integrity",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For what maximum period can a procuring entity itself debar a bidder who breaches the code of integrity?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2 years",
+     "correct": true,
+     "belongsTo": "Debarment by the procuring entity",
+     "lesson": "The bidder must first get a reasonable chance to explain. This question has come in two of the papers we studied.",
+     "ref": "Rule 151"
+    },
+    {
+     "id": "b",
+     "text": "3 years",
+     "correct": false,
+     "belongsTo": "Debarment after conviction",
+     "lesson": "A bidder convicted of corruption or certain other offences can be debarred for up to three years.",
+     "ref": "Rule 151"
+    },
+    {
+     "id": "c",
+     "text": "1 year",
+     "correct": false,
+     "belongsTo": "Surplus stock test",
+     "lesson": "Stock lying unused for over one year is generally treated as surplus. It has nothing to do with bidders.",
+     "ref": "Rule 214"
+    },
+    {
+     "id": "d",
+     "text": "6 months",
+     "correct": false,
+     "belongsTo": "Advance for maintenance contracts",
+     "lesson": "Six months' payment is the ceiling for an advance under a maintenance contract.",
+     "ref": "Rule 172"
+    }
+   ],
+   "memoryTip": "Broke integrity: 2. Convicted in court: 3.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 151",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr158-methods",
+   "topicId": "purchase",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Rule 158 lists the standard methods of obtaining bids. Which of these is NOT one of them?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Two-stage bidding",
+     "correct": false,
+     "belongsTo": "A standard method",
+     "lesson": "It is used when the office cannot fix the full specification without help from bidders.",
+     "ref": "Rule 164"
+    },
+    {
+     "id": "b",
+     "text": "Local Purchase Committee",
+     "correct": true,
+     "belongsTo": "Purchase without inviting bids",
+     "lesson": "The committee surveys the market and recommends a supplier. Purchases under Rules 154 and 155 are kept outside the five methods.",
+     "ref": "Rules 155 and 158"
+    },
+    {
+     "id": "c",
+     "text": "Single Tender Enquiry",
+     "correct": false,
+     "belongsTo": "A standard method",
+     "lesson": "It is used when only one firm makes the goods, in an emergency, or for standardisation.",
+     "ref": "Rule 166"
+    },
+    {
+     "id": "d",
+     "text": "Electronic reverse auction",
+     "correct": false,
+     "belongsTo": "A standard method",
+     "lesson": "Bidders lower their prices online in real time, within a fixed period.",
+     "ref": "Rule 167"
+    }
+   ],
+   "memoryTip": "Five methods: Advertised, Limited, Two-stage, Single, Reverse auction.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 158",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr164-twostage",
+   "topicId": "purchase",
+   "pattern": "definition",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In which system are technical bids first invited WITHOUT any prices, and priced bids called for later?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Two-bid system",
+     "correct": false,
+     "belongsTo": "Rule 163",
+     "lesson": "Here the bidder gives both bids together, in separate sealed covers. The financial bid is opened only if the technical bid is accepted.",
+     "ref": "Rule 163"
+    },
+    {
+     "id": "b",
+     "text": "Electronic reverse auction",
+     "correct": false,
+     "belongsTo": "Rule 167",
+     "lesson": "Prices are the whole point here. Bidders keep improving their price online.",
+     "ref": "Rule 167"
+    },
+    {
+     "id": "c",
+     "text": "Two-stage bidding",
+     "correct": true,
+     "belongsTo": "Rule 164",
+     "lesson": "Stage one settles the technical side through discussion. Stage two asks the accepted bidders for final bids with prices.",
+     "ref": "Rule 164"
+    },
+    {
+     "id": "d",
+     "text": "Single Tender Enquiry",
+     "correct": false,
+     "belongsTo": "Rule 166",
+     "lesson": "Only one firm is asked, so there is no comparison of stages.",
+     "ref": "Rule 166"
+    }
+   ],
+   "memoryTip": "Two-bid: two covers on one day. Two-stage: two rounds on two days.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 164",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr165-late",
+   "topicId": "purchase",
+   "pattern": "rule-number",
+   "difficulty": 1,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which rule says that late bids shall not be considered in advertised and limited tenders?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rule 163",
+     "correct": false,
+     "belongsTo": "Two-bid system",
+     "lesson": "It is for costly and complex plant and machinery, with technical and financial bids in separate covers.",
+     "ref": "Rule 163"
+    },
+    {
+     "id": "b",
+     "text": "Rule 166",
+     "correct": false,
+     "belongsTo": "Single Tender Enquiry",
+     "lesson": "It gives the three cases where only one firm may be asked.",
+     "ref": "Rule 166"
+    },
+    {
+     "id": "c",
+     "text": "Rule 167",
+     "correct": false,
+     "belongsTo": "Electronic reverse auction",
+     "lesson": "It allows live online price bidding when the need can be described clearly and there is good competition.",
+     "ref": "Rule 167"
+    },
+    {
+     "id": "d",
+     "text": "Rule 165",
+     "correct": true,
+     "belongsTo": "Late bids",
+     "lesson": "A bid received after the fixed date and time is not considered. This rule was asked in two of the papers we studied.",
+     "ref": "Rule 165"
+    }
+   ],
+   "memoryTip": "163 two-bid, 164 two-stage, 165 late, 166 single, 167 reverse auction.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 165",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr166-pac",
+   "topicId": "purchase",
+   "pattern": "definition",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "A Proprietary Article Certificate is given for which type of purchase?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Single Tender Enquiry",
+     "correct": true,
+     "belongsTo": "Rule 166",
+     "lesson": "It certifies that only that firm makes the item, or that the item is needed for standardisation. It is not needed for an emergency purchase.",
+     "ref": "Rule 166"
+    },
+    {
+     "id": "b",
+     "text": "Limited Tender Enquiry",
+     "correct": false,
+     "belongsTo": "Rule 162",
+     "lesson": "This needs more than three firms, so nobody is claiming that only one firm can supply.",
+     "ref": "Rule 162"
+    },
+    {
+     "id": "c",
+     "text": "Purchase without quotation",
+     "correct": false,
+     "belongsTo": "Rule 154",
+     "lesson": "Here the officer records a different certificate: that he is satisfied about quality, a reliable supplier and a reasonable price.",
+     "ref": "Rule 154"
+    },
+    {
+     "id": "d",
+     "text": "Advertised Tender Enquiry",
+     "correct": false,
+     "belongsTo": "Rule 161",
+     "lesson": "This is open competition, with at least three weeks to bid.",
+     "ref": "Rule 161"
+    }
+   ],
+   "memoryTip": "Proprietary = only one maker = single tender.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 166",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr167-auction",
+   "topicId": "purchase",
+   "pattern": "definition",
+   "difficulty": 3,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which condition must be met before using an electronic reverse auction under Rule 167?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The office cannot prepare the full specification without bidders' help",
+     "correct": false,
+     "belongsTo": "Two-stage bidding",
+     "lesson": "This is the opposite situation. When the need is not clear, two-stage bidding is used.",
+     "ref": "Rule 164"
+    },
+    {
+     "id": "b",
+     "text": "The criteria for choosing the winner can be measured in money",
+     "correct": true,
+     "belongsTo": "Rule 167",
+     "lesson": "The need must also be clearly described, and a competitive market of qualified bidders is expected.",
+     "ref": "Rule 167"
+    },
+    {
+     "id": "c",
+     "text": "Only one firm makes the goods",
+     "correct": false,
+     "belongsTo": "Single Tender Enquiry",
+     "lesson": "An auction needs competition. With one maker, single tender is the method.",
+     "ref": "Rule 166"
+    },
+    {
+     "id": "d",
+     "text": "The plant is costly and technically complex",
+     "correct": false,
+     "belongsTo": "Two-bid system",
+     "lesson": "Here quality is judged first, so technical and financial bids are given separately.",
+     "ref": "Rule 163"
+    }
+   ],
+   "memoryTip": "Auction needs: clear need, many bidders, money measure.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 167",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr170-exempt",
+   "topicId": "purchase",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Who among these is exempt from giving bid security under Rule 170?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Any private firm",
+     "correct": false,
+     "belongsTo": "Advance payment ceiling of 30%",
+     "lesson": "Being a private firm gives no exemption. Private firms matter in Rule 172, where their advance is limited to 30%.",
+     "ref": "Rule 172"
+    },
+    {
+     "id": "b",
+     "text": "Every foreign bidder",
+     "correct": false,
+     "belongsTo": "Four weeks to bid",
+     "lesson": "Foreign bidders get at least four weeks to bid, but Rule 170 gives them no such exemption.",
+     "ref": "Rule 161"
+    },
+    {
+     "id": "c",
+     "text": "Micro and Small Enterprises",
+     "correct": true,
+     "belongsTo": "Exempt bidders",
+     "lesson": "Firms registered with the central purchase organisation or the Ministry, and recognised startups, are also exempt.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "d",
+     "text": "The lowest bidder",
+     "correct": false,
+     "belongsTo": "Negotiation in exceptional cases",
+     "lesson": "The lowest bidder is the only one with whom prices can be negotiated. The bid security is still needed.",
+     "ref": "Rule 173"
+    }
+   ],
+   "memoryTip": "Small, Startup, reGistered: no bid security.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 170",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr170-validity",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "For how long should bid security normally remain valid under Rule 170?",
+   "options": [
+    {
+     "id": "a",
+     "text": "60 days beyond completion of all obligations",
+     "correct": false,
+     "belongsTo": "Performance security",
+     "lesson": "This security works after the contract starts, so it runs past delivery and warranty.",
+     "ref": "Rule 171"
+    },
+    {
+     "id": "b",
+     "text": "Till the 30th day after award of contract",
+     "correct": false,
+     "belongsTo": "Return of bid security",
+     "lesson": "This is the latest date to give the security BACK to unsuccessful bidders.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "c",
+     "text": "Three weeks from the tender notice",
+     "correct": false,
+     "belongsTo": "Time to submit bids",
+     "lesson": "This is the minimum time given to bidders in a domestic tender.",
+     "ref": "Rule 161"
+    },
+    {
+     "id": "d",
+     "text": "45 days beyond the final bid validity period",
+     "correct": true,
+     "belongsTo": "Bid security",
+     "lesson": "The extra 45 days protect the office while it decides and signs the contract.",
+     "ref": "Rule 170"
+    }
+   ],
+   "memoryTip": "Bid 45, performance 60, return 30.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 170",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr170-return",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "By when, at the latest, should bid security be returned to unsuccessful bidders under Rule 170?",
+   "options": [
+    {
+     "id": "a",
+     "text": "30th day after award of the contract",
+     "correct": true,
+     "belongsTo": "Return of bid security",
+     "lesson": "It is returned after the final bid validity ends, and not later than this day.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "b",
+     "text": "45th day after the bid is opened",
+     "correct": false,
+     "belongsTo": "Mix-up with bid security validity",
+     "lesson": "45 days is the extra validity of bid security beyond the bid validity period, not the return date.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "c",
+     "text": "60th day after the warranty ends",
+     "correct": false,
+     "belongsTo": "Mix-up with performance security",
+     "lesson": "60 days is the extra validity of performance security after all obligations are over.",
+     "ref": "Rule 171"
+    },
+    {
+     "id": "d",
+     "text": "Fourth week after the tender notice",
+     "correct": false,
+     "belongsTo": "Mix-up with the time to bid",
+     "lesson": "Four weeks is the minimum time to submit bids when foreign bidders are invited.",
+     "ref": "Rule 161"
+    }
+   ],
+   "memoryTip": "Lost the bid? Money back by day 30.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 170",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr171-validity",
+   "topicId": "purchase",
+   "pattern": "time-limit",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Performance security should remain valid for how many days beyond completion of all contract obligations, including warranty?",
+   "options": [
+    {
+     "id": "a",
+     "text": "45 days",
+     "correct": false,
+     "belongsTo": "Bid security",
+     "lesson": "Bid security is valid for 45 days beyond the final bid validity period.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "b",
+     "text": "60 days",
+     "correct": true,
+     "belongsTo": "Performance security",
+     "lesson": "It covers the whole contract and the warranty, and then 60 more days.",
+     "ref": "Rule 171"
+    },
+    {
+     "id": "c",
+     "text": "30 days",
+     "correct": false,
+     "belongsTo": "Return of bid security",
+     "lesson": "Unsuccessful bidders get their bid security back by the 30th day after award.",
+     "ref": "Rule 170"
+    },
+    {
+     "id": "d",
+     "text": "28 days",
+     "correct": false,
+     "belongsTo": "Four weeks to bid",
+     "lesson": "When foreign bidders are invited, the minimum time to submit bids is four weeks.",
+     "ref": "Rule 161"
+    }
+   ],
+   "memoryTip": "Performance is the longest: 60.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 171",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr172-private",
+   "topicId": "purchase",
+   "pattern": "percentage",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "What is the normal ceiling for advance payment to a private firm under Rule 172?",
+   "options": [
+    {
+     "id": "a",
+     "text": "40% of the contract value",
+     "correct": false,
+     "belongsTo": "Government agency or public sector undertaking",
+     "lesson": "A State or Central Government agency or PSU can get up to 40%.",
+     "ref": "Rule 172(1)"
+    },
+    {
+     "id": "b",
+     "text": "5% of the contract value",
+     "correct": false,
+     "belongsTo": "Upper end of performance security",
+     "lesson": "3% to 5% flows the other way: the supplier gives it to the office.",
+     "ref": "Rule 171, OM F.1/2/2023-PPD dated 01.01.2024"
+    },
+    {
+     "id": "c",
+     "text": "30% of the contract value",
+     "correct": true,
+     "belongsTo": "Private firms",
+     "lesson": "Advance is an exception. Normally payment is made only after the goods or services are received.",
+     "ref": "Rule 172(1)"
+    },
+    {
+     "id": "d",
+     "text": "The amount payable for six months",
+     "correct": false,
+     "belongsTo": "Maintenance contracts",
+     "lesson": "For maintenance contracts, the ceiling is six months' payment under the contract.",
+     "ref": "Rule 172(1)"
+    }
+   ],
+   "memoryTip": "Private 30, public 40, maintenance 6 months.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 172(1)",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr173-negotiate",
+   "topicId": "purchase",
+   "pattern": "exception",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "In exceptional cases, with whom may prices be negotiated after the bids are opened?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The highest responsive bidder",
+     "correct": false,
+     "belongsTo": "Sale of old goods by tender",
+     "lesson": "When the office SELLS surplus goods, the best offer is the highest, so talks may be held with the highest bidder.",
+     "ref": "Rule 219"
+    },
+    {
+     "id": "b",
+     "text": "All the bidders together",
+     "correct": false,
+     "belongsTo": "Discussions in two-stage bidding",
+     "lesson": "In stage one of two-stage bidding, technical discussions may be held and must be open to all bidders. They are not price talks.",
+     "ref": "Rule 164"
+    },
+    {
+     "id": "c",
+     "text": "Any registered supplier",
+     "correct": false,
+     "belongsTo": "Limited tender",
+     "lesson": "Registered suppliers are the ones invited to a limited tender. They have no right to negotiate later.",
+     "ref": "Rule 162"
+    },
+    {
+     "id": "d",
+     "text": "The lowest evaluated responsive bidder",
+     "correct": true,
+     "belongsTo": "Rule 173",
+     "lesson": "Negotiation after opening is strongly discouraged. When it cannot be avoided, it is only with the lowest bidder.",
+     "ref": "Rule 173"
+    }
+   ],
+   "memoryTip": "Buying: talk to the lowest. Selling: talk to the highest.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 173",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gfr175-integrity",
+   "topicId": "purchase",
+   "pattern": "rule-number",
+   "difficulty": 2,
+   "yearStyle": "Institute assistant papers, 2022-2023",
+   "question": "Which rule of GFR 2017 contains the \"Code of Integrity\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rule 175",
+     "correct": true,
+     "belongsTo": "Code of Integrity",
+     "lesson": "It bans bribery, bid rigging, false information and hidden conflicts of interest, for officials and bidders both.",
+     "ref": "Rule 175"
+    },
+    {
+     "id": "b",
+     "text": "Rule 144",
+     "correct": false,
+     "belongsTo": "Fundamental principles of public buying",
+     "lesson": "It asks for efficiency, economy, transparency and fair treatment of suppliers.",
+     "ref": "Rule 144"
+    },
+    {
+     "id": "c",
+     "text": "Rule 151",
+     "correct": false,
+     "belongsTo": "Debarment from bidding",
+     "lesson": "This is the punishment side. A breach of the code can keep a bidder out for up to two years.",
+     "ref": "Rule 151"
+    },
+    {
+     "id": "d",
+     "text": "Rule 176",
+     "correct": false,
+     "belongsTo": "Buy-back offer",
+     "lesson": "It lets the office trade in an old item while buying a new and better one.",
+     "ref": "Rule 176"
+    }
+   ],
+   "memoryTip": "175 is the promise, 151 is the punishment.",
+   "verification": {
+    "status": "verified",
+    "asOf": "2026-12-29",
+    "rule": "GFR 2017, Rule 175",
+    "order": "No later change to this point found",
+    "checks": [
+     {
+      "role": "consolidated",
+      "ref": "GFR 2017 updated up to 31.01.2026",
+      "date": "2026-01-31",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"
+     },
+     {
+      "role": "cross_check",
+      "ref": "GFR 2017 with amendments up to 31.07.2024",
+      "date": "2024-07-31",
+      "url": "https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { badge, shuffle } from '../lib/questions.js';
 import { record } from '../lib/progress.js';
+import { placeOf } from '../lib/tree.js';
 import { nice, today } from '../lib/dates.js';
 const L = ['A', 'B', 'C', 'D'];
 export function Badge({ q }) {
@@ -11,7 +12,11 @@ export function Badge({ q }) {
     {open && <ul className="mt-2 space-y-2 border-t border-line pt-2 text-sm">{b.checks.map(c => <li key={c.url}><a className="text-link underline" href={c.url} target="_blank" rel="noopener noreferrer">{c.ref}</a>{c.date ? `, ${c.date}` : ''}</li>)}{v.note && <li>{v.note}</li>}</ul>}
   </div>;
 }
-export function Breakdown({ q, options, picked }) {
+function Place({ id, showNode }) {
+  const s = placeOf(id); if (!s) return null;
+  return <div className="mt-4 rounded-lg border-2 border-line p-4"><b>Where it sits in the tree</b><ol className="mt-1">{s.path.slice(-3).map((n, i, a) => <li key={n.id} style={{ paddingLeft: i * 14 }} className={i === a.length - 1 ? 'font-semibold' : 'text-soft'}>{n.title}</li>)}</ol>{showNode && <button className="mt-1 min-h-11 font-semibold text-link underline" onClick={() => showNode(s.node.id)}>Read this step</button>}</div>;
+}
+export function Breakdown({ q, options, picked, showNode }) {
   const right = options.find(o => o.correct);
   return <section aria-label="Explanation" className="mt-6">
     <p className={`font-display text-xl font-bold ${picked === right.id ? 'text-good' : 'text-miss'}`} role="status">{picked == null ? 'Not answered' : picked === right.id ? 'Right' : 'Not right'}. The answer is {L[options.indexOf(right)]}.</p>
@@ -19,6 +24,7 @@ export function Breakdown({ q, options, picked }) {
     <h3 className="mt-6 text-lg font-bold">Where the other three belong</h3>
     <ol className="mt-2 divide-y divide-line border-y border-line">{options.filter(o => !o.correct).map(o => <li key={o.id} className="grid gap-x-5 gap-y-1 py-4 sm:grid-cols-[11rem_1fr]"><div><span className="font-display text-lg font-bold">{o.text}</span>{picked === o.id && <span className="block text-sm font-semibold text-miss">Your answer</span>}</div><div><b>{o.belongsTo}</b><p className="mt-0.5">{o.lesson}</p><p className="mt-1 text-sm font-semibold text-soft">{o.ref}</p></div></li>)}</ol>
     {q.memoryTip && <p className="mt-4 rounded-lg bg-zone p-4"><b>To remember: </b>{q.memoryTip}</p>}
+    <Place id={q.id} showNode={showNode} />
     <Badge q={q} />
   </section>;
 }
@@ -28,16 +34,17 @@ function Option({ o, i, picked, reveal, onPick }) {
 }
 const Mark = ({ q, state, setProgress }) => { const on = state.progress.bookmarks[q.id]?.on; return <button className="btn2" aria-pressed={!!on} onClick={() => setProgress(p => ({ ...p, bookmarks: { ...p.bookmarks, [q.id]: { on: !on, at: Date.now() } } }))}>{on ? 'Bookmarked' : 'Bookmark'}</button>; };
 
-function Session({ session, state, setProgress, bank, name, end }) {
+function Session({ session, state, setProgress, bank, name, end, showNode }) {
   const mock = session.mode === 'mock', { settings, progress } = state;
   const [list] = useState(() => {
     let p = bank;
     if (session.mode === 'topic') p = p.filter(q => q.topicId === session.topicId);
+    if (session.mode === 'ids') p = session.ids.map(id => p.find(q => q.id === id)).filter(Boolean);
     if (session.mode === 'wrong') p = p.filter(q => progress.q[q.id]?.wrong);
     if (session.mode === 'saved') p = p.filter(q => progress.bookmarks[q.id]?.on);
     if (mock) p = p.filter(q => badge(q).state !== 'pending');
-    p = shuffle(p).sort((a, b) => mock ? 0 : (progress.q[a.id]?.n || 0) - (progress.q[b.id]?.n || 0));
-    return p.slice(0, mock ? settings.mockQuestions : 25).map(q => ({ q, options: shuffle(q.options) }));
+    if (session.mode !== 'ids') p = shuffle(p).sort((a, b) => mock ? 0 : (progress.q[a.id]?.n || 0) - (progress.q[b.id]?.n || 0));
+    return p.slice(0, mock ? settings.mockQuestions : session.mode === 'ids' ? 60 : 25).map(q => ({ q, options: shuffle(q.options) }));
   });
   const [i, setI] = useState(0), [ans, setAns] = useState({}), [done, setDone] = useState(false), [ask, setAsk] = useState(false), [t0] = useState(Date.now), [tick, setTick] = useState(Date.now);
   const limit = settings.mockMinutes * 60, secs = Math.floor((tick - t0) / 1000), top = useRef(null), finished = useRef(false);
@@ -53,7 +60,7 @@ function Session({ session, state, setProgress, bank, name, end }) {
   if (!list.length) return <><p>There are no questions here yet.</p><button className="btn mt-4" onClick={end}>Back</button></>;
   if (done) return <section><h1 className="text-3xl font-bold">{score} right out of {list.length}</h1><p className="mt-2 text-soft">{score === list.length ? 'All correct.' : 'Open each question to read all four options. Wrong answers are kept in your mistakes list.'}</p>
     <div className="mt-4 flex gap-3"><button className="btn" onClick={end}>Finish</button></div>
-    <div className="mt-6 divide-y divide-line border-y border-line">{list.map(({ q, options }, k) => { const ok = options.find(o => o.id === ans[q.id])?.correct; return <details key={q.id} className="py-1"><summary className="min-h-11 py-2.5"><b className={ok ? 'text-good' : 'text-miss'}>{ok ? 'Right' : ans[q.id] ? 'Wrong' : 'Skipped'}</b> {k + 1}. {q.question}</summary><div className="pb-4"><Breakdown q={q} options={options} picked={ans[q.id]} /></div></details>; })}</div></section>;
+    <div className="mt-6 divide-y divide-line border-y border-line">{list.map(({ q, options }, k) => { const ok = options.find(o => o.id === ans[q.id])?.correct; return <details key={q.id} className="py-1"><summary className="min-h-11 py-2.5"><b className={ok ? 'text-good' : 'text-miss'}>{ok ? 'Right' : ans[q.id] ? 'Wrong' : 'Skipped'}</b> {k + 1}. {q.question}</summary><div className="pb-4"><Breakdown q={q} options={options} picked={ans[q.id]} showNode={showNode} /></div></details>; })}</div></section>;
   const { q, options } = list[i], picked = ans[q.id], reveal = !mock && picked != null, last = i === list.length - 1, left = Math.max(0, limit - secs);
   const pick = id => { setAns(a => ({ ...a, [q.id]: id })); if (!mock) setProgress(p => record(p, q.id, !!options.find(o => o.id === id).correct)); };
   return <section className="mx-auto max-w-2xl">

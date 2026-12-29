@@ -1,5 +1,5 @@
 import { addDays, today } from './dates.js';
-export const emptyProgress = () => ({ q: {}, daily: {}, doneDays: {}, bookmarks: {}, finished: {}, mocks: [] });
+export const emptyProgress = () => ({ q: {}, daily: {}, doneDays: {}, bookmarks: {}, finished: {}, mocks: [], learned: {} });
 export function record(p, id, ok, date = today()) {
   const o = p.q[id] || { n: 0, ok: 0, run: 0, wrong: false }, d = p.daily[date] || { n: 0, ok: 0 }, run = ok ? o.run + 1 : 0;
   return { ...p,
@@ -24,6 +24,7 @@ export const mergeProgress = (a, b, bIsNewer = false) => ({
   q: newer(a.q, b.q || {}, x => x.at || 0), daily: newer(a.daily, b.daily || {}, x => x.n),
   doneDays: bIsNewer ? { ...a.doneDays, ...b.doneDays } : { ...b.doneDays, ...a.doneDays },
   finished: bIsNewer ? b.finished || {} : a.finished,
+  learned: { ...(b.learned || {}), ...(a.learned || {}) },
   bookmarks: newer(a.bookmarks, b.bookmarks || {}, x => x.at),
   mocks: [...new Map([...(b.mocks || []), ...a.mocks].map(m => [m.at, m])).values()].sort((x, y) => x.at - y.at),
 });

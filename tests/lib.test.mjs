@@ -39,3 +39,15 @@ test('two devices', () => {
   assert.deepEqual(Object.keys(m.progress.q).sort(), ['x', 'y']); assert.equal(m.papers.length, 0); assert.equal(m.progress.doneDays.d, false); assert.equal(m.batches.length, 1);
   assert.equal(mergeState({ ...local, updatedAt: 1 }, cloud).papers.length, 1);
 });
+
+import { TREES, nodesOf, questionsUnder } from '../src/lib/tree.js';
+const counted = read('papers.json'), set1 = JSON.parse(fs.readFileSync(new URL('../public/bank/purchase-1.json', import.meta.url))).questions;
+test('tree points only to real questions, and covers all purchase questions', () => {
+  const ids = new Set([...bank, ...set1].filter(q => q.topicId === 'purchase').map(q => q.id));
+  TREES.forEach(t => { const u = questionsUnder(t.root), n = nodesOf(t).map(x => x.id); u.forEach(id => assert.ok(ids.has(id), id)); assert.equal(new Set(u).size, ids.size); assert.equal(new Set(n).size, n.length); });
+});
+test('plan with real counts', () => {
+  const r = weights(topics, counted.papers).list; console.log(r.map(t => t.id + ' ' + t.weight.toFixed(1)).join(', '));
+  const p = makePlan(set, r, [], 'purchase'); console.log(p.map(d => d.day + ' ' + d.date + ' ' + d.blocks.map(b => b.topicId + ':' + b.hours.toFixed(1)).join(' ')).join('\n'));
+  assert.equal(p[0].blocks[0].topicId, 'purchase'); topics.filter(t => t.kind === 'study').forEach(t => assert.ok(p.some(d => d.blocks.some(b => b.topicId === t.id)), t.id));
+});

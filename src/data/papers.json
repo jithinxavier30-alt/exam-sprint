@@ -1,0 +1,196 @@
+{
+ "countedOn": "2026-12-29",
+ "papers": [
+  {
+   "id": "b-iiser-mohali-oa-2023",
+   "year": 2023,
+   "name": "IISER Mohali, Office Assistant (Multi Skill)",
+   "samePost": true,
+   "total": 50,
+   "counts": {
+    "gk": 2,
+    "aptitude": 5,
+    "reasoning": 1,
+    "egov": 2,
+    "english": 10,
+    "pay": 25,
+    "travel": 5
+   },
+   "url": "https://web.iisermohali.ac.in/noticeportal/rti-applications/previous-question-papers"
+  },
+  {
+   "id": "b-iiser-mohali-joa-2023",
+   "year": 2023,
+   "name": "IISER Mohali, Junior Office Assistant",
+   "total": 50,
+   "counts": {
+    "gk": 5,
+    "aptitude": 5,
+    "reasoning": 2,
+    "egov": 3,
+    "english": 15,
+    "pay": 8,
+    "rti": 1,
+    "office": 2,
+    "leave": 1,
+    "conduct": 2,
+    "travel": 3,
+    "purchase": 2,
+    "academic": 1
+   },
+   "url": "https://web.iisermohali.ac.in/noticeportal/rti-applications/previous-question-papers"
+  },
+  {
+   "id": "b-iith-ja-2023",
+   "year": 2023,
+   "name": "IIT Hyderabad, Junior Assistant",
+   "total": 50,
+   "counts": {
+    "english": 5,
+    "reasoning": 9,
+    "aptitude": 6,
+    "egov": 10,
+    "travel": 1,
+    "pay": 7,
+    "conduct": 2,
+    "office": 1,
+    "leave": 5,
+    "reserve": 2,
+    "rti": 1,
+    "academic": 1
+   },
+   "url": "https://iith.ac.in/nf-15-Q_A/"
+  },
+  {
+   "id": "b-iim-sirmaur-joa-2022",
+   "year": 2022,
+   "name": "IIM Sirmaur, Junior Office Assistant",
+   "total": 100,
+   "counts": {
+    "english": 20,
+    "aptitude": 10,
+    "reasoning": 10,
+    "gk": 10,
+    "purchase": 18,
+    "accounts": 8,
+    "leave": 9,
+    "travel": 3,
+    "rti": 3,
+    "conduct": 7,
+    "egov": 2
+   },
+   "url": "https://www.iimsirmaur.ac.in/sites/default/files/announcement/upload-file-3121649142471.pdf"
+  },
+  {
+   "id": "b-iitd-ja-2022-1",
+   "year": 2022,
+   "name": "IIT Delhi, Junior Assistant, shift 1",
+   "total": 70,
+   "counts": {
+    "english": 10,
+    "aptitude": 28,
+    "reasoning": 2,
+    "academic": 4,
+    "leave": 4,
+    "travel": 2,
+    "office": 2,
+    "egov": 1,
+    "purchase": 9,
+    "rti": 2,
+    "accounts": 1,
+    "pay": 3,
+    "conduct": 2
+   },
+   "url": "https://rti.iitd.ac.in/sites/default/files/non-academics/JA-QP-Both%20Shifts.pdf"
+  },
+  {
+   "id": "b-iitd-ja-2022-2",
+   "year": 2022,
+   "name": "IIT Delhi, Junior Assistant, shift 2",
+   "total": 70,
+   "counts": {
+    "english": 20,
+    "academic": 2,
+    "gk": 3,
+    "leave": 7,
+    "rti": 1,
+    "pay": 5,
+    "purchase": 4,
+    "conduct": 2,
+    "stores": 2,
+    "accounts": 1,
+    "travel": 2,
+    "audit": 1,
+    "aptitude": 20
+   },
+   "url": "https://rti.iitd.ac.in/sites/default/files/non-academics/JA-QP-Both%20Shifts.pdf"
+  }
+ ],
+ "themes": [
+  {
+   "name": "Children Education Allowance",
+   "papers": 4,
+   "topicId": "travel"
+  },
+  {
+   "name": "Joining time on transfer",
+   "papers": 3,
+   "topicId": "travel"
+  },
+  {
+   "name": "Deputation and foreign service",
+   "papers": 3,
+   "topicId": "pay"
+  },
+  {
+   "name": "Earned leave encashment",
+   "papers": 3,
+   "topicId": "leave"
+  },
+  {
+   "name": "LTC conditions",
+   "papers": 3,
+   "topicId": "leave"
+  },
+  {
+   "name": "Pay fixation on promotion or deputation",
+   "papers": 3,
+   "topicId": "pay"
+  },
+  {
+   "name": "Pay plus NPA ceiling",
+   "papers": 2,
+   "topicId": "pay"
+  },
+  {
+   "name": "Personal pay for passing Hindi examination",
+   "papers": 2,
+   "topicId": "pay"
+  },
+  {
+   "name": "Late bids, Rule 165",
+   "papers": 2,
+   "topicId": "purchase"
+  },
+  {
+   "name": "Debarment of bidders",
+   "papers": 2,
+   "topicId": "purchase"
+  },
+  {
+   "name": "Delegation of Financial Powers, Rule 23",
+   "papers": 2,
+   "topicId": "purchase"
+  },
+  {
+   "name": "RTI second appeal time",
+   "papers": 2,
+   "topicId": "rti"
+  },
+  {
+   "name": "National Pension System",
+   "papers": 2,
+   "topicId": "pay"
+  }
+ ]
+}
