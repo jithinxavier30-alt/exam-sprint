@@ -1,0 +1,57 @@
+{"schemaVersion":1,"batchId":"sample-rules-2026-12-29","title":"Purchase rules and RTI: sample 5","createdOn":"2026-12-29","questions":[
+{"id":"gfr149-gem-direct","topicId":"purchase","pattern":"limit","difficulty":2,"yearStyle":"2015+ rule-limit pattern",
+"question":"An office buys ordinary goods on GeM. Up to what value can it buy directly from any suitable seller on GeM under Rule 149 of GFR 2017?",
+"options":[
+{"id":"a","text":"₹25,000","correct":false,"belongsTo":"The old GeM direct purchase limit","lesson":"₹25,000 was the limit before the order of 10 July 2024 doubled it. Many books and old answer keys still show it.","ref":"Rule 149(i), before OM dated 10.07.2024"},
+{"id":"b","text":"₹50,000","correct":true,"belongsTo":"The present GeM direct purchase limit","lesson":"Up to ₹50,000, the office may choose any available GeM seller that meets the quality, specification and delivery period. It does not have to compare three manufacturers.","ref":"Rule 149(i), OM F.1/3/2024-PPD dated 10.07.2024"},
+{"id":"c","text":"₹1,00,000","correct":false,"belongsTo":"The GeM direct limit for listed scientific bodies","lesson":"For the scientific departments and research institutes listed in the special order, comparison on GeM starts only above ₹1 lakh. The question asks about an ordinary office.","ref":"Rule 149, OM F.20/42/2021-PPD dated 18.07.2024"},
+{"id":"d","text":"₹10,00,000","correct":false,"belongsTo":"The upper limit for lowest-price comparison on GeM","lesson":"Above ₹50,000 and up to ₹10 lakh, the office buys from the lowest-price seller among at least three different manufacturers. Above ₹10 lakh, bidding or reverse auction is a must.","ref":"Rule 149(ii) and (iii)"}],
+"memoryTip":"GeM steps: 50 thousand direct, 10 lakh compare, above that bid.",
+"verification":{"status":"verified","asOf":"2026-12-29","rule":"GFR 2017, Rule 149(i)","order":"OM F.1/3/2024-PPD dated 10.07.2024","checks":[
+{"role":"latest_order","ref":"OM F.1/3/2024-PPD","date":"2024-07-10","url":"https://www.du.ac.in/uploads/new-web/09082024-ec-Appendix-123.pdf"},
+{"role":"consolidated","ref":"GFR 2017 updated up to 31.01.2026","date":"2026-01-31","url":"https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"}]}},
+{"id":"gfr154-scientific","topicId":"purchase","pattern":"exception","difficulty":3,"yearStyle":"2015+ rule-limit pattern",
+"question":"A research institute covered by the special order needs scientific consumables for research. Up to what value can it buy them without quotation under Rule 154?",
+"options":[
+{"id":"a","text":"₹50,000","correct":false,"belongsTo":"The normal Rule 154 limit","lesson":"For ordinary goods, purchase without quotation is allowed up to ₹50,000 on each occasion. This applies to a normal office, and to items that are not for research.","ref":"Rule 154, OM F.1/3/2024-PPD dated 10.07.2024"},
+{"id":"b","text":"₹1,00,000","correct":false,"belongsTo":"The earlier limit for scientific bodies","lesson":"The order of 20 May 2024 fixed ₹1 lakh for scientific bodies. The order of 5 June 2025 replaced it, so ₹1 lakh is now an old answer.","ref":"OM F.20/42/2021-PPD dated 20.05.2024"},
+{"id":"c","text":"₹2,00,000","correct":true,"belongsTo":"The present limit for scientific bodies","lesson":"The order of 5 June 2025 raised the limit to ₹2 lakh. It covers only scientific equipment and consumables bought for research.","ref":"Rule 154, OM F.20/42/2021-PPD dated 05.06.2025"},
+{"id":"d","text":"₹25,00,000","correct":false,"belongsTo":"The Purchase Committee limit for scientific bodies","lesson":"Above ₹2 lakh and up to ₹25 lakh, a scientific body buys on the recommendation of a Purchase Committee under Rule 155.","ref":"Rule 155, OM F.20/42/2021-PPD dated 05.06.2025"}],
+"memoryTip":"Science buys: 2 lakh alone, 25 lakh by committee, 1 crore by limited tender.",
+"verification":{"status":"verified","asOf":"2026-12-29","rule":"GFR 2017, Rule 154 (scientific bodies)","order":"OM F.20/42/2021-PPD dated 05.06.2025","checks":[
+{"role":"latest_order","ref":"OM F.20/42/2021-PPD","date":"2025-06-05","url":"https://hnbgu.ac.in/sites/default/files/2025-08/notification%20GFR.pdf"},
+{"role":"consolidated","ref":"GFR 2017 updated up to 31.01.2026","date":"2026-01-31","url":"https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"}]}},
+{"id":"gfr155-committee","topicId":"purchase","pattern":"limit","difficulty":3,"yearStyle":"2015+ rule-limit pattern",
+"question":"Ordinary goods are not available on GeM. For what value range can they be bought on the recommendation of a Purchase Committee under Rule 155?",
+"options":[
+{"id":"a","text":"Above ₹50,000 and up to ₹5,00,000","correct":true,"belongsTo":"The present Rule 155 range","lesson":"A Purchase Committee of three members surveys the market and recommends the supplier. The July 2024 order doubled both ends of the old range.","ref":"Rule 155, OM F.1/3/2024-PPD dated 10.07.2024"},
+{"id":"b","text":"Above ₹50,000 and up to ₹10,00,000","correct":false,"belongsTo":"Lowest-price comparison on GeM","lesson":"This is the Rule 149(ii) range for buying on GeM from the lowest-price seller among three manufacturers. It starts at the same ₹50,000, so it is easy to mix up.","ref":"Rule 149(ii)"},
+{"id":"c","text":"Above ₹25,000 and up to ₹2,50,000","correct":false,"belongsTo":"The old Rule 155 range","lesson":"This range applied before the order of 10 July 2024. It is still found in old answer keys.","ref":"Rule 155, before OM dated 10.07.2024"},
+{"id":"d","text":"Above ₹2,00,000 and up to ₹25,00,000","correct":false,"belongsTo":"The Rule 155 range for scientific bodies","lesson":"Research institutes covered by the special order use this higher range, but only for scientific equipment and consumables for research.","ref":"Rule 155, OM F.20/42/2021-PPD dated 05.06.2025"}],
+"memoryTip":"Committee stops at 5 lakh. GeM comparison stops at 10 lakh.",
+"verification":{"status":"verified","asOf":"2026-12-29","rule":"GFR 2017, Rule 155","order":"OM F.1/3/2024-PPD dated 10.07.2024","checks":[
+{"role":"latest_order","ref":"OM F.1/3/2024-PPD","date":"2024-07-10","url":"https://www.du.ac.in/uploads/new-web/09082024-ec-Appendix-123.pdf"},
+{"role":"consolidated","ref":"GFR 2017 updated up to 31.01.2026","date":"2026-01-31","url":"https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"}]}},
+{"id":"gfr171-performance","topicId":"purchase","pattern":"percentage","difficulty":2,"yearStyle":"2015+ rule-limit pattern",
+"question":"In a contract for supply of goods, how much Performance Security is taken from the successful bidder under Rule 171(i)?",
+"options":[
+{"id":"a","text":"2% to 5% of the estimated value","correct":false,"belongsTo":"Bid security (earnest money)","lesson":"Bid security comes before the contract, so it is counted on the estimated value of the goods. It normally stays valid for 45 days beyond the final bid validity period.","ref":"Rule 170(i)"},
+{"id":"b","text":"3% to 5% of the contract value","correct":true,"belongsTo":"Performance security for goods and services","lesson":"This rate is for goods, consultancy and non-consultancy services. It stays valid for 60 days beyond completion of all obligations, including warranty.","ref":"Rule 171(i), OM F.1/2/2023-PPD dated 01.01.2024"},
+{"id":"c","text":"3% to 10% of the contract value","correct":false,"belongsTo":"Performance security for works","lesson":"When the rate for goods and services was reduced to 3-5%, works contracts stayed at 3-10%.","ref":"Rule 171(i), note in OM F.1/2/2023-PPD dated 01.01.2024"},
+{"id":"d","text":"5% to 10% of the contract value","correct":false,"belongsTo":"The original 2017 rate","lesson":"GFR 2017 first fixed 5-10%. Later amendments reduced it, so this is now an old answer.","ref":"Rule 171(i), original GFR 2017"}],
+"memoryTip":"Bid = estimated value, from 2. Performance = contract value, from 3.",
+"verification":{"status":"verified","asOf":"2026-12-29","rule":"GFR 2017, Rule 171(i)","order":"OM F.1/2/2023-PPD dated 01.01.2024","checks":[
+{"role":"latest_order","ref":"OM F.1/2/2023-PPD (text of amendment)","date":"2024-01-01","url":"https://www.staffnews.in/2023/12/amendment-in-general-financial-rules-2017-rule-171i.html"},
+{"role":"consolidated","ref":"GFR 2017 updated up to 31.01.2026","date":"2026-01-31","url":"https://www.iitbbs.ac.in/wp-content/uploads/2026/06/GFR-updated-up-to-31.01.2026.pdf"}]}},
+{"id":"rti7-time","topicId":"rti","pattern":"time-limit","difficulty":1,"yearStyle":"2015+ time-limit pattern",
+"question":"A citizen gives an ordinary RTI application directly to the Public Information Officer. Within how many days must the reply be given?",
+"options":[
+{"id":"a","text":"48 hours","correct":false,"belongsTo":"Life or liberty cases","lesson":"If the information concerns the life or liberty of a person, it must be given within 48 hours of receiving the request.","ref":"RTI Act 2005, proviso to section 7(1)"},
+{"id":"b","text":"30 days","correct":true,"belongsTo":"Ordinary requests","lesson":"The officer must give the information, or reject the request with reasons, within 30 days of receiving it.","ref":"RTI Act 2005, section 7(1)"},
+{"id":"c","text":"35 days","correct":false,"belongsTo":"Requests given to an Assistant Public Information Officer","lesson":"When the application is given to an Assistant Public Information Officer, 5 days are added. So 30 + 5 makes 35 days.","ref":"RTI Act 2005, proviso to section 5(2)"},
+{"id":"d","text":"40 days","correct":false,"belongsTo":"Third-party information","lesson":"If a third party has treated the information as confidential and is given notice, the officer decides within 40 days of receiving the request.","ref":"RTI Act 2005, section 11(3)"}],
+"memoryTip":"48 hours for life, 30 days normal, 35 through APIO, 40 for third party.",
+"verification":{"status":"verified","asOf":"2026-12-29","rule":"RTI Act 2005, section 7(1)","order":"No later change to this time limit found","checks":[
+{"role":"original","ref":"RTI Act 2005, sections 7 and 11 (text)","date":"2005-06-15","url":"https://www.humanrightsinitiative.org/programs/ai/rti/india/user_guide/central_act/appl_accepted.pdf"},
+{"role":"cross_check","ref":"RTI FAQ, Technology Development Board","date":"2024-10-01","url":"https://tdb.gov.in/sites/default/files/2024-10/faq.pdf"}]}}
+]}
